@@ -15,7 +15,7 @@ const titansMovie = {
   slug: "titans-malayalam-movie",
   type: "movie",
   category: "Mollywood",
-  score: 5.9,
+  score: 6,
   filename: "TitansMalayalamMovie.html",
   fileName: "TitansMalayalamMovie.html",
   aliases: ["Titans.html", "Titans"],
@@ -41,10 +41,12 @@ const titansMovie = {
   editing: "Shameer Muhammed",
   boxOffice: {
     budget: "₹8 Crore (Estimated)",
-    worldwideGross: "₹1.45 Crore",
-    domesticGross: "₹1.23 Crore (Kerala)",
-    openingDay: "₹75 Lakhs",
-    verdict: "In Theatres / Opening Weekend Theatrical Run",
+    worldwideGross: "₹2.26 Crore",
+    domesticGross: "₹2.05 Crore (India) / ₹1.85 Crore Net",
+    overseasGross: "₹21 Lakhs",
+    openingDay: "₹75 Lakhs (Gross) / ₹65 Lakhs (Net)",
+    openingWeekend: "₹1.65 Crore",
+    verdict: "Disaster / Steep First Monday Crash",
     source: "Sacnilk, Koimoi & The Times of India",
     lastUpdated: "October 2026"
   },
@@ -63,6 +65,12 @@ const titansMovie = {
     }
   ],
   ratings: [
+    {
+      source: "OakShow",
+      score: "6/10",
+      url: "https://oakshow.in/TitansMalayalamMovie.html",
+      icon: "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-safe.png"
+    },
     {
       source: "IMDb",
       score: "5.9/10",
@@ -323,7 +331,7 @@ async function main() {
     genre: "Fantasy, Comedy, Action, Thriller",
     language: "Malayalam",
     poster: "pics/Films/TitansMalayalamMovie/1.jpg",
-    score: 5.9,
+    score: 6,
     filename: "TitansMalayalamMovie.html",
     fileName: "TitansMalayalamMovie.html",
     releaseDate: "October 22, 2026",

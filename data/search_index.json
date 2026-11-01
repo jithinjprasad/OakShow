@@ -1,5 +1,100 @@
 [
   {
+    "id": "Scene2026TamilMovie",
+    "slug": "scene-2026-tamil-movie",
+    "title": "Scene",
+    "type": "movie",
+    "category": "Indian",
+    "year": "2026",
+    "genre": "Crime, Action, Comedy, Thriller",
+    "language": "Tamil",
+    "poster": "pics/Films/Scene2026TamilMovie/1.jpeg",
+    "score": null,
+    "filename": "Scene2026TamilMovie.html",
+    "fileName": "Scene2026TamilMovie.html",
+    "releaseDate": "November 6, 2026",
+    "status": "upcoming",
+    "director": "Jithu Madhavan",
+    "url": "Scene2026TamilMovie.html",
+    "ratings": []
+  },
+  {
+    "id": "GodzillaMinusZero",
+    "slug": "godzilla-minus-zero",
+    "title": "Godzilla Minus Zero",
+    "type": "movie",
+    "category": "International",
+    "year": "2026",
+    "genre": "Action, Sci-Fi, Monster, Kaiju, Period Drama, Horror",
+    "language": "Japanese, English",
+    "poster": "pics/Films/GodzillaMinusZero/1.jpg",
+    "score": 8,
+    "filename": "GodzillaMinusZero.html",
+    "fileName": "GodzillaMinusZero.html",
+    "releaseDate": "November 3, 2026",
+    "status": "released",
+    "director": "Takashi Yamazaki",
+    "url": "GodzillaMinusZero.html",
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "8/10",
+        "url": "https://oakshow.in/GodzillaMinusZero.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png"
+      },
+      {
+        "source": "Rotten Tomatoes",
+        "score": "92%",
+        "url": "https://www.rottentomatoes.com/m/godzilla_minus_zero",
+        "icon": "pics/RatingSiteLogos/rotten-tomatoes-certified-fresh.png"
+      },
+      {
+        "source": "Metacritic",
+        "score": "78/100",
+        "url": "https://www.metacritic.com/movie/godzilla-minus-zero/",
+        "icon": "pics/RatingSiteLogos/metacritic.png"
+      }
+    ]
+  },
+  {
+    "id": "GodzillaMinusOne",
+    "slug": "godzilla-minus-one",
+    "title": "Godzilla Minus One",
+    "type": "movie",
+    "category": "International",
+    "year": "2023",
+    "genre": "Action, Sci-Fi, Drama, Monster, Period War, Horror",
+    "language": "Japanese",
+    "poster": "pics/Films/GodzillaMinusOne/1.jpg",
+    "score": 8.5,
+    "filename": "GodzillaMinusOne.html",
+    "fileName": "GodzillaMinusOne.html",
+    "releaseDate": "November 3, 2023",
+    "status": "released",
+    "director": "Takashi Yamazaki",
+    "url": "GodzillaMinusOne.html",
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "8.5/10",
+        "url": "https://oakshow.in/GodzillaMinusOne.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png"
+      },
+      {
+        "source": "Rotten Tomatoes",
+        "score": "99%",
+        "url": "https://www.rottentomatoes.com/m/godzilla_minus_one",
+        "icon": "pics/RatingSiteLogos/rotten-tomatoes-certified-fresh.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "7.6/10",
+        "url": "https://www.imdb.com/title/tt23289160/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      }
+    ]
+  },
+  {
     "id": "LoveofYourLife",
     "slug": "love-of-your-life",
     "title": "Love of Your Life (2026 film)",

@@ -15,7 +15,7 @@ const udtaTeerMovie = {
   slug: "udta-teer",
   type: "movie",
   category: "Bollywood",
-  score: 6.7,
+  score: 6,
   filename: "UdtaTeer.html",
   fileName: "UdtaTeer.html",
   aliases: ["udta-teer.html", "UdtaTeer", "udta-teer"],
@@ -41,12 +41,13 @@ const udtaTeerMovie = {
   editing: "Prerna Saigal",
   boxOffice: {
     budget: "₹50 Crore (Estimated)",
-    worldwideGross: "₹13.23 Crore",
-    domesticGross: "₹12 Crore",
-    overseasGross: "₹1.23 Crore",
+    worldwideGross: "₹33.5 Crore",
+    domesticGross: "₹28.5 Crore (Net: ₹23.8 Crore)",
+    overseasGross: "₹5.0 Crore",
     openingDay: "₹3.89 Crore",
-    verdict: "In Theatres / Opening Weekend Theatrical Run",
-    source: "Bollywood Hungama & Sacnilk",
+    openingWeekend: "₹24.0 Crore Gross (₹19.8 Crore Net)",
+    verdict: "Average / Steady Weekday Momentum",
+    source: "Bollywood Hungama, Sacnilk & Pinkvilla",
     lastUpdated: "October 2026"
   },
   budget: "₹50 Crore",
@@ -64,6 +65,12 @@ const udtaTeerMovie = {
     }
   ],
   ratings: [
+    {
+      source: "OakShow",
+      score: "6/10",
+      url: "https://oakshow.in/UdtaTeer.html",
+      icon: "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-safe.png"
+    },
     {
       source: "IMDb",
       score: "6.7/10",
@@ -408,7 +415,7 @@ async function main() {
     genre: "Spy, Comedy, Action, Thriller",
     language: "Hindi",
     poster: "pics/Films/UdtaTeer/1.jpg",
-    score: 6.7,
+    score: 6,
     filename: "UdtaTeer.html",
     fileName: "UdtaTeer.html",
     releaseDate: "October 23, 2026",

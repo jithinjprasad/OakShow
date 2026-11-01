@@ -14,7 +14,7 @@ const whalefallMovie = {
   slug: "whalefall",
   type: "movie",
   category: "Hollywood",
-  score: 6.8,
+  score: 6,
   filename: "Whalefall.html",
   fileName: "Whalefall.html",
   title: "Whalefall",
@@ -39,11 +39,11 @@ const whalefallMovie = {
   distributor: "20th Century Studios",
   boxOffice: {
     budget: "$60 Million",
-    domesticGross: "$7.8 Million",
-    overseasGross: "$9.7 Million",
-    worldwideGross: "$17.5 Million",
-    openingWeekend: "$7.8 Million (Domestic) / $17.5 Million (Worldwide)",
-    verdict: "Moderate Theatrical Debut / Resilient Word-of-Mouth",
+    domesticGross: "$14.0 Million",
+    overseasGross: "$17.2 Million",
+    worldwideGross: "$31.2 Million",
+    openingWeekend: "$7.84 Million (Domestic) / $17 Million (Worldwide)",
+    verdict: "Below Expectations / High-Concept Creature Feature Struggling against $60M Budget",
     lastUpdated: "October 2026",
     source: "Box Office Mojo, The Numbers & Deadline"
   },
@@ -62,6 +62,12 @@ const whalefallMovie = {
     }
   ],
   ratings: [
+    {
+      source: "OakShow",
+      score: "6/10",
+      url: "https://oakshow.in/Whalefall.html",
+      icon: "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-safe.png"
+    },
     {
       source: "IMDb",
       score: "6.8/10",
@@ -609,7 +615,7 @@ const template = `<!DOCTYPE html>
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "6.8/10",
+    "ratingValue": "6/10",
     "bestRating": "10",
     "ratingCount": "100"
   }

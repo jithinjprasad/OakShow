@@ -93,7 +93,8 @@ if ($Target) {
         "HollywoodReleases2026April.html", "Releases2026April.html",
         "MatchboxTheMovie.html",
         "HollywoodReleases2026October.html", "Releases2026October.html",
-        "Hope2026.html", "StreetFighter2026.html", "TheSocialReckoning.html", "Whalefall.html", "Animals2026.html", "TitansMalayalamMovie.html", "UdtaTeer.html", "Clayface2026.html", "LoveofYourLife.html"
+        "Hope2026.html", "StreetFighter2026.html", "TheSocialReckoning.html", "Whalefall.html", "Animals2026.html", "TitansMalayalamMovie.html", "UdtaTeer.html", "Clayface2026.html", "LoveofYourLife.html",
+        "GodzillaMinusOne.html", "GodzillaMinusZero.html", "Scene2026TamilMovie.html"
     )
     foreach ($rf in $rootHtmls) {
         if (Test-Path "$srcDir\dist\$rf") {
@@ -190,7 +191,13 @@ if ($Target) {
         @{ Src = "$srcDir\pics\Films\UdtaTeer"; Dest = "$workDir\dist\pics\Films\UdtaTeer" },
         @{ Src = "$srcDir\pics\Films\Clayface2026"; Dest = "$workDir\dist\pics\Films\Clayface2026" },
         @{ Src = "$srcDir\pics\Films\LoveofYourLife"; Dest = "$workDir\dist\pics\Films\LoveofYourLife" },
-        @{ Src = "$srcDir\pics\LoveofYourLife"; Dest = "$workDir\dist\pics\LoveofYourLife" }
+        @{ Src = "$srcDir\pics\LoveofYourLife"; Dest = "$workDir\dist\pics\LoveofYourLife" },
+        @{ Src = "$srcDir\pics\Films\GodzillaMinusOne"; Dest = "$workDir\dist\pics\Films\GodzillaMinusOne" },
+        @{ Src = "$srcDir\pics\GodzillaMinusOne"; Dest = "$workDir\dist\pics\GodzillaMinusOne" },
+        @{ Src = "$srcDir\pics\Films\GodzillaMinusZero"; Dest = "$workDir\dist\pics\Films\GodzillaMinusZero" },
+        @{ Src = "$srcDir\pics\GodzillaMinusZero"; Dest = "$workDir\dist\pics\GodzillaMinusZero" },
+        @{ Src = "$srcDir\pics\Films\Scene2026TamilMovie"; Dest = "$workDir\dist\pics\Films\Scene2026TamilMovie" },
+        @{ Src = "$srcDir\pics\Scene2026TamilMovie"; Dest = "$workDir\dist\pics\Scene2026TamilMovie" }
     )
 
     foreach ($m in $mediaDirs) {
