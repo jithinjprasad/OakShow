@@ -1,4 +1,4 @@
-param(
+﻿param(
     [string]$Target = ""
 )
 
@@ -197,7 +197,9 @@ if ($Target) {
         @{ Src = "$srcDir\pics\Films\GodzillaMinusZero"; Dest = "$workDir\dist\pics\Films\GodzillaMinusZero" },
         @{ Src = "$srcDir\pics\GodzillaMinusZero"; Dest = "$workDir\dist\pics\GodzillaMinusZero" },
         @{ Src = "$srcDir\pics\Films\Scene2026TamilMovie"; Dest = "$workDir\dist\pics\Films\Scene2026TamilMovie" },
-        @{ Src = "$srcDir\pics\Scene2026TamilMovie"; Dest = "$workDir\dist\pics\Scene2026TamilMovie" }
+        @{ Src = "$srcDir\pics\Scene2026TamilMovie"; Dest = "$workDir\dist\pics\Scene2026TamilMovie" },
+        @{ Src = "$srcDir\pics\Films\RamayanaPart1"; Dest = "$workDir\dist\pics\Films\RamayanaPart1" },
+        @{ Src = "$srcDir\pics\RamayanaPart1"; Dest = "$workDir\dist\pics\RamayanaPart1" }
     )
 
     foreach ($m in $mediaDirs) {

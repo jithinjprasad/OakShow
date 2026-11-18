@@ -1,24 +1,5 @@
 [
   {
-    "id": "Scene2026TamilMovie",
-    "slug": "scene-2026-tamil-movie",
-    "title": "Scene",
-    "type": "movie",
-    "category": "Indian",
-    "year": "2026",
-    "genre": "Crime, Action, Comedy, Thriller",
-    "language": "Tamil",
-    "poster": "pics/Films/Scene2026TamilMovie/1.jpeg",
-    "score": null,
-    "filename": "Scene2026TamilMovie.html",
-    "fileName": "Scene2026TamilMovie.html",
-    "releaseDate": "November 6, 2026",
-    "status": "upcoming",
-    "director": "Jithu Madhavan",
-    "url": "Scene2026TamilMovie.html",
-    "ratings": []
-  },
-  {
     "id": "GodzillaMinusZero",
     "slug": "godzilla-minus-zero",
     "title": "Godzilla Minus Zero",
@@ -44,15 +25,129 @@
       },
       {
         "source": "Rotten Tomatoes",
-        "score": "92%",
+        "score": "90%",
         "url": "https://www.rottentomatoes.com/m/godzilla_minus_zero",
         "icon": "pics/RatingSiteLogos/rotten-tomatoes-certified-fresh.png"
       },
       {
-        "source": "Metacritic",
-        "score": "78/100",
-        "url": "https://www.metacritic.com/movie/godzilla-minus-zero/",
-        "icon": "pics/RatingSiteLogos/metacritic.png"
+        "source": "IMDb",
+        "score": "7.9/10",
+        "url": "https://www.imdb.com/title/tt34384661/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      }
+    ]
+  },
+  {
+    "id": "RamayanaPart1",
+    "slug": "ramayanapart1",
+    "title": "Ramayana: Part 1",
+    "type": "movie",
+    "category": "Indian",
+    "year": "2026",
+    "genre": "Epic, Mythological, Action, Fantasy, Adventure",
+    "language": "Hindi",
+    "poster": "pics/Films/RamayanaPart1/1.jpg",
+    "score": 9.7,
+    "filename": "RamayanaPart1.html",
+    "fileName": "RamayanaPart1.html",
+    "releaseDate": "November 5, 2026",
+    "status": "released",
+    "director": "Nitesh Tiwari",
+    "url": "RamayanaPart1.html",
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "9.7/10",
+        "url": "https://oakshow.in/RamayanaPart1.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "8.2/10",
+        "url": "https://www.imdb.com/title/tt27988879/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Rotten Tomatoes",
+        "score": "78%",
+        "url": "https://www.rottentomatoes.com/m/ramayana_rise_of_a_legend",
+        "icon": "pics/RatingSiteLogos/rotten-tomatoes-fresh.png"
+      }
+    ]
+  },
+  {
+    "id": "Scene2026TamilMovie",
+    "slug": "scene-2026-tamil-movie",
+    "title": "Scene",
+    "type": "movie",
+    "category": "Indian",
+    "year": "2026",
+    "genre": "Crime, Action, Comedy, Thriller",
+    "language": "Tamil",
+    "poster": "pics/Films/Scene2026TamilMovie/1.jpeg",
+    "score": 8,
+    "filename": "Scene2026TamilMovie.html",
+    "fileName": "Scene2026TamilMovie.html",
+    "releaseDate": "November 6, 2026",
+    "status": "released",
+    "director": "Jithu Madhavan",
+    "url": "Scene2026TamilMovie.html",
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "8/10",
+        "url": "https://oakshow.in/Scene2026TamilMovie.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "8.2/10",
+        "url": "https://www.imdb.com/title/tt38192494/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Times of India",
+        "score": "4/5",
+        "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movie-reviews/scene/movie-review/135594643.cms",
+        "icon": "pics/RatingSiteLogos/times-of-india.ico"
+      }
+    ]
+  },
+  {
+    "id": "Jailer2",
+    "slug": "jailer-2",
+    "title": "Jailer 2",
+    "type": "movie",
+    "category": "Indian",
+    "year": "2026",
+    "genre": "Action, Crime, Thriller, Comedy",
+    "language": "Tamil",
+    "score": 7.2,
+    "poster": "pics/Films/Jailer2/1.jpeg",
+    "filename": "Jailer2.html",
+    "fileName": "Jailer2.html",
+    "releaseDate": "October 15, 2026",
+    "status": "released",
+    "director": "Nelson Dilipkumar",
+    "url": "Jailer2.html",
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "7.2/10",
+        "url": "https://oakshow.in/Jailer2.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-safe.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "8.1/10",
+        "url": "https://www.imdb.com/title/tt33318732/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Rotten Tomatoes",
+        "score": "91%",
+        "url": "https://www.rottentomatoes.com/m/jailer_2",
+        "icon": "pics/RatingSiteLogos/rotten-tomatoes-certified-fresh.png"
       }
     ]
   },
@@ -563,19 +658,6 @@
     "url": "StreetFighter2026.html"
   },
   {
-    "id": "Jailer2",
-    "title": "Jailer 2",
-    "type": "movie",
-    "category": "Indian",
-    "year": "2026",
-    "genre": "Action, Crime, Thriller, Comedy",
-    "language": "Tamil",
-    "score": 7.2,
-    "poster": "pics/Films/Jailer2/1.jpeg",
-    "status": "released",
-    "url": "Jailer2.html"
-  },
-  {
     "id": "MatchboxTheMovie",
     "title": "Matchbox: The Movie",
     "type": "movie",
@@ -863,18 +945,6 @@
     "score": 7,
     "poster": "pics/Films/Runner/1.jpg",
     "status": "released"
-  },
-  {
-    "id": "RamayanaPart1",
-    "title": "Ramayana: Part 1",
-    "type": "movie",
-    "category": "Indian",
-    "year": "2026",
-    "genre": "Epic, Mythological, Action, Fantasy, Adventure",
-    "language": "Hindi",
-    "score": null,
-    "poster": "pics/Films/RamayanaPart1/1.jpg",
-    "status": "upcoming"
   },
   {
     "id": "VishwanathandSons",

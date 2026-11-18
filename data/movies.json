@@ -1,10 +1,844 @@
 [
   {
+    "id": "GodzillaMinusZero",
+    "slug": "godzilla-minus-zero",
+    "type": "movie",
+    "category": "International",
+    "score": 8,
+    "filename": "GodzillaMinusZero.html",
+    "fileName": "GodzillaMinusZero.html",
+    "aliases": [
+      "GodzillaMinusZero",
+      "GodzillaMinus0",
+      "Godzilla-Minus-Zero",
+      "GojiraMinusZero"
+    ],
+    "title": "Godzilla Minus Zero",
+    "metaTitle": "Godzilla Minus Zero (2026) All Ratings, Reviews, Songs, Videos, Bookings and News — OakShow",
+    "description": "Set in 1949 post-war Japan, Kōichi Shikishima and the Large-Scale Disaster Response Bureau face an existential aerial nightmare when the golden three-headed extraterrestrial dragon King Ghidorah emerges from a meteorite, forcing Godzilla to regenerate and resurface in Takashi Yamazaki's epic sequel.",
+    "plot": "In 1949, two years after Godzilla was defeated in Sagami Bay, post-war Japan is slowly rebuilding from the devastation of World War II and the monster's initial rampage. Former kamikaze pilot Kōichi Shikishima (Ryunosuke Kamiki) has married Noriko (Minami Hamabe), who survived Godzilla's Ginza atomic attack with mysterious cellular resilience, and together they raise their adopted daughter Akiko with support from neighbor Sumiko Ōta (Sakura Ando). Kenji Noda (Hidetaka Yoshioka), now director of the Japanese government's Large-Scale Disaster Response Bureau, works alongside minesweeper captain Seiji Akitsu (Kuranosuke Sasaki), young deckhand Shirō Mizushima (Yuki Yamada), and former destroyer commander Tatsuo Hotta (Miou Tanaka) to fortify coastal defenses.\n\nA terrifying new crisis strikes when a meteorite crash unleashes a dragon-like extraterrestrial organism that rapidly evolves into a colossal three-headed golden titan—King Ghidorah. Traumatized Hiroshima survivor and biologist Kanji Murakami (Min Tanaka) and meteorologist Makoto Aoyama (Masami Nagasawa), alongside Dr. Ogata (Jun Kunimura), join Noda's bureau as Ghidorah's hurricane-force winds and gravitational lightning beams decimate conventional military defenses. Drawn by the apex threat, a regenerated and even more ferocious Godzilla rises from the ocean depths. Realizing humanity cannot survive Ghidorah alone, Noda and Shikishima spearhead a desperate strategy to lure the two titans into a cataclysmic turf war while protecting Japan from total annihilation.",
+    "language": "Japanese, English",
+    "releaseDate": "November 3, 2026",
+    "year": "2026",
+    "status": "released",
+    "genre": "Action, Sci-Fi, Monster, Kaiju, Period Drama, Horror",
+    "duration": "2hr 15min",
+    "certificate": "R / 15+",
+    "director": "Takashi Yamazaki",
+    "writer": "Takashi Yamazaki",
+    "basedOn": "Godzilla created by Toho Co., Ltd.",
+    "producers": "Kazuaki Kishida, Gō Abe, Keiichirō Moriya",
+    "productionCompanies": "Toho Studios, Robot Communications",
+    "distributor": "Toho (Japan), GKIDS (North America)",
+    "distributors": "Toho, GKIDS",
+    "cinematography": "Kōzō Shibasaki",
+    "editing": "Ryūji Miyajima",
+    "musicDirector": "Naoki Satō",
+    "visualEffects": "Takashi Yamazaki, Kiyoko Shibuya, Takayuki Ueki, Eishin Okubo (Shirogumi)",
+    "budget": "$25–30 Million",
+    "boxOffice": {
+      "budget": "$25–30 Million",
+      "worldwideGross": "$104.8+ Million",
+      "domesticGross": "$49.8 Million (North America)",
+      "indiaGross": "$49.8 Million (North America Domestic)",
+      "overseasGross": "$55.0+ Million (International & Japan)",
+      "openingWeekend": "$31.6 Million (North America) / $21.3 Million Global IMAX",
+      "verdict": "Commercial Success",
+      "lastUpdated": "November 2026",
+      "source": "Wikipedia / Box Office Mojo / Associated Press / Forbes / Koimoi"
+    },
+    "poster": "pics/Films/GodzillaMinusZero/1.jpg",
+    "banner": "pics/Films/GodzillaMinusZero/2.jpg",
+    "gallery": [
+      {
+        "src": "pics/Films/GodzillaMinusZero/1.jpg",
+        "alt": "Godzilla Minus Zero Official Theatrical Poster"
+      },
+      {
+        "src": "pics/Films/GodzillaMinusZero/2.jpg",
+        "alt": "Godzilla Minus Zero Official Key Art Banner"
+      }
+    ],
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "8/10",
+        "url": "https://oakshow.in/GodzillaMinusZero.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png"
+      },
+      {
+        "source": "Rotten Tomatoes",
+        "score": "90%",
+        "url": "https://www.rottentomatoes.com/m/godzilla_minus_zero",
+        "icon": "pics/RatingSiteLogos/rotten-tomatoes-certified-fresh.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "7.9/10",
+        "url": "https://www.imdb.com/title/tt34384661/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "The Telegraph",
+        "score": "4/5",
+        "url": "https://www.telegraph.co.uk/films/0/godzilla-minus-zero-review/",
+        "icon": "pics/RatingSiteLogos/telegraph.ico"
+      },
+      {
+        "source": "The Guardian",
+        "score": "4/5",
+        "url": "https://www.theguardian.com/film/2026/sep/26/godzilla-minus-zero-review-new-york-film-festival",
+        "icon": "pics/RatingSiteLogos/the-guardian.png"
+      },
+      {
+        "source": "Den of Geek",
+        "score": "4/5",
+        "url": "https://www.denofgeek.com/movies/godzilla-minus-zero-review-kaiju/",
+        "icon": "pics/RatingSiteLogos/denofgeek.ico"
+      },
+      {
+        "source": "Roger Ebert",
+        "score": "3/4",
+        "url": "https://www.rogerebert.com/reviews/godzilla-minus-zero-toho-film-review-2026",
+        "icon": "pics/RatingSiteLogos/rogerebert.ico"
+      },
+      {
+        "source": "Metacritic",
+        "score": "74/100",
+        "url": "https://www.metacritic.com/movie/godzilla-minus-zero/",
+        "icon": "pics/RatingSiteLogos/metacritic.png"
+      },
+      {
+        "source": "IGN",
+        "score": "7/10",
+        "url": "https://www.ign.com/articles/godzilla-minus-zero-review",
+        "icon": "pics/RatingSiteLogos/ign.png"
+      },
+      {
+        "source": "Common Sense Media",
+        "score": "3/5",
+        "url": "https://www.commonsensemedia.org/movie-reviews/godzilla-minus-zero",
+        "icon": "pics/RatingSiteLogos/common-sense-media.png"
+      }
+    ],
+    "awards": [],
+    "cast": [
+      {
+        "actor": "Ryunosuke Kamiki",
+        "role": "Kōichi Shikishima",
+        "description": "Former kamikaze pilot who survived the 1947 Godzilla encounter and takes to the skies again"
+      },
+      {
+        "actor": "Minami Hamabe",
+        "role": "Noriko Shikishima",
+        "description": "Kōichi's wife whose mysterious cellular regeneration ties her to the kaiju phenomenon"
+      },
+      {
+        "actor": "Hidetaka Yoshioka",
+        "role": "Kenji Noda",
+        "description": "Director of the Japanese government's Large-Scale Disaster Response Bureau"
+      },
+      {
+        "actor": "Min Tanaka",
+        "role": "Kanji Murakami",
+        "description": "Hiroshima survivor and biologist who analyzes the extraterrestrial biology of Ghidorah"
+      },
+      {
+        "actor": "Masami Nagasawa",
+        "role": "Makoto Aoyama",
+        "description": "Top meteorologist tracking Ghidorah's atmospheric and electromagnetic anomalies"
+      },
+      {
+        "actor": "Jun Kunimura",
+        "role": "Dr. Ogata",
+        "description": "Senior scientist advising the government and disaster response team"
+      },
+      {
+        "actor": "Yuki Yamada",
+        "role": "Shirō Mizushima",
+        "description": "Returning deckhand veteran assisting the disaster bureau's frontline naval team"
+      },
+      {
+        "actor": "Kuranosuke Sasaki",
+        "role": "Seiji Akitsu",
+        "description": "Seasoned minesweeper captain leading coastal defense and evacuation operations"
+      },
+      {
+        "actor": "Sakura Ando",
+        "role": "Sumiko Ōta",
+        "description": "Runs a post-war community orphanage and looks after Akiko during the crisis"
+      },
+      {
+        "actor": "Miou Tanaka",
+        "role": "Captain Tatsuo Hotta",
+        "description": "Former destroyer captain coordinating volunteer naval defense tactics"
+      }
+    ],
+    "trailers": [
+      {
+        "title": "Main Trailer",
+        "url": "https://www.youtube.com/watch?v=kw0YhiqOPFg",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/kw0YhiqOPFg",
+        "youtubeId": "kw0YhiqOPFg",
+        "type": "Trailer"
+      },
+      {
+        "title": "Teaser / Trailer 2",
+        "url": "https://www.youtube.com/watch?v=pWJjYoqVSjQ",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/pWJjYoqVSjQ",
+        "youtubeId": "pWJjYoqVSjQ",
+        "type": "Teaser"
+      }
+    ],
+    "videos": [
+      {
+        "title": "Main Trailer",
+        "url": "https://www.youtube.com/watch?v=kw0YhiqOPFg",
+        "youtubeId": "kw0YhiqOPFg"
+      },
+      {
+        "title": "Teaser / Trailer 2",
+        "url": "https://www.youtube.com/watch?v=pWJjYoqVSjQ",
+        "youtubeId": "pWJjYoqVSjQ"
+      }
+    ],
+    "trailerLink": "https://www.youtube.com/watch?v=kw0YhiqOPFg",
+    "music": [
+      {
+        "provider": "Spotify",
+        "url": "https://open.spotify.com/playlist/3yf5afAe4cnPgxPQ69yTSH",
+        "icon": "pics/MusicWebsiteLogos/spotify.png",
+        "label": "Listen to Godzilla Minus Zero Music on Spotify"
+      },
+      {
+        "provider": "Apple Music",
+        "url": "https://music.apple.com/us/album/godzilla-minus-zero-trailer-music-single/6810224000",
+        "icon": "pics/MusicWebsiteLogos/itunes.png",
+        "label": "Listen to Godzilla Minus Zero Music on Apple Music"
+      }
+    ],
+    "watchOnline": [],
+    "bookings": [
+      {
+        "provider": "BookMyShow",
+        "url": "https://in.bookmyshow.com/movies/godzilla-minus-zero/ET00524518",
+        "icon": "pics/BookngWebSiteLogos/book-my-show.png",
+        "label": "Book Tickets on BookMyShow",
+        "rank": 1
+      },
+      {
+        "provider": "District",
+        "url": "https://www.district.in/movies/godzilla-minus-zero-movie-tickets-MV219297?srsltid=AYCX9vLcoOwLvx2aF49HqhNA_K0thvr6yC-IwubQ8fQFLMkHSeFizQt8",
+        "icon": "pics/BookngWebSiteLogos/district.png",
+        "label": "Book Tickets on District",
+        "rank": 2
+      },
+      {
+        "provider": "TicketNew",
+        "url": "https://ticketnew.com/movies/godzilla-minus-zero-movie-detail-219297",
+        "icon": "pics/BookngWebSiteLogos/ticket-new.png",
+        "label": "Book Tickets on TicketNew",
+        "rank": 3
+      },
+      {
+        "provider": "Fandango",
+        "url": "https://www.fandango.com/godzilla-minus-zero-2026-243973/movie-overview",
+        "icon": "pics/BookngWebSiteLogos/fandango.png",
+        "label": "Book Tickets on Fandango",
+        "rank": 4
+      },
+      {
+        "provider": "Cineworld",
+        "url": "https://www.cineworld.co.uk/films/1000014492-godzilla-minus-zero/",
+        "icon": "pics/BookngWebSiteLogos/cineworld.png",
+        "label": "Book Tickets on Cineworld",
+        "rank": 5
+      }
+    ],
+    "articles": [
+      {
+        "headline": "Godzilla Minus Zero movie review & film summary (2026) — A breathtaking kaiju clash of titanic proportions",
+        "url": "https://www.rogerebert.com/reviews/godzilla-minus-zero-toho-film-review-2026",
+        "author": "Roger Ebert",
+        "date": "November 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Godzilla Minus Zero review – Takashi Yamazaki's grand, visceral kaiju sequel electrifies New York Film Festival",
+        "url": "https://www.theguardian.com/film/2026/sep/26/godzilla-minus-zero-review-new-york-film-festival",
+        "author": "The Guardian",
+        "date": "September 26, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "'Godzilla Minus Zero' Roars To Life In Early Reviews For 2026 Sequel",
+        "url": "https://www.forbes.com/sites/markhughes/2026/10/31/godzilla-minus-zero-roars-to-life-in-early-reviews-for-2026-sequel/",
+        "author": "Forbes",
+        "date": "October 31, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Godzilla Minus Zero Review: A Towering Kaiju Clash Worthy of Its Oscar-Winning Predecessor",
+        "url": "https://www.denofgeek.com/movies/godzilla-minus-zero-review-kaiju/",
+        "author": "Den of Geek",
+        "date": "November 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Godzilla Minus Zero, review: Takashi Yamazaki's monster sequel delivers thunderous spectacle",
+        "url": "https://www.telegraph.co.uk/films/0/godzilla-minus-zero-review/",
+        "author": "The Telegraph",
+        "date": "November 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "What Is The Best Cinema Format For 'Godzilla Minus Zero'?",
+        "url": "https://www.forbes.com/sites/bennyhareven/2026/10/30/what-is-the-best-cinema-format-for-godzilla-minus-zero/",
+        "author": "Forbes",
+        "date": "October 30, 2026",
+        "section": "News"
+      },
+      {
+        "headline": "Godzilla Minus Zero Crashes Tokyo Film Festival with Ryunosuke Kamiki & Minami Hamabe",
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/godzilla-minus-zero-crashes-tokyo-film-festival-ryunosuke-kamiki-minami-hamabe-1236744328/",
+        "author": "The Hollywood Reporter",
+        "date": "October 2026",
+        "section": "News"
+      }
+    ],
+    "similar": [
+      {
+        "title": "Godzilla Minus One",
+        "link": "GodzillaMinusOne.html",
+        "poster": "pics/Films/GodzillaMinusOne/1.jpg"
+      },
+      {
+        "title": "Godzilla vs. Kong",
+        "link": "GodzillavsKong.html",
+        "poster": "pics/Films/GodzillavsKong/2.jpg"
+      },
+      {
+        "title": "Godzilla: King of the Monsters",
+        "link": "GodzillaKingoftheMonsters.html",
+        "poster": "pics/Films/GodzillaKingoftheMonsters/2.jpg"
+      },
+      {
+        "title": "Pacific Rim Uprising",
+        "link": "PacificRimUprising.html",
+        "poster": "pics/Films/PacificRimUprising/1.jpg"
+      },
+      {
+        "title": "The Meg",
+        "link": "Meg.html",
+        "poster": "pics/Films/Meg/1.jpg"
+      },
+      {
+        "title": "Rampage (2018 film)",
+        "link": "Rampage.html",
+        "poster": "pics/Films/Rampage/1.jpg"
+      },
+      {
+        "title": "Jurassic World: Fallen Kingdom",
+        "link": "JurassicWorldFallenKingdom.html",
+        "poster": "pics/Films/JurassicWorldFallenKingdom/1.jpg"
+      },
+      {
+        "title": "The Predator (film)",
+        "link": "ThePredator.html",
+        "poster": "pics/Films/ThePredator/1.jpg"
+      },
+      {
+        "title": "Venom (2018 film)",
+        "link": "Venom.html",
+        "poster": "pics/Films/Venom/1.jpg"
+      }
+    ],
+    "wikipedia": "https://en.wikipedia.org/wiki/Godzilla_Minus_Zero",
+    "imdb": "https://www.imdb.com/title/tt34384661/",
+    "filePath": "E:/OakShow/GodzillaMinusZero.html"
+  },
+  {
+    "id": "RamayanaPart1",
+    "slug": "ramayanapart1",
+    "type": "movie",
+    "category": "Indian",
+    "score": 9.7,
+    "filename": "RamayanaPart1.html",
+    "fileName": "RamayanaPart1.html",
+    "aliases": [
+      "ramayana-part-1",
+      "ramayanapart1",
+      "ramayana-part1",
+      "ramayana-1",
+      "ramayana"
+    ],
+    "title": "Ramayana: Part 1",
+    "metaTitle": "Ramayana: Part 1 (2026) All Ratings, Reviews, Songs, Videos, Bookings and News — OakShow",
+    "description": "Directed by Nitesh Tiwari, the first installment of the monumental live-action adaptation of Valmiki's epic Ramayana chronicles Prince Rama's noble upbringing in Ayodhya, his marriage to Princess Sita of Mithila, his fourteen-year exile into the Dandakaranya forest, and the fateful conflict sparked by the demon king Ravana of Lanka.",
+    "plot": "Based on Sage Valmiki's ancient Sanskrit epic, Ramayana: Part 1 (released internationally as Ramayana: Rise of a Legend) covers the first three kāṇḍas of the epic. Guided by Maharishi Vishwamitra, young Prince Rama of Ayodhya (Ranbir Kapoor) demonstrates extraordinary martial and spiritual prowess, slaying the demoness Tadaka and protecting sacred rituals. Journeying to Mithila, Rama strings the divine bow of Lord Shiva (Pinaka) at a royal swayamvara to win the hand of Princess Sita (Sai Pallavi).\n\nUpon returning to Ayodhya, palace intrigue orchestrated by Manthara and Queen Kaikeyi (Lara Dutta) compels King Dasharatha (Arun Govil) to banish Rama to a fourteen-year forest exile. Accompanied by his devoted wife Sita and loyal younger brother Lakshmana (Ravi Dubey), Rama embraces an ascetic life in the Dandakaranya forest. Their tranquil exile turns into an epic confrontation after an encounter with Surpanakha (Rakul Preet Singh) draws the wrath of her formidable brother Ravana (Yash), the Rakshasa king of Lanka, culminating in the abduction of Sita and the rise of Hanuman (Sunny Deol) as Rama's greatest ally.",
+    "language": "Hindi",
+    "releaseDate": "November 5, 2026",
+    "year": "2026",
+    "status": "released",
+    "genre": "Epic, Mythological, Action, Fantasy, Adventure",
+    "duration": "2hr 58min",
+    "certificate": "U/A",
+    "director": "Nitesh Tiwari",
+    "writer": "Nitesh Tiwari, Shridhar Raghavan",
+    "basedOn": "Ramayana by Sage Valmiki",
+    "producers": "Namit Malhotra, Yash",
+    "productionCompanies": "Prime Focus Studios, Monster Mind Creations",
+    "musicDirector": "Hans Zimmer, A. R. Rahman",
+    "budget": "₹2,000 crore (~$210–240 million)",
+    "boxOffice": {
+      "budget": "₹2,000 crore (~$210–240 million)",
+      "worldwideGross": "₹1,505–1,510 crore (~$180 million)",
+      "indiaGross": "₹1,000+ crore (₹835–837 crore India Net)",
+      "overseasGross": "₹500+ crore",
+      "openingWeekend": "₹230+ crore",
+      "verdict": "Commercial Success / Blockbuster",
+      "lastUpdated": "November 2026",
+      "source": "Wikipedia / Sacnilk / Koimoi / Bollywood Hungama / ETV Bharat"
+    },
+    "poster": "pics/Films/RamayanaPart1/1.jpg",
+    "banner": "pics/Films/RamayanaPart1/2.jpg",
+    "gallery": [
+      {
+        "src": "pics/Films/RamayanaPart1/1.jpg",
+        "alt": "Ramayana: Part 1 Official Theatrical Poster"
+      },
+      {
+        "src": "pics/Films/RamayanaPart1/2.jpg",
+        "alt": "Ramayana: Part 1 Grand Motion Poster Banner"
+      },
+      {
+        "src": "pics/Films/RamayanaPart1/3.jpg",
+        "alt": "Ranbir Kapoor as Lord Rama and Sai Pallavi as Sita"
+      }
+    ],
+    "awards": [],
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "9.7/10",
+        "url": "https://oakshow.in/RamayanaPart1.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "8.2/10",
+        "url": "https://www.imdb.com/title/tt27988879/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Rotten Tomatoes",
+        "score": "78%",
+        "url": "https://www.rottentomatoes.com/m/ramayana_rise_of_a_legend",
+        "icon": "pics/RatingSiteLogos/rotten-tomatoes-fresh.png"
+      },
+      {
+        "source": "Times of India",
+        "score": "4.5/5",
+        "url": "https://timesofindia.indiatimes.com/entertainment/hindi/movie-reviews/ramayana-rise-of-a-legend/movie-review/135561385.cms",
+        "icon": "pics/RatingSiteLogos/times-of-india.ico"
+      },
+      {
+        "source": "The Guardian",
+        "score": "4/5",
+        "url": "https://www.theguardian.com/film/2026/nov/04/ramayana-rise-of-a-legend-review-indias-most-expensive-film-ever-becomes-spectacular-huge-scale-epic",
+        "icon": "pics/RatingSiteLogos/the-guardian.png"
+      },
+      {
+        "source": "India Today",
+        "score": "4/5",
+        "url": "https://www.indiatoday.in/movies/reviews/story/ramayana-part-1-review-ranbirs-rama-yashs-ravana-in-a-spellbinding-epic-for-the-ages-3032286-2026-11-05",
+        "icon": "pics/RatingSiteLogos/india-today.ico"
+      },
+      {
+        "source": "Hindustan Times",
+        "score": "4/5",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/ramayana-part-1-review-yash-ranbir-kapoor-sai-pallavis-spectacular-film-breathes-new-life-into-an-epic-we-know-by-heart-101793853147143.html",
+        "icon": "pics/RatingSiteLogos/hindustan-times.png"
+      },
+      {
+        "source": "Common Sense Media",
+        "score": "3/5",
+        "url": "https://www.commonsensemedia.org/movie-reviews/ramayana-rise-of-a-legend",
+        "icon": "pics/RatingSiteLogos/common-sense-media.png"
+      },
+      {
+        "source": "NDTV",
+        "score": "3/5",
+        "url": "https://www.ndtv.com/entertainment/ramayana-review-spectacle-overshadows-substance-in-ranbir-kapoor-and-yash-film-3-stars-12285603",
+        "icon": "pics/RatingSiteLogos/ndtv.ico"
+      },
+      {
+        "source": "The Indian Express",
+        "score": "3/5",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/ramayana-part-1-movie-review-ranbir-kapoor-namit-malhotra-perfect-epic-for-kalyuga-10951499/",
+        "icon": "pics/RatingSiteLogos/indian-express.png"
+      },
+      {
+        "source": "Metacritic",
+        "score": "58/100",
+        "url": "https://www.metacritic.com/movie/ramayana-rise-of-a-legend/",
+        "icon": "pics/RatingSiteLogos/metacritic.png"
+      },
+      {
+        "source": "IGN",
+        "score": "4/10",
+        "url": "https://www.ign.com/articles/ramayana-rise-of-a-legend-review",
+        "icon": "pics/RatingSiteLogos/ign.png"
+      },
+      {
+        "source": "Roger Ebert",
+        "score": "1/4",
+        "url": "https://www.rogerebert.com/reviews/ramayana-rise-of-a-legend-india-movie-review-2026",
+        "icon": "pics/RatingSiteLogos/rogerebert.ico"
+      }
+    ],
+    "cast": [
+      {
+        "actor": "Ranbir Kapoor",
+        "role": "Prince Rama / Parshuram",
+        "description": "Prince of Ayodhya, the righteous avatar of Lord Vishnu"
+      },
+      {
+        "actor": "Sai Pallavi",
+        "role": "Sita",
+        "description": "Princess of Mithila, consort of Lord Rama and incarnation of Goddess Lakshmi"
+      },
+      {
+        "actor": "Yash",
+        "role": "Ravana",
+        "description": "The formidable scholar and Rakshasa king of Lanka"
+      },
+      {
+        "actor": "Sunny Deol",
+        "role": "Hanuman",
+        "description": "The mighty Vanara devotee and ally of Lord Rama"
+      },
+      {
+        "actor": "Ravi Dubey",
+        "role": "Lakshmana",
+        "description": "Devoted younger brother and loyal companion of Rama"
+      },
+      {
+        "actor": "Adinath Kothare",
+        "role": "Bharata",
+        "description": "Younger brother of Rama"
+      },
+      {
+        "actor": "Arun Govil",
+        "role": "King Dasharatha",
+        "description": "King of Ayodhya and father of Rama"
+      },
+      {
+        "actor": "Lara Dutta",
+        "role": "Queen Kaikeyi",
+        "description": "Queen of Ayodhya whose boons trigger Rama's exile"
+      },
+      {
+        "actor": "Rakul Preet Singh",
+        "role": "Surpanakha",
+        "description": "Sister of Ravana whose malice provokes the epic conflict"
+      },
+      {
+        "actor": "Vivek Oberoi",
+        "role": "Vidyutjihva",
+        "description": "Danava warrior and husband of Surpanakha"
+      },
+      {
+        "actor": "Kajal Aggarwal",
+        "role": "Mandodari",
+        "description": "Queen of Lanka and consort of Ravana"
+      },
+      {
+        "actor": "Anupam Kher",
+        "role": "Key Role",
+        "description": "Revered sage in the epic narrative"
+      },
+      {
+        "actor": "Rajiv Kumar",
+        "role": "King Janaka",
+        "description": "King of Mithila and father of Sita"
+      },
+      {
+        "actor": "Kunal Kapoor",
+        "role": "Lord Indra",
+        "description": "King of the Devas"
+      },
+      {
+        "actor": "Shishir Sharma",
+        "role": "Sage Vashistha",
+        "description": "Royal guru of the Ikshvaku dynasty"
+      }
+    ],
+    "trailers": [
+      {
+        "title": "Trailer (English)",
+        "url": "https://www.youtube.com/watch?v=74nF-FWAS6M",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/74nF-FWAS6M",
+        "youtubeId": "74nF-FWAS6M",
+        "type": "Trailer"
+      },
+      {
+        "title": "Trailer (Hindi)",
+        "url": "https://www.youtube.com/watch?v=1zip1rNaNYs",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/1zip1rNaNYs",
+        "youtubeId": "1zip1rNaNYs",
+        "type": "Trailer"
+      },
+      {
+        "title": "The Introduction",
+        "url": "https://www.youtube.com/watch?v=8HiWKbDTc7w",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/8HiWKbDTc7w",
+        "youtubeId": "8HiWKbDTc7w",
+        "type": "Teaser"
+      },
+      {
+        "title": "Rama Teaser",
+        "url": "https://www.youtube.com/watch?v=YleIZgpTF6w",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/YleIZgpTF6w",
+        "youtubeId": "YleIZgpTF6w",
+        "type": "Teaser"
+      },
+      {
+        "title": "Jai Jai Ram (Song)",
+        "url": "https://www.youtube.com/watch?v=yWNPxS0sXnE",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/yWNPxS0sXnE",
+        "youtubeId": "yWNPxS0sXnE",
+        "type": "Song"
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=74nF-FWAS6M",
+        "youtubeId": "74nF-FWAS6M",
+        "title": "Trailer (English)"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=1zip1rNaNYs",
+        "youtubeId": "1zip1rNaNYs",
+        "title": "Trailer (Hindi)"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=8HiWKbDTc7w",
+        "youtubeId": "8HiWKbDTc7w",
+        "title": "The Introduction"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=YleIZgpTF6w",
+        "youtubeId": "YleIZgpTF6w",
+        "title": "Rama Teaser"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=yWNPxS0sXnE",
+        "youtubeId": "yWNPxS0sXnE",
+        "title": "Jai Jai Ram (Song)"
+      }
+    ],
+    "trailerLink": "https://www.youtube.com/watch?v=74nF-FWAS6M",
+    "music": [
+      {
+        "provider": "Spotify",
+        "url": "https://open.spotify.com/playlist/4gl2SNyUTz2tw9K59E5sjA",
+        "icon": "pics/MusicWebsiteLogos/spotify.png",
+        "language": "Hindi",
+        "label": "Stream Songs on Spotify"
+      },
+      {
+        "provider": "Apple Music",
+        "url": "https://music.apple.com/in/album/jai-jai-ram-from-ramayana-single/6811746467",
+        "icon": "pics/MusicWebsiteLogos/itunes.png",
+        "language": "Hindi",
+        "label": "Listen on Apple Music"
+      },
+      {
+        "provider": "JioSaavn",
+        "url": "https://www.jiosaavn.com/album/jai-jai-ram-from-ramayana/VYCMBfSRsuY_",
+        "icon": "pics/MusicWebsiteLogos/saavn.png",
+        "language": "Hindi",
+        "label": "Stream on JioSaavn"
+      }
+    ],
+    "watchOnline": [],
+    "bookings": [
+      {
+        "provider": "BookMyShow",
+        "url": "https://in.bookmyshow.com/movies/calicut/ramayana/ET00451914",
+        "icon": "pics/BookngWebSiteLogos/book-my-show.png",
+        "label": "Book on BookMyShow",
+        "rank": 1
+      },
+      {
+        "provider": "District",
+        "url": "https://www.district.in/movies/ramayana-movie-tickets-MV176276?srsltid=AU7gw4VocXazaAxxJmXfgbqMj_ekW57aqLRHGla7ogQY-cNOXyF95kNI",
+        "icon": "pics/BookngWebSiteLogos/district.png",
+        "label": "Book on District",
+        "rank": 2
+      },
+      {
+        "provider": "TicketNew",
+        "url": "https://ticketnew.com/movies/ramayana-movie-detail-176276",
+        "icon": "pics/BookngWebSiteLogos/ticket-new.png",
+        "label": "Book on TicketNew",
+        "rank": 3
+      },
+      {
+        "provider": "Fandango",
+        "url": "https://www.fandango.com/ramayana-2026-245446/movie-overview",
+        "icon": "pics/BookngWebSiteLogos/fandango.png",
+        "label": "Book on Fandango",
+        "rank": 4
+      },
+      {
+        "provider": "Eventbrite",
+        "url": "https://www.eventbrite.nl/e/rama-rasaamritam-tickets-2000293240930",
+        "icon": "pics/BookngWebSiteLogos/eventbrite.png",
+        "label": "Book on Eventbrite",
+        "rank": 5
+      }
+    ],
+    "articles": [
+      {
+        "headline": "Ramayana Part 1 review: Yash, Ranbir Kapoor, Sai Pallavi's spectacular film breathes new life into an epic we know by heart",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/ramayana-part-1-review-yash-ranbir-kapoor-sai-pallavis-spectacular-film-breathes-new-life-into-an-epic-we-know-by-heart-101793853147143.html",
+        "author": "Hindustan Times",
+        "date": "November 5, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Ramayana Part 1 movie review: Ranbir Kapoor, Namit Malhotra deliver the perfect epic for Kalyuga",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/ramayana-part-1-movie-review-ranbir-kapoor-namit-malhotra-perfect-epic-for-kalyuga-10951499/",
+        "author": "The Indian Express",
+        "date": "November 5, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Ramayana Part 1 Review: Ranbir's Rama, Yash's Ravana in a spellbinding epic for the ages",
+        "url": "https://www.indiatoday.in/movies/reviews/story/ramayana-part-1-review-ranbirs-rama-yashs-ravana-in-a-spellbinding-epic-for-the-ages-3032286-2026-11-05",
+        "author": "India Today",
+        "date": "November 5, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Ramayana Review: Spectacle Overshadows Substance In Ranbir Kapoor And Yash Film",
+        "url": "https://www.ndtv.com/entertainment/ramayana-review-spectacle-overshadows-substance-in-ranbir-kapoor-and-yash-film-3-stars-12285603",
+        "author": "NDTV",
+        "date": "November 5, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Ramayana: Rise of a Legend Movie Review (2026)",
+        "url": "https://www.rogerebert.com/reviews/ramayana-rise-of-a-legend-india-movie-review-2026",
+        "author": "Roger Ebert",
+        "date": "November 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "'Ramayana: Rise of a Legend' Review: Nitesh Tiwari's Lush Mythological Spectacle",
+        "url": "https://variety.com/2026/film/reviews/ramayana-rise-of-a-legend-review-1236948024/",
+        "author": "Variety",
+        "date": "November 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Ramayana: Rise of a Legend review – India's most expensive film ever becomes a spectacular, huge-scale epic",
+        "url": "https://www.theguardian.com/film/2026/nov/04/ramayana-rise-of-a-legend-review-indias-most-expensive-film-ever-becomes-spectacular-huge-scale-epic",
+        "author": "The Guardian",
+        "date": "November 4, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Ramayana: Rise of a Legend Movie Review: A grand, visually breathtaking mythological spectacle",
+        "url": "https://timesofindia.indiatimes.com/entertainment/hindi/movie-reviews/ramayana-rise-of-a-legend/movie-review/135561385.cms",
+        "author": "The Times of India",
+        "date": "November 5, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Manoj Muntashir trolled for resharing Adipurush song after Ramayana Jai Jai Ram release",
+        "url": "https://www.idiva.com/entertainment/bollywood/manoj-muntashir-trolled-for-resharing-adipurush-song-after-ramayana-jai-jai-ram-release/18098228",
+        "author": "iDiva",
+        "date": "September 15, 2026",
+        "section": "News"
+      },
+      {
+        "headline": "Manoj Muntashir trolled for sharing Adipurush song amid Ramayana Jai Jai Ram craze",
+        "url": "https://www.mensxp.com/entertainment/celebrities/185835-manoj-muntashir-trolled-sharing-adipurush-song-ramayana-jai-jai-ram.html",
+        "author": "MensXP",
+        "date": "September 15, 2026",
+        "section": "News"
+      },
+      {
+        "headline": "Ramayana motion poster: Ranbir Kapoor and Sai Pallavi's Ram-Siya look revealed on Ganesh Chaturthi",
+        "url": "https://www.indiatoday.in/movies/bollywood/story/ramayana-motion-poster-ranbir-kapoor-sai-pallavi-ram-siya-ganesh-chaturthi-2994006-2026-09-14",
+        "author": "India Today",
+        "date": "September 14, 2026",
+        "section": "News"
+      },
+      {
+        "headline": "Ramayana first song Jai Jai Ram: AR Rahman, Arijit Singh, Shreya Ghoshal celebrate Shri Ram",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/ramayana-first-song-jai-jai-ram-ar-rahman-arijit-singh-shreya-ghoshal-celebrate-shri-ram-10877144/",
+        "author": "The Indian Express",
+        "date": "September 14, 2026",
+        "section": "News"
+      },
+      {
+        "headline": "Ramayana: Ranbir Kapoor, Sai Pallavi's Ram-Siya poster captures their divine bond",
+        "url": "https://www.etvbharat.com/en/entertainment/ramayana-ranbir-kapoor-sai-pallavis-ram-siya-poster-captures-their-divine-bond-enn26091400399",
+        "author": "ETV Bharat",
+        "date": "September 14, 2026",
+        "section": "News"
+      },
+      {
+        "headline": "‘Jai Jai Ram’, first song from Nitesh Tiwari’s ‘Ramayana’ out",
+        "url": "https://www.thehindu.com/entertainment/movies/jai-jai-ram-first-song-from-nitesh-tiwaris-ramayana-out/article71465604.ece",
+        "author": "The Hindu",
+        "date": "September 14, 2026",
+        "section": "News"
+      },
+      {
+        "headline": "Ramayana song Jai Jai Ram out: Arijit Singh, Shreya Ghoshal, AR Rahman create spiritual magic",
+        "url": "https://www.indiatoday.in/amp/movies/bollywood/story/ramayana-jai-jai-ram-song-out-arijit-singh-shreya-ghoshal-ar-rahman-2994063-2026-09-14",
+        "author": "India Today",
+        "date": "September 14, 2026",
+        "section": "News"
+      }
+    ],
+    "similar": [
+      {
+        "title": "Baahubali: The Conclusion",
+        "link": "BaahubaliTheConclusion.html",
+        "poster": "pics/Films/Baahubali The Conclusion/1.jpg"
+      },
+      {
+        "title": "Dangal",
+        "link": "Dangal.html",
+        "poster": "pics/Films/Dangal/1.jpg"
+      },
+      {
+        "title": "Padmaavat",
+        "link": "Padmavati.html",
+        "poster": "pics/Films/Padmavati/1.jpg"
+      },
+      {
+        "title": "Sanju",
+        "link": "Sanju.html",
+        "poster": "pics/Films/Sanju/1.jpg"
+      }
+    ],
+    "wikipedia": "https://en.wikipedia.org/wiki/Ramayana:_Part_1",
+    "imdb": "https://www.imdb.com/title/tt27988879/",
+    "filePath": "E:/OakShow/RamayanaPart1.html"
+  },
+  {
     "id": "Scene2026TamilMovie",
     "slug": "scene-2026-tamil-movie",
     "type": "movie",
     "category": "Indian",
-    "score": null,
+    "score": 8,
     "filename": "Scene2026TamilMovie.html",
     "fileName": "Scene2026TamilMovie.html",
     "aliases": [
@@ -16,20 +850,12 @@
     ],
     "title": "Scene",
     "metaTitle": "Scene (2026) All Ratings, Reviews, Songs, Videos, Bookings and News — OakShow",
-    "tag": "Suriya, Nazriya & Naslen in Jithu Madhavan's Diwali Crime Action-Comedy",
-    "tags": [
-      "Suriya 47",
-      "Jithu Madhavan Directorial Debut in Tamil",
-      "Nazriya Nazim Comeback after 12 Years",
-      "Sushin Shyam Musical",
-      "Diwali 2026 Theatrical Release"
-    ],
-    "description": "Inbaraj, an unconventional and rebellious DSP, is forced to reopen a high-stakes cold case left unsolved years ago, leading a chaotic and eccentric investigative team into a collision course with a deceptive criminal mastermind in Jithu Madhavan's crime action-comedy.",
-    "plot": "Years after walking away from an explosive cold case that nearly derailed his career, DSP Inbaraj (Suriya), a fiercely unorthodox, rule-bending police officer with a reputation for unconventional law enforcement, is unexpectedly ordered back to duty by senior command to reopen and crack the unsolved mystery. With internal department politics mounting and time running out, Inbaraj cannot rely on traditional police protocol. Instead, he is assigned a dysfunctional and chaotic squad of misfits, including sharp-witted investigator Maya (Nazriya Nazim), returning to active service, and veteran eccentric colleagues.\n\nAs the reopened inquiry delves deep into Chennai's criminal underbelly and high-level corruption networks, Inbaraj discovers that what initially appeared to be an isolated crime is tied to Eeswaran (Naslen), a seemingly innocent, mild-mannered young man who operates as a lethal, unpredictable mastermind pulling strings behind the scenes. Balancing high-octane vehicular chases, explosive confrontations, and hilarious workplace chaos, Inbaraj and his troublesome unit must outsmart Eeswaran's intricate traps and deliver justice on their own raucous terms.",
+    "description": "DSP Inbaraj, an eccentric and celebrated police officer secretly grappling with progressive vision loss, is forced to reopen a notorious serial killer case alongside his house helper Maya and his quirky parents to track down a cold, methodical contract killer.",
+    "plot": "DSP Inbaraj \"Inba\" (Suriya), a celebrated and eccentric police officer in Chennai, attempts to resign due to burnout and a closely guarded secret: his vision has progressively deteriorated over five years, leaving him with only 10% eyesight. His superiors refuse his resignation due to his unmatched investigative skills, which he cleverly masks. When a new murder mimics the signature style of the imprisoned \"Perfume Killer\" Victor, Victor reveals during a prison visit that he knows Inba is visually impaired. Shaken and determined to catch the culprit before his secret is exposed, Inba takes up the unofficial investigation.\n\nBehind the copycat murders is Eeswaran (Naslen), a cold, methodical contract killer who treats murder with chilling procedural indifference and disguises high-profile hits using the Perfume Killer's old modus operandi. To track down Eeswaran, Inba forms an unconventional, dysfunctional team with Maya (Nazriya Nazim), his house helper who acts as his vital \"eyes,\" and his own eccentric parents—a forensic expert and a criminal profiler—resulting in a wildly funny, dark cat-and-mouse investigative thriller.",
     "language": "Tamil",
     "releaseDate": "November 6, 2026",
     "year": "2026",
-    "status": "upcoming",
+    "status": "released",
     "genre": "Crime, Action, Comedy, Thriller",
     "duration": "2hr 29min",
     "certificate": "U/A 13+",
@@ -43,17 +869,15 @@
     "cinematography": "Vineeth Augustian",
     "editing": "Ajmal Sabu",
     "musicDirector": "Sushin Shyam",
-    "budget": "₹22 Crore (Production Budget) / Estimated ₹60–75 Crore Total",
+    "budget": "₹30 crore",
     "boxOffice": {
-      "budget": "₹22 Crore (Production Budget) / Estimated ₹60–75 Crore Total",
-      "worldwideGross": "Awaiting Theatrical Release (Advance Bookings Open / Scheduled Diwali, November 06, 2026)",
-      "domesticGross": "Advance Theatrical Bookings Open Across Tamil Nadu, Kerala, Karnataka & All-India",
-      "overseasGross": "Advance Bookings Open Across GCC, North America, UK, Europe & Southeast Asia",
-      "openingWeekend": "Tracking Massive Festive Diwali Opening across 1,500+ Worldwide Screens",
-      "verdict": "Upcoming Diwali Tentpole / Advance Theatrical Bookings Live",
-      "rank": "Suriya 47 & High-Profile Diwali 2026 Kollywood Release",
+      "budget": "₹30 crore",
+      "worldwideGross": "₹247.85–252.76 crore",
+      "indiaGross": "₹160–167 crore",
+      "overseasGross": "₹85–86 crore",
+      "verdict": "Commercial Success",
       "lastUpdated": "November 2026",
-      "source": "Wikipedia, IMDb, 2D Entertainment, Sacnilk & Trade Reports"
+      "source": "Wikipedia / Sacnilk / Koimoi / The Economic Times"
     },
     "poster": "pics/Films/Scene2026TamilMovie/1.jpeg",
     "banner": "pics/Films/Scene2026TamilMovie/2.jpeg",
@@ -67,63 +891,152 @@
         "alt": "Scene Official Widescreen Key Art Banner"
       }
     ],
-    "ratings": [],
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "8/10",
+        "url": "https://oakshow.in/Scene2026TamilMovie.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "8.2/10",
+        "url": "https://www.imdb.com/title/tt38192494/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Times of India",
+        "score": "4/5",
+        "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movie-reviews/scene/movie-review/135594643.cms",
+        "icon": "pics/RatingSiteLogos/times-of-india.ico"
+      },
+      {
+        "source": "Hindustan Times",
+        "score": "3.5/5",
+        "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/scene-movie-review-jithu-madhavan-follow-up-aavesham-unserious-hero-esque-film-suriya-nazriya-nazim-naslen-101793953191346.html",
+        "icon": "pics/RatingSiteLogos/hindustan-times.png"
+      },
+      {
+        "source": "The Indian Express",
+        "score": "3.5/5",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/scene-movie-review-suriya-wild-funny-dark-roller-coaster-10953104/",
+        "icon": "pics/RatingSiteLogos/indian-express.png"
+      },
+      {
+        "source": "India Today",
+        "score": "3.5/5",
+        "url": "https://www.indiatoday.in/movies/reviews/story/scene-movie-review-suriya-jithu-madhavan-nazriya-naslen-serial-killer-thriller-3033500-2026-11-06",
+        "icon": "pics/RatingSiteLogos/india-today.ico"
+      },
+      {
+        "source": "NDTV",
+        "score": "3.5/5",
+        "url": "https://www.ndtv.com/entertainment/scene-review-suriyas-eccentric-cop-avatar-is-a-total-delight-3-5-stars-12291889",
+        "icon": "pics/RatingSiteLogos/ndtv.ico"
+      },
+      {
+        "source": "Rediff",
+        "score": "3/5",
+        "url": "https://www.rediff.com/movies/review/suriyas-scene-review-jithu-madhavan-delivers-engaging-investigative-thriller/20261106.htm",
+        "icon": "pics/RatingSiteLogos/rediff.png"
+      }
+    ],
     "awards": [],
     "cast": [
       {
         "actor": "Suriya",
-        "role": "DSP Inbaraj",
-        "description": "A fiercely unconventional and rebellious police officer assigned to solve an old cold case"
+        "role": "DSP Inbaraj (Inba)",
+        "description": "An eccentric, celebrated police officer secretly grappling with progressive vision loss while reopening a serial killer case"
       },
       {
         "actor": "Naslen",
         "role": "Eeswaran",
-        "description": "The deceptive, unpredictable antagonist clashing with Inbaraj's unit in his Tamil cinema debut"
+        "description": "A cold, methodical contract killer who disguises hits using the Perfume Killer's modus operandi"
       },
       {
         "actor": "Nazriya Nazim",
         "role": "Maya",
-        "description": "An astute investigator and Inbaraj's trusted ally, marking her return to Tamil cinema after 12 years"
+        "description": "Inbaraj's astute house helper who serves as his vital 'eyes' during the investigation"
+      },
+      {
+        "actor": "Anandaraj",
+        "role": "Senior Police Officer",
+        "description": "High-ranking police department official"
+      },
+      {
+        "actor": "Lal",
+        "role": "Key Role",
+        "description": "Veteran investigator / key figure in the case"
+      },
+      {
+        "actor": "Rajpriyan",
+        "role": "Squad Member",
+        "description": "Member of Inbaraj's investigative team"
+      },
+      {
+        "actor": "Suresh Mathiyalagan",
+        "role": "Supporting Role",
+        "description": "Supporting role in the investigation"
+      },
+      {
+        "actor": "Gajaraj",
+        "role": "Supporting Role",
+        "description": "Supporting role"
       },
       {
         "actor": "John Vijay",
         "role": "Police Inspector",
         "description": "Veteran officer caught in the chaos of Inbaraj's reopened investigation"
+      }
+    ],
+    "trailers": [
+      {
+        "title": "Main Trailer",
+        "url": "https://www.youtube.com/watch?v=LM4ByXufv2w",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/LM4ByXufv2w",
+        "youtubeId": "LM4ByXufv2w",
+        "type": "Trailer"
       },
       {
-        "actor": "Anandaraj",
-        "role": "Senior Police Officer",
-        "description": "High-ranking department official handling Inbaraj's insubordination"
+        "title": "Teaser",
+        "url": "https://www.youtube.com/watch?v=_nuRAflabx8",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/_nuRAflabx8",
+        "youtubeId": "_nuRAflabx8",
+        "type": "Teaser"
       },
       {
-        "actor": "Lal",
-        "role": "Key Mentor / Underground Figure",
-        "description": "Influential figure tied to the long-standing cold case"
+        "title": "Song 1: Aathi Iva Yarraa",
+        "url": "https://www.youtube.com/watch?v=bN1t-9ZH-uU",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/bN1t-9ZH-uU",
+        "youtubeId": "bN1t-9ZH-uU",
+        "type": "Song"
       },
       {
-        "actor": "Rajpriyan",
-        "role": "Squad Member",
-        "description": "Member of Inbaraj's troublesome investigative team"
+        "title": "Song 2: Aeroplane",
+        "url": "https://www.youtube.com/watch?v=jturxcajQgg",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/jturxcajQgg",
+        "youtubeId": "jturxcajQgg",
+        "type": "Song"
       }
     ],
     "videos": [
       {
-        "title": "Scene - Official Trailer | Suriya | Jithu Madhavan | Sushin Shyam",
+        "title": "Main Trailer",
         "url": "https://www.youtube.com/watch?v=LM4ByXufv2w",
         "youtubeId": "LM4ByXufv2w"
       },
       {
-        "title": "Scene - Official Title Teaser | Suriya | Jithu Madhavan",
+        "title": "Teaser",
         "url": "https://www.youtube.com/watch?v=_nuRAflabx8",
         "youtubeId": "_nuRAflabx8"
       },
       {
-        "title": "Aathi Iva Yarraa - Video Song | Scene | Sushin Shyam | Suriya",
+        "title": "Song 1: Aathi Iva Yarraa",
         "url": "https://www.youtube.com/watch?v=bN1t-9ZH-uU",
         "youtubeId": "bN1t-9ZH-uU"
       },
       {
-        "title": "Aeroplane - Video Song | Scene | Sushin Shyam | Suriya | Nazriya",
+        "title": "Song 2: Aeroplane",
         "url": "https://www.youtube.com/watch?v=jturxcajQgg",
         "youtubeId": "jturxcajQgg"
       }
@@ -155,28 +1068,74 @@
         "provider": "BookMyShow",
         "url": "https://in.bookmyshow.com/movies/mumbai/scene/ET00516631",
         "icon": "pics/BookngWebSiteLogos/book-my-show.png",
-        "label": "Book Tickets on BookMyShow"
+        "label": "Book Tickets on BookMyShow",
+        "rank": 1
       },
       {
         "provider": "District",
         "url": "https://www.district.in/movies/scene-movie-tickets-MV233181?srsltid=AYCX9vLV3JPtUCBgp2IsCDmXohhBEsNNnTzmaw-UFMEY08xziDGQcf7z",
         "icon": "pics/BookngWebSiteLogos/district.png",
-        "label": "Book Tickets on District"
-      },
-      {
-        "provider": "Fandango",
-        "url": "https://www.fandango.com/scene-2026-248114/movie-overview",
-        "icon": "pics/BookngWebSiteLogos/fandango.png",
-        "label": "Book Tickets on Fandango"
+        "label": "Book Tickets on District",
+        "rank": 2
       },
       {
         "provider": "TicketNew",
         "url": "https://ticketnew.com/movies/scene-movie-detail-233181",
         "icon": "pics/BookngWebSiteLogos/ticket-new.png",
-        "label": "Book Tickets on TicketNew"
+        "label": "Book Tickets on TicketNew",
+        "rank": 3
+      },
+      {
+        "provider": "Fandango",
+        "url": "https://www.fandango.com/scene-2026-248114/movie-overview",
+        "icon": "pics/BookngWebSiteLogos/fandango.png",
+        "label": "Book Tickets on Fandango",
+        "rank": 4
       }
     ],
     "articles": [
+      {
+        "headline": "Scene Movie Review: Jithu Madhavan's follow-up to Aavesham is an unserious, hero-esque crime comedy where Suriya, Nazriya Nazim and Naslen shine",
+        "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/scene-movie-review-jithu-madhavan-follow-up-aavesham-unserious-hero-esque-film-suriya-nazriya-nazim-naslen-101793953191346.html",
+        "author": "Hindustan Times",
+        "date": "November 6, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Scene movie review: Suriya leads a wild, funny, dark roller-coaster",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/scene-movie-review-suriya-wild-funny-dark-roller-coaster-10953104/",
+        "author": "The Indian Express",
+        "date": "November 6, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Scene Movie Review: Suriya, Jithu Madhavan, Nazriya and Naslen deliver a wildly entertaining serial-killer thriller",
+        "url": "https://www.indiatoday.in/movies/reviews/story/scene-movie-review-suriya-jithu-madhavan-nazriya-naslen-serial-killer-thriller-3033500-2026-11-06",
+        "author": "India Today",
+        "date": "November 6, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Scene Review: Suriya's Eccentric Cop Avatar Is A Total Delight",
+        "url": "https://www.ndtv.com/entertainment/scene-review-suriyas-eccentric-cop-avatar-is-a-total-delight-3-5-stars-12291889",
+        "author": "NDTV",
+        "date": "November 6, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Suriya's Scene Review: Jithu Madhavan delivers an engaging investigative thriller",
+        "url": "https://www.rediff.com/movies/review/suriyas-scene-review-jithu-madhavan-delivers-engaging-investigative-thriller/20261106.htm",
+        "author": "Rediff",
+        "date": "November 6, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Scene Movie Review: Suriya and Jithu Madhavan strike gold with a quirky, high-energy dark comedy thriller",
+        "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movie-reviews/scene/movie-review/135594643.cms",
+        "author": "The Times of India",
+        "date": "November 6, 2026",
+        "section": "Critic Reviews"
+      },
       {
         "headline": "Scene vs OM Chapter 1: Suriya thanks Dhanush for avoiding box office clash, asks fans if he should retain the 'Scene' title",
         "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/scene-vs-om-chapter-1-suriya-thanks-dhanush-for-avoiding-box-office-clash-asks-fans-if-he-should-retain-the-one-title/articleshow/135415842.cms",
@@ -243,329 +1202,587 @@
     "filePath": "E:/OakShow/Scene2026TamilMovie.html"
   },
   {
-    "id": "GodzillaMinusZero",
-    "slug": "godzilla-minus-zero",
+    "id": "Jailer2",
+    "slug": "jailer-2",
     "type": "movie",
-    "category": "International",
-    "score": 8,
-    "filename": "GodzillaMinusZero.html",
-    "fileName": "GodzillaMinusZero.html",
+    "category": "Indian",
+    "score": 7.2,
+    "filename": "Jailer2.html",
+    "fileName": "Jailer2.html",
     "aliases": [
-      "GodzillaMinusZero",
-      "GodzillaMinus0",
-      "Godzilla-Minus-Zero",
-      "GojiraMinusZero"
+      "Jailer2",
+      "Jailer-2",
+      "Jailer2.html"
     ],
-    "title": "Godzilla Minus Zero",
-    "metaTitle": "Godzilla Minus Zero (2026) All Ratings, Reviews, Songs, Videos, Bookings and News — OakShow",
-    "tag": "Direct Sequel to Oscar-Winning Godzilla Minus One — Filmed For IMAX",
-    "tags": [
-      "Direct Sequel to Oscar-Winning Godzilla Minus One",
-      "Filmed For IMAX",
-      "Certified Fresh 92% on Rotten Tomatoes",
-      "First R-Rated Godzilla Film in U.S. History"
-    ],
-    "description": "Set in 1949 post-war Japan, Kōichi Shikishima and the Disaster Response Bureau face an existential aerial nightmare when the golden three-headed dragon King Ghidorah descends from the skies, forcing Godzilla to regenerate and resurface in Takashi Yamazaki's epic IMAX sequel.",
-    "plot": "In 1949, two years after Godzilla was defeated in Sagami Bay, postwar Japan is slowly recovering from the devastation of World War II and the monster's initial rampage. Former kamikaze pilot Kōichi Shikishima has married Noriko, who miraculously survived Godzilla's Ginza atomic attack with mysterious cell resilience, and together they raise their adopted daughter Akiko with support from neighbor Sumiko Ōta. Kenji Noda, now director of the Japanese government's Large-Scale Disaster Response Bureau, works alongside minesweeper captain Seiji Akitsu, young deckhand Shirō Mizushima, and former destroyer commander Tatsuo Hotta to fortify coastal defenses against future cataclysms.\n\nA terrifying new threat strikes Matsumoto City without warning. A dragon-like extraterrestrial behemoth, initially manifesting in a smaller, single-headed form, whips up catastrophic hurricane winds and fires gravitational electrical beams that obliterate entire train lines and city blocks. Traumatized Hiroshima survivor and biologist Professor Kanji Murakami films the aerial terror and presents the data to Noda, designating the creature 'Ghidorah.' The beast rapidly metastasizes into a colossal three-headed titan with massive golden wings—crowned 'King Ghidorah.' Top meteorologist Makoto Aoyama joins the bureau, discovering that the dragon generates severe atmospheric and electromagnetic anomalies that paralyze military radar.\n\nAs conventional artillery and ground defenses fail against Ghidorah's aerial dominance, Godzilla regenerates from the ocean floor, emerging larger, stronger, and far more ferocious than ever before. Realizing humanity cannot survive Ghidorah alone, Professor Murakami and Director Noda devise a radical, desperate operation: drawing the two apex titans into direct collision above Tokyo Bay, utilizing weather modification and storm fronts. Refusing to stand idle and determined to protect Akiko and Noriko—whose mysterious physical condition deepens as Godzilla approaches—Shikishima takes flight once more in an advanced prototype interceptor to guide the catastrophic clash between the King of the Monsters and the Golden Demise.",
-    "language": "Japanese, English",
-    "releaseDate": "November 3, 2026",
+    "title": "Jailer 2",
+    "metaTitle": "Jailer 2 (2026) All Ratings, Reviews, Songs, Videos, Bookings and News — OakShow",
+    "description": "Tiger Muthuvel Pandian returns to confront an all-new criminal underworld and the formidable Kalpak family syndicate led by Bodhi and Chakri, in Nelson Dilipkumar's explosive high-octane action thriller sequel.",
+    "plot": "Three months after dismantling Varman's idol-smuggling syndicate, retired jailer Tiger Muthuvel Pandian (Rajinikanth) is living quietly near the Kerala-Tamil Nadu border. However, Varman's ruthless associate Dileep (Suraj Venjaramoodu) and an investigator named Mukund track him down to avenge Varman. As danger closes in on Muthuvel's family, they are protected by his trusted pan-Indian allies Mathew (Mohanlal), Narasimha (Shiva Rajkumar), and Kamdev (Jackie Shroff). Soon, Muthuvel is pulled into an all-out war against the formidable Kalpak crime family operating from Goa, led by the calculating Bodhi Kalpak (S. J. Suryah), his patriarch father Chakri (Mithun Chakraborty), and sister Kantha (Vidya Balan). Armed with tactical brilliance, formidable undercover allies, and lethal explosive retribution, Muthuvel wages a relentless battle to safeguard his loved ones and obliterate the international idol-smuggling syndicate once and for all.",
+    "language": "Tamil",
+    "releaseDate": "October 15, 2026",
     "year": "2026",
     "status": "released",
-    "genre": "Action, Sci-Fi, Monster, Kaiju, Period Drama, Horror",
-    "duration": "2hr 15min",
-    "certificate": "R / 15+",
-    "director": "Takashi Yamazaki",
-    "writer": "Takashi Yamazaki",
-    "basedOn": "Godzilla created by Toho Co., Ltd.",
-    "producers": "Kazuaki Kishida, Gō Abe, Keiichirō Moriya",
-    "productionCompanies": "Toho Studios, Robot Communications",
-    "distributor": "Toho (Japan), GKIDS (North America)",
-    "distributors": "Toho, GKIDS",
-    "cinematography": "Kōzō Shibasaki",
-    "editing": "Ryūji Miyajima",
-    "musicDirector": "Naoki Satō",
-    "visualEffects": "Takashi Yamazaki, Kiyoko Shibuya, Takayuki Ueki, Eishin Okubo (Shirogumi)",
-    "budget": "$25–30 Million",
+    "genre": "Action, Crime, Thriller, Comedy",
+    "duration": "2hr 45min",
+    "certificate": "UA 16+",
+    "director": "Nelson Dilipkumar",
+    "writer": "Nelson Dilipkumar",
+    "basedOn": "",
+    "producers": "Kalanithi Maran",
+    "productionCompanies": "Sun Pictures",
+    "musicDirector": "Anirudh Ravichander",
+    "cinematography": "Vijay Kartik Kannan",
+    "editing": "R. Nirmal",
     "boxOffice": {
-      "budget": "$25–30 Million (Estimated)",
-      "worldwideGross": "Advance Theatrical Bookings Open / Theatrical Run Commencing",
-      "domesticGross": "Tracking $25–35 Million Opening Weekend (North America)",
-      "overseasGross": "Premiered at New York Film Festival & Tokyo International Film Festival",
-      "openingWeekend": "Tracking $25–35 Million (Domestic) / Early Access Screenings on Godzilla Day (Nov 3)",
-      "verdict": "Advance Bookings Open Worldwide / Highly Anticipated Sequel with 92% Rotten Tomatoes Acclaim",
-      "rank": "First-Ever Japanese Production Filmed for IMAX & First R-Rated Godzilla Film in US History",
-      "lastUpdated": "November 2026",
-      "source": "Boxoffice Pro, Deadline, Toho, GKIDS & Variety"
+      "budget": "₹250–350 crore",
+      "worldwideGross": "₹826.74–834 crore (~$98.5 million)",
+      "openingDay": "₹120+ crore (Worldwide Opening Day)",
+      "openingWeekend": "₹424.25 crore ($51 million in 4-Day Opening Weekend)",
+      "indiaGross": "₹554–560 crore (₹474 crore India Net)",
+      "overseasGross": "₹275–280 crore ($29.43 million)",
+      "verdict": "All-Time Industry Blockbuster / Highest-Grossing Tamil Film of All Time",
+      "rank": "Highest-Grossing Tamil Film of All Time & #1 Highest-Grossing Tamil Film of 2026",
+      "source": "Wikipedia / Sacnilk / Koimoi / NDTV / The Telegraph / Times of India",
+      "lastUpdated": "November 2026"
     },
-    "poster": "pics/Films/GodzillaMinusZero/1.jpg",
-    "banner": "pics/Films/GodzillaMinusZero/2.jpg",
+    "budget": "₹250–350 crore",
+    "awards": [],
+    "poster": "pics/Films/Jailer2/1.jpeg",
+    "banner": "pics/Films/Jailer2/2.jpeg",
     "gallery": [
       {
-        "src": "pics/Films/GodzillaMinusZero/1.jpg",
-        "alt": "Godzilla Minus Zero Official Theatrical Poster"
+        "src": "pics/Films/Jailer2/1.jpeg",
+        "alt": "Jailer 2 Official Theatrical Poster"
       },
       {
-        "src": "pics/Films/GodzillaMinusZero/2.jpg",
-        "alt": "Godzilla Minus Zero Official Key Art Banner"
+        "src": "pics/Films/Jailer2/2.jpeg",
+        "alt": "Jailer 2 Banner & Key Art"
       }
     ],
     "ratings": [
       {
         "source": "OakShow",
-        "score": "8/10",
-        "url": "https://oakshow.in/GodzillaMinusZero.html",
-        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png"
-      },
-      {
-        "source": "Rotten Tomatoes",
-        "score": "92%",
-        "url": "https://www.rottentomatoes.com/m/godzilla_minus_zero",
-        "icon": "pics/RatingSiteLogos/rotten-tomatoes-certified-fresh.png"
-      },
-      {
-        "source": "Metacritic",
-        "score": "78/100",
-        "url": "https://www.metacritic.com/movie/godzilla-minus-zero/",
-        "icon": "pics/RatingSiteLogos/metacritic.png"
-      },
-      {
-        "source": "The Guardian",
-        "score": "4/5",
-        "url": "https://www.theguardian.com/film/2026/sep/26/godzilla-minus-zero-review-new-york-film-festival",
-        "icon": "pics/RatingSiteLogos/the-guardian.png"
-      },
-      {
-        "source": "Roger Ebert",
-        "score": "3/4",
-        "url": "https://www.rogerebert.com/reviews/godzilla-minus-zero-toho-film-review-2026",
-        "icon": "pics/RatingSiteLogos/rogerebert.ico"
-      },
-      {
-        "source": "IGN",
-        "score": "7/10",
-        "url": "https://www.ign.com/articles/godzilla-minus-zero-review",
-        "icon": "pics/RatingSiteLogos/ign.png"
+        "score": "7.2/10",
+        "url": "https://oakshow.in/Jailer2.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-safe.png"
       },
       {
         "source": "IMDb",
-        "score": "Pending",
-        "url": "https://www.imdb.com/title/tt34384661/",
+        "score": "8.1/10",
+        "url": "https://www.imdb.com/title/tt33318732/",
         "icon": "pics/RatingSiteLogos/imdb.png"
-      }
-    ],
-    "awards": [
-      {
-        "organization": "New York Film Festival",
-        "year": "2026",
-        "wins": [
-          {
-            "category": "Special Centerpiece Presentation",
-            "recipient": "Godzilla Minus Zero (Takashi Yamazaki)"
-          }
-        ],
-        "nominations": []
       },
       {
-        "organization": "Tokyo International Film Festival",
-        "year": "2026 (39th)",
-        "wins": [
-          {
-            "category": "Centerpiece Gala Selection",
-            "recipient": "Godzilla Minus Zero (Takashi Yamazaki)"
-          }
-        ],
-        "nominations": []
+        "source": "Rotten Tomatoes",
+        "score": "91%",
+        "url": "https://www.rottentomatoes.com/m/jailer_2",
+        "icon": "pics/RatingSiteLogos/rotten-tomatoes-certified-fresh.png"
+      },
+      {
+        "source": "NDTV",
+        "score": "3.5/5",
+        "url": "https://www.ndtv.com/entertainment/jailer-2-review-a-solid-commercial-entertainer-thanks-to-superstar-rajinikanth-3-5-stars-12188670",
+        "icon": "pics/RatingSiteLogos/ndtv.ico"
+      },
+      {
+        "source": "India Today",
+        "score": "3/5",
+        "url": "https://www.indiatoday.in/movies/reviews/story/jailer-2-movie-review-rajinikanth-swagger-and-nelsons-humour-strike-gold-again-3017726-2026-10-15",
+        "icon": "pics/RatingSiteLogos/india-today.ico"
+      },
+      {
+        "source": "Hindustan Times",
+        "score": "3/5",
+        "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/jailer-2-movie-review-75-year-old-rajinikanth-aura-farms-for-3-hours-in-a-nelson-dilipkumar-film-and-it-is-all-fans-need-sometimes-101792042345652.html",
+        "icon": "pics/RatingSiteLogos/hindustan-times.png"
+      },
+      {
+        "source": "Times of India",
+        "score": "3/5",
+        "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movie-reviews/jailer-2/movie-review/134961587.cms",
+        "icon": "pics/RatingSiteLogos/times-of-india.ico"
+      },
+      {
+        "source": "Roger Ebert",
+        "score": "2.5/4",
+        "url": "https://www.rogerebert.com/reviews/jailer-2-rajinikanth-movie-review-2026",
+        "icon": "pics/RatingSiteLogos/rogerebert.ico"
+      },
+      {
+        "source": "The Indian Express",
+        "score": "2.5/5",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/jailer-2-movie-review-rajinikanth-supreme-aura-carries-nelsons-uneven-action-thriller-10922256/",
+        "icon": "pics/RatingSiteLogos/indian-express.png"
       }
     ],
     "cast": [
       {
-        "actor": "Ryunosuke Kamiki",
-        "role": "Kōichi Shikishima",
-        "description": "Former kamikaze pilot who survived the 1947 Godzilla encounter and takes to the skies again"
+        "actor": "Rajinikanth",
+        "role": "Tiger Muthuvel Pandian IPS"
       },
       {
-        "actor": "Minami Hamabe",
-        "role": "Noriko Shikishima",
-        "description": "Kōichi's wife whose mysterious cellular regeneration ties her to the kaiju phenomenon"
+        "actor": "S. J. Suryah",
+        "role": "Bodhi Kalpak"
       },
       {
-        "actor": "Hidetaka Yoshioka",
-        "role": "Kenji Noda",
-        "description": "Director of the Japanese government's Large-Scale Disaster Response Bureau"
+        "actor": "Mithun Chakraborty",
+        "role": "Chakri Kalpak"
       },
       {
-        "actor": "Min Tanaka",
-        "role": "Professor Kanji Murakami",
-        "description": "Hiroshima survivor and biologist who analyzes the extraterrestrial biology of Ghidorah"
+        "actor": "Suraj Venjaramoodu",
+        "role": "Dileep"
       },
       {
-        "actor": "Masami Nagasawa",
-        "role": "Makoto Aoyama",
-        "description": "Top meteorologist tracking Ghidorah's atmospheric and electromagnetic turbulence"
+        "actor": "Vidya Balan",
+        "role": "Kantha Kalpak"
       },
       {
-        "actor": "Jun Kunimura",
-        "role": "Defense Minister",
-        "description": "Senior government official overseeing civilian-military coordination against the titans"
+        "actor": "Ramya Krishnan",
+        "role": "Vijaya 'Viji' Pandian"
       },
       {
-        "actor": "Yuki Yamada",
-        "role": "Shirō Mizushima",
-        "description": "Returning deckhand veteran assisting the disaster bureau's frontline naval team"
+        "actor": "Yogi Babu",
+        "role": "Taxi Driver Vimal"
       },
       {
-        "actor": "Kuranosuke Sasaki",
-        "role": "Seiji Akitsu",
-        "description": "Seasoned minesweeper captain leading coastal defense and evacuation operations"
+        "actor": "Mirnaa",
+        "role": "Swetha Pandian"
       },
       {
-        "actor": "Sakura Ando",
-        "role": "Sumiko Ōta",
-        "description": "Runs a post-war community orphanage and looks after Akiko during the crisis"
+        "actor": "Rithvik",
+        "role": "Rithvik 'Rithu' Pandian"
       },
       {
-        "actor": "Miou Tanaka",
-        "role": "Captain Tatsuo Hotta",
-        "description": "Former destroyer captain coordinating volunteer naval defense tactics"
+        "actor": "Jatin Sarna",
+        "role": "Ved Kalpak"
+      },
+      {
+        "actor": "Hakim Shahjahan",
+        "role": "Sharva Kalpak"
+      },
+      {
+        "actor": "Anna Rajan",
+        "role": "Dileep's Wife"
+      },
+      {
+        "actor": "Meghana Raj",
+        "role": "Narasimha's Wife"
+      },
+      {
+        "actor": "Namo Narayana",
+        "role": "Moorthi"
+      },
+      {
+        "actor": "Bagavathi Perumal",
+        "role": "Bhaskar"
+      },
+      {
+        "actor": "Kottayam Nazeer",
+        "role": "Ameer"
+      },
+      {
+        "actor": "Sunil Sukhada",
+        "role": "Benjamin"
+      },
+      {
+        "actor": "Sujith Shankar",
+        "role": "Mukund"
+      },
+      {
+        "actor": "Bjorn Surrao",
+        "role": "Kohli"
+      },
+      {
+        "actor": "Jaffer Sadiq",
+        "role": "Debnath"
+      },
+      {
+        "actor": "Mohanlal",
+        "role": "Mathew (Cameo Appearance)"
+      },
+      {
+        "actor": "Shiva Rajkumar",
+        "role": "Narasimha (Cameo Appearance)"
+      },
+      {
+        "actor": "Hrithik Roshan",
+        "role": "Roddy (Cameo Appearance)"
+      },
+      {
+        "actor": "Jackie Shroff",
+        "role": "Kamdev (Cameo Appearance)"
+      },
+      {
+        "actor": "Vijay Sethupathi",
+        "role": "Police Officer / Informer (Cameo Appearance)"
+      },
+      {
+        "actor": "Vinayakan",
+        "role": "Varman (Special Appearance)"
+      },
+      {
+        "actor": "Vasanth Ravi",
+        "role": "ACP Arjun Pandian IPS (Cameo Appearance)"
+      },
+      {
+        "actor": "Nora Fatehi",
+        "role": "Special Appearance in Song 'Bindaas'"
+      }
+    ],
+    "trailers": [
+      {
+        "title": "Announcement Teaser",
+        "url": "https://www.youtube.com/watch?v=aaNq2NL6D4A",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/aaNq2NL6D4A",
+        "youtubeId": "aaNq2NL6D4A",
+        "type": "Teaser"
+      },
+      {
+        "title": "Release Date Announcement",
+        "url": "https://www.youtube.com/watch?v=ugzPkXEqff4",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/ugzPkXEqff4",
+        "youtubeId": "ugzPkXEqff4",
+        "type": "Announcement"
+      },
+      {
+        "title": "Suraj Venjaramoodu As Dileep",
+        "url": "https://www.youtube.com/watch?v=V1Qir5w7so4",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/V1Qir5w7so4",
+        "youtubeId": "V1Qir5w7so4",
+        "type": "Character Promo"
+      },
+      {
+        "title": "SJ Suryah As Bodhi",
+        "url": "https://www.youtube.com/watch?v=lzar-5xGA3o",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/lzar-5xGA3o",
+        "youtubeId": "lzar-5xGA3o",
+        "type": "Character Promo"
+      },
+      {
+        "title": "Song: Hukum Reloaded from Jailer 2",
+        "url": "https://www.youtube.com/watch?v=hIHUeuw2yj8",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/hIHUeuw2yj8",
+        "youtubeId": "hIHUeuw2yj8",
+        "type": "Song"
       }
     ],
     "videos": [
       {
-        "title": "Godzilla Minus Zero - Official Main Trailer",
-        "url": "https://www.youtube.com/watch?v=kw0YhiqOPFg",
-        "youtubeId": "kw0YhiqOPFg"
+        "title": "Announcement Teaser",
+        "url": "https://www.youtube.com/watch?v=aaNq2NL6D4A",
+        "youtubeId": "aaNq2NL6D4A"
       },
       {
-        "title": "Godzilla Minus Zero - Official Teaser Trailer",
-        "url": "https://www.youtube.com/watch?v=pWJjYoqVSjQ",
-        "youtubeId": "pWJjYoqVSjQ"
+        "title": "Release Date Announcement",
+        "url": "https://www.youtube.com/watch?v=ugzPkXEqff4",
+        "youtubeId": "ugzPkXEqff4"
+      },
+      {
+        "title": "Suraj Venjaramoodu As Dileep",
+        "url": "https://www.youtube.com/watch?v=V1Qir5w7so4",
+        "youtubeId": "V1Qir5w7so4"
+      },
+      {
+        "title": "SJ Suryah As Bodhi",
+        "url": "https://www.youtube.com/watch?v=lzar-5xGA3o",
+        "youtubeId": "lzar-5xGA3o"
+      },
+      {
+        "title": "Song: Hukum Reloaded",
+        "url": "https://www.youtube.com/watch?v=hIHUeuw2yj8",
+        "youtubeId": "hIHUeuw2yj8"
       }
     ],
-    "trailerLink": "https://www.youtube.com/watch?v=kw0YhiqOPFg",
+    "trailerLink": "https://www.youtube.com/watch?v=aaNq2NL6D4A",
     "music": [
       {
         "provider": "Spotify",
-        "url": "https://open.spotify.com/playlist/3yf5afAe4cnPgxPQ69yTSH",
+        "url": "https://open.spotify.com/album/1uwOU5ZjczJJozQkhzrGJr",
         "icon": "pics/MusicWebsiteLogos/spotify.png",
-        "label": "Listen to Godzilla Minus Zero Music on Spotify"
+        "label": "Listen to Jailer 2 Soundtrack on Spotify"
       },
       {
         "provider": "Apple Music",
-        "url": "https://music.apple.com/us/album/godzilla-minus-zero-trailer-music-single/6810224000",
+        "url": "https://music.apple.com/in/album/jailer-2-original-motion-picture-soundtrack/6817733404",
         "icon": "pics/MusicWebsiteLogos/itunes.png",
-        "label": "Listen to Godzilla Minus Zero Music on Apple Music"
+        "label": "Listen to Jailer 2 Soundtrack on Apple Music"
+      },
+      {
+        "provider": "JioSaavn",
+        "url": "https://www.jiosaavn.com/album/jailer-2-original-motion-picture-soundtrack/zg-RfbPQuWM_",
+        "icon": "pics/MusicWebsiteLogos/saavn.png",
+        "label": "Listen to Jailer 2 Soundtrack on JioSaavn"
+      },
+      {
+        "provider": "Spotify",
+        "url": "https://open.spotify.com/album/3fehKTRZv5h2otLpjVOJq6",
+        "icon": "pics/MusicWebsiteLogos/spotify.png",
+        "label": "Listen to Hukum Reloaded Single on Spotify"
+      },
+      {
+        "provider": "Apple Music",
+        "url": "https://music.apple.com/in/album/hukum-reloaded-from-jailer-2-single/1790376515",
+        "icon": "pics/MusicWebsiteLogos/itunes.png",
+        "label": "Listen to Hukum Reloaded Single on Apple Music"
+      },
+      {
+        "provider": "JioSaavn",
+        "url": "https://www.jiosaavn.com/album/hukum-reloaded-tamil-from-jailer-2/HFN9QrK4GNE_",
+        "icon": "pics/MusicWebsiteLogos/saavn.png",
+        "label": "Listen to Hukum Reloaded Single on JioSaavn"
       }
     ],
-    "watchOnline": [],
+    "watchOnline": [
+      {
+        "provider": "Amazon Prime Video",
+        "platform": "Amazon Prime Video",
+        "url": "https://www.primevideo.com/detail/0M0MP41XNWVO29LL977I63Z58J?ref_=atv_dp_share_cu_r",
+        "icon": "pics/WatchOnline/amazon-prime.png",
+        "language": "Tamil, Telugu, Hindi, Malayalam, Kannada",
+        "lang": "Tamil, Telugu, Hindi, Malayalam, Kannada",
+        "label": "Watch Jailer 2 on Amazon Prime Video"
+      }
+    ],
     "bookings": [
       {
         "provider": "BookMyShow",
-        "url": "https://in.bookmyshow.com/movies/godzilla-minus-zero/ET00524518",
+        "url": "https://in.bookmyshow.com/movies/kochi/jailer-2/ET00522227",
         "icon": "pics/BookngWebSiteLogos/book-my-show.png",
-        "label": "Book Tickets on BookMyShow"
+        "label": "Book on BookMyShow",
+        "rank": 1
       },
       {
         "provider": "District",
-        "url": "https://www.district.in/movies/godzilla-minus-zero-movie-tickets-MV219297?srsltid=AYCX9vLcoOwLvx2aF49HqhNA_K0thvr6yC-IwubQ8fQFLMkHSeFizQt8",
+        "url": "https://www.district.in/movies/jailer-2-movie-tickets-MV187766?srsltid=AU7gw4VPNcGisJHqvjDUYHWkmNCIbfKSWlk6tBrvh0d1dbhAZB1AfTRH",
         "icon": "pics/BookngWebSiteLogos/district.png",
-        "label": "Book Tickets on District"
-      },
-      {
-        "provider": "Fandango",
-        "url": "https://www.fandango.com/godzilla-minus-zero-2026-243973/movie-overview",
-        "icon": "pics/BookngWebSiteLogos/fandango.png",
-        "label": "Book Tickets on Fandango"
+        "label": "Book on District",
+        "rank": 2
       },
       {
         "provider": "TicketNew",
-        "url": "https://ticketnew.com/movies/godzilla-minus-zero-movie-detail-219297",
+        "url": "https://ticketnew.com/movies/jailer-2-movie-detail-187766",
         "icon": "pics/BookngWebSiteLogos/ticket-new.png",
-        "label": "Book Tickets on TicketNew"
+        "label": "Book on TicketNew",
+        "rank": 3
+      },
+      {
+        "provider": "Fandango",
+        "url": "https://www.fandango.com/jailer-2-247862/movie-overview",
+        "icon": "pics/BookngWebSiteLogos/fandango.png",
+        "label": "Book on Fandango",
+        "rank": 4
       },
       {
         "provider": "Cineworld",
-        "url": "https://www.cineworld.co.uk/films/1000014492-godzilla-minus-zero/",
+        "url": "https://www.cineworld.co.uk/films/1000018264-jailer-2/",
         "icon": "pics/BookngWebSiteLogos/cineworld.png",
-        "label": "Book Tickets on Cineworld"
+        "label": "Book on Cineworld",
+        "rank": 5
       }
     ],
     "articles": [
       {
-        "headline": "Godzilla Minus Zero review – Takashi Yamazaki's grand, visceral kaiju sequel electrifies New York Film Festival",
-        "url": "https://www.theguardian.com/film/2026/sep/26/godzilla-minus-zero-review-new-york-film-festival",
-        "author": "The Guardian",
-        "date": "September 26, 2026",
+        "headline": "Jailer 2 movie review: 75-year-old Rajinikanth aura farms for 3 hours in a Nelson Dilipkumar film and it is all fans need sometimes",
+        "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/jailer-2-movie-review-75-year-old-rajinikanth-aura-farms-for-3-hours-in-a-nelson-dilipkumar-film-and-it-is-all-fans-need-sometimes-101792042345652.html",
+        "author": "Hindustan Times",
+        "date": "October 15, 2026",
         "section": "Critic Reviews"
       },
       {
-        "headline": "Godzilla Minus Zero movie review & film summary (2026) — A breathtaking kaiju clash of titanic proportions",
-        "url": "https://www.rogerebert.com/reviews/godzilla-minus-zero-toho-film-review-2026",
+        "headline": "Jailer 2 movie review: Rajinikanth’s supreme aura carries Nelson’s uneven action thriller",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/jailer-2-movie-review-rajinikanth-supreme-aura-carries-nelsons-uneven-action-thriller-10922256/",
+        "author": "The Indian Express",
+        "date": "October 15, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Jailer 2 movie review: Rajinikanth swagger and Nelson's humour strike gold again",
+        "url": "https://www.indiatoday.in/movies/reviews/story/jailer-2-movie-review-rajinikanth-swagger-and-nelsons-humour-strike-gold-again-3017726-2026-10-15",
+        "author": "India Today",
+        "date": "October 15, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Jailer 2 review: Rajinikanth is the main attraction in Nelson Dilipkumar's entertaining sequel",
+        "url": "https://www.telegraphindia.com/entertainment/jailer-2-review-rajinikanth-is-the-main-attraction-in-nelson-dilipkumars-entertaining-sequel/cid/2185010",
+        "author": "The Telegraph",
+        "date": "October 16, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Jailer 2 movie review: Superstar Rajinikanth and Nelson team up for an electrifying commercial sequel",
+        "url": "https://www.thehindu.com/entertainment/movies/jailer-2-movie-review-superstar-rajinikanth-nelson-shivarajkumar-mohanlal-anirudh-ravichander/article71587540.ece",
+        "author": "The Hindu",
+        "date": "October 15, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Jailer 2 Movie Review: Rajinikanth and Nelson Deliver High-Octane Spectacle",
+        "url": "https://www.rogerebert.com/reviews/jailer-2-rajinikanth-movie-review-2026",
         "author": "Roger Ebert",
-        "date": "September 2026",
+        "date": "October 2026",
         "section": "Critic Reviews"
       },
       {
-        "headline": "Godzilla Minus Zero Roars To Life In Early Reviews For 2026 Sequel",
-        "url": "https://www.forbes.com/sites/markhughes/2026/10/31/godzilla-minus-zero-roars-to-life-in-early-reviews-for-2026-sequel/",
-        "author": "Forbes",
-        "date": "October 31, 2026",
+        "headline": "Jailer 2 Review: A Solid Commercial Entertainer Thanks To Superstar Rajinikanth",
+        "url": "https://www.ndtv.com/entertainment/jailer-2-review-a-solid-commercial-entertainer-thanks-to-superstar-rajinikanth-3-5-stars-12188670",
+        "author": "NDTV",
+        "date": "October 15, 2026",
         "section": "Critic Reviews"
       },
       {
-        "headline": "What Is The Best Cinema Format For 'Godzilla Minus Zero'?",
-        "url": "https://www.forbes.com/sites/bennyhareven/2026/10/30/what-is-the-best-cinema-format-for-godzilla-minus-zero/",
-        "author": "Forbes",
-        "date": "October 30, 2026",
+        "headline": "Jailer 2 Movie Review: Rajinikanth's mass power and Nelson's quirky style create a box office feast",
+        "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movie-reviews/jailer-2/movie-review/134961587.cms",
+        "author": "Times of India",
+        "date": "October 15, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Jailer 2 box office collection day 2: Rajinikanth film earns Rs 209 crore worldwide",
+        "url": "https://indianexpress.com/article/entertainment/tamil/jailer-2-box-office-collection-day-2-live-updates-rajinikanth-film-earns-rs-209-crore-10925037/",
+        "author": "The Indian Express",
+        "date": "October 17, 2026",
         "section": "News"
       },
       {
-        "headline": "Godzilla Minus Zero Crashes Tokyo Film Festival with Ryunosuke Kamiki & Minami Hamabe",
-        "url": "https://www.hollywoodreporter.com/movies/movie-news/godzilla-minus-zero-crashes-tokyo-film-festival-ryunosuke-kamiki-minami-hamabe-1236744328/",
-        "author": "The Hollywood Reporter",
-        "date": "October 2026",
+        "headline": "Jailer 2 crosses Rs 400 crore mark globally in four days; emerges highest grossing Tamil film of 2026",
+        "url": "https://www.telegraphindia.com/entertainment/jailer-2-crosses-rs-400-crore-mark-globally-in-four-days-emerges-highest-grossing-tamil-film-of-2026/cid/2185372",
+        "author": "The Telegraph",
+        "date": "October 19, 2026",
+        "section": "News"
+      },
+      {
+        "headline": "Jailer 2 box office collection day 4: Rajinikanth film is at Rs 425 crore, all set to cross Rs 500 crore mark worldwide",
+        "url": "https://www.ndtv.com/entertainment/jailer-2-box-office-collection-day-4-rajinikanth-film-is-at-rs-425-crore-all-set-to-cross-rs-500-crore-mark-worldwide-12204495",
+        "author": "NDTV",
+        "date": "October 19, 2026",
+        "section": "News"
+      },
+      {
+        "headline": "Jailer 2 box office collection day 4: Rajinikanth, Mohanlal, Nelson Dilipkumar film sees Sunday jump, earns Rs 55.85 cr in India; worldwide gross hits Rs 424.25 cr",
+        "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/jailer-2-box-office-collection-day-4-rajinikanth-mohanlal-nelson-dilipkumar-film-sees-sunday-jump-earns-rs-55-85-cr-in-india-worldwide-gross-hits-rs-424-25-cr/articleshow/135037059.cms",
+        "author": "Times of India",
+        "date": "October 19, 2026",
+        "section": "News"
+      },
+      {
+        "headline": "Vijay Sethupathi recalls Rajinikanth's dedication on Jailer 2 sets",
+        "url": "https://telanganatoday.com/vijay-sethupathi-recalls-rajinikanths-dedication-on-jailer-2-sets",
+        "author": "Telangana Today",
+        "date": "September 2026",
+        "section": "News"
+      },
+      {
+        "headline": "Baththa actor Vijay Sethupathi calls Thalapathy Vijay cute fellow amid controversy; reveals how Rajinikanth inspired him on Jailer 2: 'I didn't expect that because he's a big superstar'",
+        "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/baththa-actor-vijay-sethupathi-calls-thalapathy-vijay-cute-fellow-amid-bigg-boss-tamil-controversy-reveals-how-rajinikanth-inspired-him-on-jailer-2-i-didnt-expect-that-because-hes-a-big-superstar/articleshow/134348274.cms",
+        "author": "Times of India",
+        "date": "September 2026",
+        "section": "News"
+      },
+      {
+        "headline": "Jailer 2: Suraj Venjaramoodu introduced as mysterious gangster Dileep in new character glimpse",
+        "url": "https://www.ndtv.com/entertainment/jailer-2-suraj-venjaramoodu-introduced-as-mysterious-gangster-dileep-in-new-character-glimpse-12068844",
+        "author": "NDTV",
+        "date": "September 2026",
+        "section": "News"
+      },
+      {
+        "headline": "Jailer 2: Suraj Venjaramoodu introduced as mysterious gangster Dileep in intense character first look",
+        "url": "https://www.filmfare.com/news/south/jailer-2-suraj-venjaramoodu-introduced-as-mysterious-gangster-dileep-in-new-character-glimpse-86081.html",
+        "author": "Filmfare",
+        "date": "September 2026",
+        "section": "News"
+      },
+      {
+        "headline": "Jailer 2 1st look reveals Venjaramoodu as stylish villain in Nelson Dilipkumar film",
+        "url": "https://www.newsbytesapp.com/news/entertainment/jailer-2-1st-look-reveals-venjaramoodu-as-stylish-villain/tldr",
+        "author": "NewsBytes",
+        "date": "September 2026",
+        "section": "News"
+      },
+      {
+        "headline": "Jailer 2 new promo: Suraj Venjaramoodu makes an intense appearance as Dileep in Rajinikanth and Nelson Dilipkumar's action sequel",
+        "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/jailer-2-new-promo-suraj-venjaramoodu-makes-an-intense-appearance-as-dileep-in-rajinikanth-and-nelson-dilipkumars-action-sequel/articleshow/134335967.cms",
+        "author": "Times of India",
+        "date": "September 2026",
         "section": "News"
       }
     ],
     "similar": [
       {
-        "title": "Godzilla Minus One",
-        "link": "GodzillaMinusOne.html",
-        "poster": "pics/Films/GodzillaMinusOne/1.jpg"
+        "title": "Jailer (2023 Tamil film)",
+        "link": "Jailer.html",
+        "poster": "pics/Films/Jailer/1.jpeg"
       },
       {
-        "title": "Godzilla vs. Kong",
-        "link": "GodzillavsKong.html",
-        "poster": "pics/Films/GodzillavsKong/2.jpg"
+        "title": "Petta",
+        "link": "Petta.html",
+        "poster": "pics/Films/Petta/2.jpg"
       },
       {
-        "title": "Godzilla: King of the Monsters",
-        "link": "GodzillaKingoftheMonsters.html",
-        "poster": "pics/Films/GodzillaKingoftheMonsters/2.jpg"
+        "title": "Darbar",
+        "link": "Darbar.html",
+        "poster": "pics/Films/Darbar/2.jpg"
       },
       {
-        "title": "Kong: Skull Island",
-        "link": "KongSkullIsland.html",
-        "poster": "pics/Films/Kong Skull Island/1.jpg"
+        "title": "Kaala",
+        "link": "Kaala.html",
+        "poster": "pics/Films/Kaala/1.jpg"
       },
       {
-        "title": "Pacific Rim Uprising",
-        "link": "PacificRimUprising.html",
-        "poster": "pics/Films/PacificRimUprising/1.jpg"
+        "title": "Kabali",
+        "link": "Kabali.html",
+        "poster": "pics/Films/Kabali/4.jpg"
       },
       {
-        "title": "The Meg",
-        "link": "Meg.html",
-        "poster": "pics/Films/Meg/1.jpg"
+        "title": "2.0",
+        "link": "2point0.html",
+        "poster": "pics/Films/2.0/2.jpg"
       },
       {
-        "title": "Jurassic World: Fallen Kingdom",
-        "link": "JurassicWorldFallenKingdom.html",
-        "poster": "pics/Films/JurassicWorldFallenKingdom/1.jpg"
+        "title": "Bigil",
+        "link": "Bigil.html",
+        "poster": "pics/Films/Bigil/2.jpg"
+      },
+      {
+        "title": "Mersal",
+        "link": "Mersal.html",
+        "poster": "pics/Films/Mersal/1.jpg"
+      },
+      {
+        "title": "Sarkar",
+        "link": "Sarkar.html",
+        "poster": "pics/Films/Sarkar/2.jpg"
+      },
+      {
+        "title": "Theri",
+        "link": "Theri.html",
+        "poster": "pics/Films/Theri/1.jpg"
+      },
+      {
+        "title": "Bairavaa",
+        "link": "Bairavaa.html",
+        "poster": "pics/Films/Bairavaa/1.jpg"
+      },
+      {
+        "title": "Viswasam",
+        "link": "Viswasam.html",
+        "poster": "pics/Films/Viswasam/2.jpg"
+      },
+      {
+        "title": "Vivegam",
+        "link": "Vivegam.html",
+        "poster": "pics/Films/Vivegam/1.jpg"
+      },
+      {
+        "title": "Nerkonda Paarvai",
+        "link": "NerkondaPaarvai.html",
+        "poster": "pics/Films/NerkondaPaarvai/1.jpg"
       }
     ],
-    "wikipedia": "https://en.wikipedia.org/wiki/Godzilla_Minus_Zero",
-    "imdb": "https://www.imdb.com/title/tt34384661/",
-    "filePath": "E:/OakShow/GodzillaMinusZero.html"
+    "wikipedia": "https://en.wikipedia.org/wiki/Jailer_2",
+    "imdb": "https://www.imdb.com/title/tt33318732/",
+    "filePath": "E:/OakShow/Jailer2.html"
   },
   {
     "id": "GodzillaMinusOne",
@@ -4062,571 +5279,6 @@
     ],
     "wikipedia": "https://en.wikipedia.org/wiki/Street_Fighter_(2026_film)",
     "imdb": "https://www.imdb.com/title/tt27419420/"
-  },
-  {
-    "id": "Jailer2",
-    "slug": "jailer-2",
-    "type": "movie",
-    "category": "Indian",
-    "score": 7.2,
-    "filename": "Jailer2.html",
-    "fileName": "Jailer2.html",
-    "title": "Jailer 2",
-    "metaTitle": "Jailer 2 (2026) All Ratings, Reviews, Songs, Videos, Bookings and News — OakShow",
-    "description": "Tiger Muthuvel Pandian returns to confront an all-new criminal underworld and the formidable Kalpak family syndicate led by Bodhi and Chakri, in Nelson Dilipkumar's explosive high-octane action thriller sequel.",
-    "plot": "Three months after dismantling Varman's idol-smuggling syndicate, retired jailer Tiger Muthuvel Pandian (Rajinikanth) is living quietly near the Kerala-Tamil Nadu border. However, Varman's ruthless associate Dileep (Suraj Venjaramoodu) and an investigator named Mukund track him down to avenge Varman. As danger closes in on Muthuvel's family, they are protected by his trusted pan-Indian allies Mathew (Mohanlal), Narasimha (Shiva Rajkumar), and Kamdev (Jackie Shroff). Soon, Muthuvel is pulled into an all-out war against the formidable Kalpak crime family operating from Goa, led by the calculating Bodhi Kalpak (S. J. Suryah), his patriarch father Chakri (Mithun Chakraborty), and sister Kantha (Vidya Balan). Armed with tactical brilliance, formidable undercover allies, and lethal explosive retribution, Muthuvel wages a relentless battle to safeguard his loved ones and obliterate the syndicate once and for all.",
-    "language": "Tamil",
-    "releaseDate": "October 15, 2026",
-    "year": "2026",
-    "status": "released",
-    "genre": "Action, Crime, Thriller, Comedy",
-    "duration": "2hr 45min",
-    "certificate": "UA 16+",
-    "director": "Nelson Dilipkumar",
-    "writer": "Nelson Dilipkumar",
-    "basedOn": "",
-    "producers": "Kalanithi Maran",
-    "productionCompanies": "Sun Pictures",
-    "musicDirector": "Anirudh Ravichander",
-    "cinematography": "Vijay Kartik Kannan",
-    "editing": "R. Nirmal",
-    "boxOffice": {
-      "budget": "₹250–350 crore",
-      "worldwideGross": "₹424.25 crore ($51 million in 4 Days)",
-      "openingDay": "₹120 crore (Worldwide Opening Day)",
-      "openingWeekend": "₹424.25 crore (4-Day Opening Weekend)",
-      "indiaGross": "₹260+ crore",
-      "overseasGross": "₹164+ crore ($19.7M)",
-      "verdict": "Blockbuster Opening / Highest-Grossing Tamil Film of 2026",
-      "source": "Sacnilk / Trade Estimates / NDTV / The Telegraph",
-      "lastUpdated": "October 19, 2026 (Day 4)"
-    },
-    "budget": "₹250–350 crore",
-    "awards": [],
-    "poster": "pics/Films/Jailer2/1.jpeg",
-    "banner": "pics/Films/Jailer2/2.jpeg",
-    "gallery": [
-      {
-        "src": "pics/Films/Jailer2/1.jpeg",
-        "alt": "Jailer 2 Official Theatrical Poster"
-      },
-      {
-        "src": "pics/Films/Jailer2/2.jpeg",
-        "alt": "Jailer 2 Banner & Key Art"
-      }
-    ],
-    "ratings": [
-      {
-        "source": "OakShow",
-        "score": "7.2/10",
-        "url": "https://oakshow.in/Jailer2.html",
-        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-this-one-is-above-average.png"
-      },
-      {
-        "source": "IMDb",
-        "score": "8.1/10",
-        "url": "https://www.imdb.com/title/tt33318732/",
-        "icon": "pics/RatingSiteLogos/imdb.png"
-      },
-      {
-        "source": "Rotten Tomatoes",
-        "score": "91%",
-        "url": "https://www.rottentomatoes.com/m/jailer_2",
-        "icon": "pics/RatingSiteLogos/rotten-tomatoes-certified-fresh.png"
-      },
-      {
-        "source": "NDTV",
-        "score": "3.5/5",
-        "url": "https://www.ndtv.com/entertainment/jailer-2-review-a-solid-commercial-entertainer-thanks-to-superstar-rajinikanth-3-5-stars-12188670",
-        "icon": "pics/RatingSiteLogos/ndtv.ico"
-      },
-      {
-        "source": "Times of India",
-        "score": "3.0/5",
-        "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movie-reviews/jailer-2/movie-review/134961587.cms",
-        "icon": "pics/RatingSiteLogos/times-of-india.ico"
-      },
-      {
-        "source": "India Today",
-        "score": "3.0/5",
-        "url": "https://www.indiatoday.in/movies/reviews/story/jailer-2-movie-review-rajinikanth-swagger-and-nelsons-humour-strike-gold-again-3017726-2026-10-15",
-        "icon": "pics/RatingSiteLogos/india-today.ico"
-      },
-      {
-        "source": "Hindustan Times",
-        "score": "3.0/5",
-        "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/jailer-2-movie-review-75-year-old-rajinikanth-aura-farms-for-3-hours-in-a-nelson-dilipkumar-film-and-it-is-all-fans-need-sometimes-101792042345652.html",
-        "icon": "pics/RatingSiteLogos/hindustan-times.png"
-      },
-      {
-        "source": "Roger Ebert",
-        "score": "2.5/4",
-        "url": "https://www.rogerebert.com/reviews/jailer-2-rajinikanth-movie-review-2026",
-        "icon": "pics/RatingSiteLogos/rogerebert.ico"
-      },
-      {
-        "source": "The Indian Express",
-        "score": "2.5/5",
-        "url": "https://indianexpress.com/article/entertainment/movie-review/jailer-2-movie-review-rajinikanth-supreme-aura-carries-nelsons-uneven-action-thriller-10922256/",
-        "icon": "pics/RatingSiteLogos/indian-express.png"
-      }
-    ],
-    "cast": [
-      {
-        "actor": "Rajinikanth",
-        "role": "Tiger Muthuvel Pandian IPS"
-      },
-      {
-        "actor": "S. J. Suryah",
-        "role": "Bodhi Kalpak"
-      },
-      {
-        "actor": "Mithun Chakraborty",
-        "role": "Chakri Kalpak"
-      },
-      {
-        "actor": "Suraj Venjaramoodu",
-        "role": "Dileep"
-      },
-      {
-        "actor": "Vidya Balan",
-        "role": "Kantha Kalpak"
-      },
-      {
-        "actor": "Ramya Krishnan",
-        "role": "Vijaya 'Viji' Pandian"
-      },
-      {
-        "actor": "Yogi Babu",
-        "role": "Taxi Driver Vimal"
-      },
-      {
-        "actor": "Mirnaa",
-        "role": "Swetha Pandian"
-      },
-      {
-        "actor": "Rithvik",
-        "role": "Rithvik 'Rithu' Pandian"
-      },
-      {
-        "actor": "Jatin Sarna",
-        "role": "Ved Kalpak"
-      },
-      {
-        "actor": "Hakim Shahjahan",
-        "role": "Sharva Kalpak"
-      },
-      {
-        "actor": "Anna Rajan",
-        "role": "Dileep's Wife"
-      },
-      {
-        "actor": "Meghana Raj",
-        "role": "Narasimha's Wife"
-      },
-      {
-        "actor": "Namo Narayana",
-        "role": "Moorthi"
-      },
-      {
-        "actor": "Bagavathi Perumal",
-        "role": "Bhaskar"
-      },
-      {
-        "actor": "Kottayam Nazeer",
-        "role": "Ameer"
-      },
-      {
-        "actor": "Sunil Sukhada",
-        "role": "Benjamin"
-      },
-      {
-        "actor": "Sujith Shankar",
-        "role": "Mukund"
-      },
-      {
-        "actor": "Bjorn Surrao",
-        "role": "Kohli"
-      },
-      {
-        "actor": "Jaffer Sadiq",
-        "role": "Debnath"
-      },
-      {
-        "actor": "Mohanlal",
-        "role": "Mathew (Cameo Appearance)"
-      },
-      {
-        "actor": "Shiva Rajkumar",
-        "role": "Narasimha (Cameo Appearance)"
-      },
-      {
-        "actor": "Hrithik Roshan",
-        "role": "Roddy (Cameo Appearance)"
-      },
-      {
-        "actor": "Jackie Shroff",
-        "role": "Kamdev (Cameo Appearance)"
-      },
-      {
-        "actor": "Vijay Sethupathi",
-        "role": "Police Officer / Informer (Cameo Appearance)"
-      },
-      {
-        "actor": "Vinayakan",
-        "role": "Varman (Special Appearance)"
-      },
-      {
-        "actor": "Vasanth Ravi",
-        "role": "ACP Arjun Pandian IPS (Cameo Appearance)"
-      },
-      {
-        "actor": "Nora Fatehi",
-        "role": "Special Appearance in Song 'Bindaas'"
-      }
-    ],
-    "trailers": [
-      {
-        "title": "Jailer 2 Official Announcement Teaser",
-        "url": "https://www.youtube.com/watch?v=aaNq2NL6D4A",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/aaNq2NL6D4A",
-        "youtubeId": "aaNq2NL6D4A",
-        "type": "Teaser"
-      },
-      {
-        "title": "Release Date Announcement",
-        "url": "https://www.youtube.com/watch?v=ugzPkXEqff4",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/ugzPkXEqff4",
-        "youtubeId": "ugzPkXEqff4",
-        "type": "Announcement"
-      },
-      {
-        "title": "Suraj Venjaramoodu As Dileep (Character Glimpse)",
-        "url": "https://www.youtube.com/watch?v=V1Qir5w7so4",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/V1Qir5w7so4",
-        "youtubeId": "V1Qir5w7so4",
-        "type": "Character Promo"
-      },
-      {
-        "title": "SJ Suryah As Bodhi (Character Glimpse)",
-        "url": "https://www.youtube.com/watch?v=lzar-5xGA3o",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/lzar-5xGA3o",
-        "youtubeId": "lzar-5xGA3o",
-        "type": "Character Promo"
-      },
-      {
-        "title": "Hukum Reloaded from Jailer 2 (Song)",
-        "url": "https://www.youtube.com/watch?v=hIHUeuw2yj8",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/hIHUeuw2yj8",
-        "youtubeId": "hIHUeuw2yj8",
-        "type": "Song"
-      }
-    ],
-    "videos": [
-      {
-        "title": "Jailer 2 Official Announcement Teaser",
-        "url": "https://www.youtube.com/watch?v=aaNq2NL6D4A",
-        "youtubeId": "aaNq2NL6D4A"
-      },
-      {
-        "title": "Release Date Announcement",
-        "url": "https://www.youtube.com/watch?v=ugzPkXEqff4",
-        "youtubeId": "ugzPkXEqff4"
-      },
-      {
-        "title": "Suraj Venjaramoodu As Dileep",
-        "url": "https://www.youtube.com/watch?v=V1Qir5w7so4",
-        "youtubeId": "V1Qir5w7so4"
-      },
-      {
-        "title": "SJ Suryah As Bodhi",
-        "url": "https://www.youtube.com/watch?v=lzar-5xGA3o",
-        "youtubeId": "lzar-5xGA3o"
-      },
-      {
-        "title": "Song: Hukum Reloaded",
-        "url": "https://www.youtube.com/watch?v=hIHUeuw2yj8",
-        "youtubeId": "hIHUeuw2yj8"
-      }
-    ],
-    "music": [
-      {
-        "provider": "Spotify",
-        "url": "https://open.spotify.com/album/1uwOU5ZjczJJozQkhzrGJr",
-        "icon": "pics/MusicWebsiteLogos/spotify.png",
-        "label": "Listen to Jailer 2 Soundtrack on Spotify"
-      },
-      {
-        "provider": "Apple Music",
-        "url": "https://music.apple.com/in/album/jailer-2-original-motion-picture-soundtrack/6817733404",
-        "icon": "pics/MusicWebsiteLogos/itunes.png",
-        "label": "Listen on Apple Music"
-      },
-      {
-        "provider": "JioSaavn",
-        "url": "https://www.jiosaavn.com/album/jailer-2-original-motion-picture-soundtrack/zg-RfbPQuWM_",
-        "icon": "pics/MusicWebsiteLogos/saavn.png",
-        "label": "Listen on JioSaavn"
-      },
-      {
-        "provider": "Spotify",
-        "url": "https://open.spotify.com/album/3fehKTRZv5h2otLpjVOJq6",
-        "icon": "pics/MusicWebsiteLogos/spotify.png",
-        "label": "Listen to Hukum Reloaded Single on Spotify"
-      },
-      {
-        "provider": "Apple Music",
-        "url": "https://music.apple.com/in/album/hukum-reloaded-from-jailer-2-single/1790376515",
-        "icon": "pics/MusicWebsiteLogos/itunes.png",
-        "label": "Hukum Reloaded Single on Apple Music"
-      },
-      {
-        "provider": "JioSaavn",
-        "url": "https://www.jiosaavn.com/album/hukum-reloaded-tamil-from-jailer-2/HFN9QrK4GNE_",
-        "icon": "pics/MusicWebsiteLogos/saavn.png",
-        "label": "Hukum Reloaded Single on JioSaavn"
-      }
-    ],
-    "watchOnline": [],
-    "bookings": [
-      {
-        "provider": "BookMyShow",
-        "url": "https://in.bookmyshow.com/movies/kochi/jailer-2/ET00522227",
-        "icon": "pics/BookngWebSiteLogos/book-my-show.png",
-        "label": "Book on BookMyShow",
-        "rank": 1
-      },
-      {
-        "provider": "District",
-        "url": "https://www.district.in/movies/jailer-2-movie-tickets-MV187766?srsltid=AU7gw4VPNcGisJHqvjDUYHWkmNCIbfKSWlk6tBrvh0d1dbhAZB1AfTRH",
-        "icon": "pics/BookngWebSiteLogos/district.png",
-        "label": "Book on District",
-        "rank": 2
-      },
-      {
-        "provider": "TicketNew",
-        "url": "https://ticketnew.com/movies/jailer-2-movie-detail-187766",
-        "icon": "pics/BookngWebSiteLogos/ticket-new.png",
-        "label": "Book on TicketNew",
-        "rank": 3
-      },
-      {
-        "provider": "Fandango",
-        "url": "https://www.fandango.com/jailer-2-247862/movie-overview",
-        "icon": "pics/BookngWebSiteLogos/fandango.png",
-        "label": "Book on Fandango",
-        "rank": 4
-      },
-      {
-        "provider": "Cineworld",
-        "url": "https://www.cineworld.co.uk/films/1000018264-jailer-2/",
-        "icon": "pics/BookngWebSiteLogos/cineworld.png",
-        "label": "Book on Cineworld",
-        "rank": 5
-      }
-    ],
-    "articles": [
-      {
-        "headline": "Jailer 2 movie review: 75-year-old Rajinikanth aura farms for 3 hours in a Nelson Dilipkumar film and it is all fans need sometimes",
-        "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/jailer-2-movie-review-75-year-old-rajinikanth-aura-farms-for-3-hours-in-a-nelson-dilipkumar-film-and-it-is-all-fans-need-sometimes-101792042345652.html",
-        "author": "Hindustan Times",
-        "date": "October 15, 2026",
-        "section": "Critic Reviews"
-      },
-      {
-        "headline": "Jailer 2 movie review: Rajinikanth’s supreme aura carries Nelson’s uneven action thriller",
-        "url": "https://indianexpress.com/article/entertainment/movie-review/jailer-2-movie-review-rajinikanth-supreme-aura-carries-nelsons-uneven-action-thriller-10922256/",
-        "author": "The Indian Express",
-        "date": "October 15, 2026",
-        "section": "Critic Reviews"
-      },
-      {
-        "headline": "Jailer 2 movie review: Rajinikanth swagger and Nelson's humour strike gold again",
-        "url": "https://www.indiatoday.in/movies/reviews/story/jailer-2-movie-review-rajinikanth-swagger-and-nelsons-humour-strike-gold-again-3017726-2026-10-15",
-        "author": "India Today",
-        "date": "October 15, 2026",
-        "section": "Critic Reviews"
-      },
-      {
-        "headline": "Jailer 2 review: Rajinikanth is the main attraction in Nelson Dilipkumar's entertaining sequel",
-        "url": "https://www.telegraphindia.com/entertainment/jailer-2-review-rajinikanth-is-the-main-attraction-in-nelson-dilipkumars-entertaining-sequel/cid/2185010",
-        "author": "The Telegraph",
-        "date": "October 16, 2026",
-        "section": "Critic Reviews"
-      },
-      {
-        "headline": "Jailer 2 movie review: Superstar Rajinikanth and Nelson team up for an electrifying commercial sequel",
-        "url": "https://www.thehindu.com/entertainment/movies/jailer-2-movie-review-superstar-rajinikanth-nelson-shivarajkumar-mohanlal-anirudh-ravichander/article71587540.ece",
-        "author": "The Hindu",
-        "date": "October 15, 2026",
-        "section": "Critic Reviews"
-      },
-      {
-        "headline": "Jailer 2 Movie Review: Rajinikanth and Nelson Deliver High-Octane Spectacle",
-        "url": "https://www.rogerebert.com/reviews/jailer-2-rajinikanth-movie-review-2026",
-        "author": "Roger Ebert",
-        "date": "October 2026",
-        "section": "Critic Reviews"
-      },
-      {
-        "headline": "Jailer 2 Review: A Solid Commercial Entertainer Thanks To Superstar Rajinikanth",
-        "url": "https://www.ndtv.com/entertainment/jailer-2-review-a-solid-commercial-entertainer-thanks-to-superstar-rajinikanth-3-5-stars-12188670",
-        "author": "NDTV",
-        "date": "October 15, 2026",
-        "section": "Critic Reviews"
-      },
-      {
-        "headline": "Jailer 2 Movie Review: Rajinikanth's mass power and Nelson's quirky style create a box office feast",
-        "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movie-reviews/jailer-2/movie-review/134961587.cms",
-        "author": "Times of India",
-        "date": "October 15, 2026",
-        "section": "Critic Reviews"
-      },
-      {
-        "headline": "Jailer 2 box office collection day 2: Rajinikanth film earns Rs 209 crore worldwide",
-        "url": "https://indianexpress.com/article/entertainment/tamil/jailer-2-box-office-collection-day-2-live-updates-rajinikanth-film-earns-rs-209-crore-10925037/",
-        "author": "The Indian Express",
-        "date": "October 17, 2026",
-        "section": "News"
-      },
-      {
-        "headline": "Jailer 2 crosses Rs 400 crore mark globally in four days; emerges highest grossing Tamil film of 2026",
-        "url": "https://www.telegraphindia.com/entertainment/jailer-2-crosses-rs-400-crore-mark-globally-in-four-days-emerges-highest-grossing-tamil-film-of-2026/cid/2185372",
-        "author": "The Telegraph",
-        "date": "October 19, 2026",
-        "section": "News"
-      },
-      {
-        "headline": "Jailer 2 box office collection day 4: Rajinikanth film is at Rs 425 crore, all set to cross Rs 500 crore mark worldwide",
-        "url": "https://www.ndtv.com/entertainment/jailer-2-box-office-collection-day-4-rajinikanth-film-is-at-rs-425-crore-all-set-to-cross-rs-500-crore-mark-worldwide-12204495",
-        "author": "NDTV",
-        "date": "October 19, 2026",
-        "section": "News"
-      },
-      {
-        "headline": "Jailer 2 box office collection day 4: Rajinikanth, Mohanlal, Nelson Dilipkumar film sees Sunday jump, earns Rs 55.85 cr in India; worldwide gross hits Rs 424.25 cr",
-        "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/jailer-2-box-office-collection-day-4-rajinikanth-mohanlal-nelson-dilipkumar-film-sees-sunday-jump-earns-rs-55-85-cr-in-india-worldwide-gross-hits-rs-424-25-cr/articleshow/135037059.cms",
-        "author": "Times of India",
-        "date": "October 19, 2026",
-        "section": "News"
-      },
-      {
-        "headline": "Vijay Sethupathi recalls Rajinikanth's dedication on Jailer 2 sets",
-        "url": "https://telanganatoday.com/vijay-sethupathi-recalls-rajinikanths-dedication-on-jailer-2-sets",
-        "author": "Telangana Today",
-        "date": "September 2026",
-        "section": "News"
-      },
-      {
-        "headline": "Baththa actor Vijay Sethupathi calls Thalapathy Vijay cute fellow amid controversy; reveals how Rajinikanth inspired him on Jailer 2: 'I didn't expect that because he's a big superstar'",
-        "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/baththa-actor-vijay-sethupathi-calls-thalapathy-vijay-cute-fellow-amid-bigg-boss-tamil-controversy-reveals-how-rajinikanth-inspired-him-on-jailer-2-i-didnt-expect-that-because-hes-a-big-superstar/articleshow/134348274.cms",
-        "author": "Times of India",
-        "date": "September 2026",
-        "section": "News"
-      },
-      {
-        "headline": "Jailer 2: Suraj Venjaramoodu introduced as mysterious gangster Dileep in new character glimpse",
-        "url": "https://www.ndtv.com/entertainment/jailer-2-suraj-venjaramoodu-introduced-as-mysterious-gangster-dileep-in-new-character-glimpse-12068844",
-        "author": "NDTV",
-        "date": "September 2026",
-        "section": "News"
-      },
-      {
-        "headline": "Jailer 2: Suraj Venjaramoodu introduced as mysterious gangster Dileep in intense character first look",
-        "url": "https://www.filmfare.com/news/south/jailer-2-suraj-venjaramoodu-introduced-as-mysterious-gangster-dileep-in-new-character-glimpse-86081.html",
-        "author": "Filmfare",
-        "date": "September 2026",
-        "section": "News"
-      },
-      {
-        "headline": "Jailer 2 1st look reveals Venjaramoodu as stylish villain in Nelson Dilipkumar film",
-        "url": "https://www.newsbytesapp.com/news/entertainment/jailer-2-1st-look-reveals-venjaramoodu-as-stylish-villain/tldr",
-        "author": "NewsBytes",
-        "date": "September 2026",
-        "section": "News"
-      },
-      {
-        "headline": "Jailer 2 new promo: Suraj Venjaramoodu makes an intense appearance as Dileep in Rajinikanth and Nelson Dilipkumar's action sequel",
-        "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/jailer-2-new-promo-suraj-venjaramoodu-makes-an-intense-appearance-as-dileep-in-rajinikanth-and-nelson-dilipkumars-action-sequel/articleshow/134335967.cms",
-        "author": "Times of India",
-        "date": "September 2026",
-        "section": "News"
-      }
-    ],
-    "similar": [
-      {
-        "title": "Jailer (2023 Tamil film)",
-        "link": "Jailer.html",
-        "poster": "pics/Films/Jailer/1.jpeg"
-      },
-      {
-        "title": "Petta",
-        "link": "Petta.html",
-        "poster": "pics/Films/Petta/2.jpg"
-      },
-      {
-        "title": "Darbar",
-        "link": "Darbar.html",
-        "poster": "pics/Films/Darbar/2.jpg"
-      },
-      {
-        "title": "Kaala",
-        "link": "Kaala.html",
-        "poster": "pics/Films/Kaala/1.jpg"
-      },
-      {
-        "title": "Kabali",
-        "link": "Kabali.html",
-        "poster": "pics/Films/Kabali/4.jpg"
-      },
-      {
-        "title": "2.0",
-        "link": "2point0.html",
-        "poster": "pics/Films/2.0/2.jpg"
-      },
-      {
-        "title": "Bigil",
-        "link": "Bigil.html",
-        "poster": "pics/Films/Bigil/2.jpg"
-      },
-      {
-        "title": "Mersal",
-        "link": "Mersal.html",
-        "poster": "pics/Films/Mersal/1.jpg"
-      },
-      {
-        "title": "Sarkar",
-        "link": "Sarkar.html",
-        "poster": "pics/Films/Sarkar/2.jpg"
-      },
-      {
-        "title": "Theri",
-        "link": "Theri.html",
-        "poster": "pics/Films/Theri/1.jpg"
-      },
-      {
-        "title": "Bairavaa",
-        "link": "Bairavaa.html",
-        "poster": "pics/Films/Bairavaa/1.jpg"
-      },
-      {
-        "title": "Viswasam",
-        "link": "Viswasam.html",
-        "poster": "pics/Films/Viswasam/2.jpg"
-      },
-      {
-        "title": "Vivegam",
-        "link": "Vivegam.html",
-        "poster": "pics/Films/Vivegam/1.jpg"
-      },
-      {
-        "title": "Nerkonda Paarvai",
-        "link": "NerkondaPaarvai.html",
-        "poster": "pics/Films/NerkondaPaarvai/1.jpg"
-      }
-    ],
-    "wikipedia": "https://en.wikipedia.org/wiki/Jailer_2",
-    "imdb": "https://www.imdb.com/title/tt33318732/"
   },
   {
     "id": "MatchboxTheMovie",
@@ -12362,286 +13014,6 @@
     "status": "released",
     "wikipedia": "https://en.wikipedia.org/wiki/Runner_(2026_American_film)",
     "imdb": "https://www.imdb.com/title/tt31349844/"
-  },
-  {
-    "id": "RamayanaPart1",
-    "slug": "ramayanapart1",
-    "type": "movie",
-    "category": "Indian",
-    "score": null,
-    "filename": "RamayanaPart1.html",
-    "aliases": [
-      "ramayana-part-1",
-      "ramayanapart1",
-      "ramayana-part1",
-      "ramayana-1",
-      "ramayana"
-    ],
-    "title": "Ramayana: Part 1",
-    "description": "Explore Ramayana: Part 1 Indian epic mythological movie preview, cast, release date, box office figures, trailers, songs, bookings, and news. Directed by Nitesh Tiwari, starring Ranbir Kapoor as Rama, Sai Pallavi as Sita, Yash as Ravana, and Sunny Deol as Hanuman.",
-    "plot": "Ramayana: Part 1 is an upcoming Indian epic mythological drama directed by Nitesh Tiwari, serving as the monumental first chapter of a planned two-part cinematic adaptation of the ancient Sanskrit epic Ramayana by Sage Valmiki. The narrative chronicles the noble upbringing of Prince Rama in Ayodhya, his tutelage under Maharishi Vishvamitra, his divine triumph in stringing Lord Shiva's bow to win the hand of Princess Sita of Mithila, and the fateful court intrigues leading to his fourteen-year exile. Accompanied by his devoted wife Sita and brother Lakshmana, Rama journeys through the Dandakaranya forests, encountering sages and vanquishing demons, setting the stage for the epic confrontation with the formidable demon king of Lanka, Ravana. Source:IMDb / Wikipedia",
-    "language": "Hindi",
-    "releaseDate": "November 06, 2026",
-    "year": "2026",
-    "genre": "Epic, Mythological, Action, Fantasy, Adventure",
-    "duration": "TBA",
-    "director": "Nitesh Tiwari",
-    "basedOn": "Ramayana by Sage Valmiki",
-    "boxOffice": {
-      "budget": "Estimated ₹1,600–2,000 Crore (~$200M–$250M) for Part 1 (Combined ₹4,000 Crore / ~$500M for 2-Part Saga)",
-      "worldwideGross": "Awaiting Theatrical Release (Scheduled Diwali, November 06, 2026)",
-      "indiaGross": "Awaiting Theatrical Release",
-      "overseasGross": "Awaiting Theatrical Release",
-      "verdict": "Upcoming Mega-Budget Pan-India Tentpole",
-      "lastUpdated": "September 2026",
-      "source": "Wikipedia, IMDb, Sacnilk, Trade Reports & Press Releases"
-    },
-    "poster": "pics/Films/RamayanaPart1/1.jpg",
-    "gallery": [
-      {
-        "src": "pics/Films/RamayanaPart1/1.jpg",
-        "alt": "Ramayana: Part 1 Official Theatrical Poster"
-      },
-      {
-        "src": "pics/Films/RamayanaPart1/2.jpg",
-        "alt": "Ramayana: Part 1 Grand Motion Poster Banner"
-      },
-      {
-        "src": "pics/Films/RamayanaPart1/3.jpg",
-        "alt": "Ranbir Kapoor as Lord Rama and Sai Pallavi as Sita"
-      }
-    ],
-    "ratings": [],
-    "cast": [
-      {
-        "actor": "Ranbir Kapoor",
-        "role": "Lord Rama / Parshuram",
-        "description": "Prince of Ayodhya, the righteous avatar of Lord Vishnu"
-      },
-      {
-        "actor": "Sai Pallavi",
-        "role": "Sita",
-        "description": "Princess of Mithila, consort of Lord Rama and incarnation of Goddess Lakshmi"
-      },
-      {
-        "actor": "Yash",
-        "role": "Ravana",
-        "description": "The formidable scholar and demon king of Lanka"
-      },
-      {
-        "actor": "Sunny Deol",
-        "role": "Hanuman",
-        "description": "The mighty Vanara devotee of Lord Rama"
-      },
-      {
-        "actor": "Ravi Dubey",
-        "role": "Lakshmana",
-        "description": "Devoted younger brother and loyal companion of Rama"
-      },
-      {
-        "actor": "Arun Govil",
-        "role": "King Dasharatha",
-        "description": "King of Ayodhya and father of Rama"
-      },
-      {
-        "actor": "Lara Dutta",
-        "role": "Kaikeyi",
-        "description": "Queen of Ayodhya whose boons trigger Rama's exile"
-      },
-      {
-        "actor": "Rakul Preet Singh",
-        "role": "Surpanakha",
-        "description": "Sister of Ravana whose malice provokes the epic conflict"
-      },
-      {
-        "actor": "Vivek Oberoi",
-        "role": "Vidyutjihva",
-        "description": "Danava warrior and husband of Surpanakha"
-      },
-      {
-        "actor": "Kunal Kapoor",
-        "role": "Indra",
-        "description": "King of the Devas"
-      },
-      {
-        "actor": "Shishir Sharma",
-        "role": "Sage Vashistha",
-        "description": "Royal guru of the Ikshvaku dynasty"
-      }
-    ],
-    "bookings": [
-      {
-        "provider": "BookMyShow",
-        "url": "https://in.bookmyshow.com/movies/calicut/ramayana/ET00451914",
-        "icon": "pics/BookngWebSiteLogos/book-my-show.png",
-        "label": "Book on BookMyShow",
-        "rank": 1
-      },
-      {
-        "provider": "District",
-        "url": "https://www.district.in/movies/ramayana-movie-tickets-MV176276?srsltid=AU7gw4VocXazaAxxJmXfgbqMj_ekW57aqLRHGla7ogQY-cNOXyF95kNI",
-        "icon": "pics/BookngWebSiteLogos/district.png",
-        "label": "Book on District",
-        "rank": 2
-      },
-      {
-        "provider": "Fandango",
-        "url": "https://www.fandango.com/ramayana-2026-245446/movie-overview",
-        "icon": "pics/BookngWebSiteLogos/fandango.png",
-        "label": "Book on Fandango",
-        "rank": 3
-      },
-      {
-        "provider": "TicketNew",
-        "url": "https://ticketnew.com/movies/ramayana-movie-detail-176276",
-        "icon": "pics/BookngWebSiteLogos/ticket-new.png",
-        "label": "Book on TicketNew",
-        "rank": 4
-      },
-      {
-        "provider": "Eventbrite",
-        "url": "https://www.eventbrite.nl/e/rama-rasaamritam-tickets-2000293240930",
-        "icon": "pics/BookngWebSiteLogos/eventbrite.png",
-        "label": "Book on Eventbrite",
-        "rank": 5
-      }
-    ],
-    "watchOnline": [],
-    "music": [
-      {
-        "provider": "Spotify",
-        "url": "https://open.spotify.com/playlist/4gl2SNyUTz2tw9K59E5sjA",
-        "icon": "pics/MusicWebsiteLogos/spotify.png",
-        "language": "Hindi",
-        "label": "Stream Songs on Spotify"
-      },
-      {
-        "provider": "Apple Music",
-        "url": "https://music.apple.com/in/album/jai-jai-ram-from-ramayana-single/6811746467",
-        "icon": "pics/MusicWebsiteLogos/itunes.png",
-        "language": "Hindi",
-        "label": "Listen on Apple Music"
-      },
-      {
-        "provider": "JioSaavn",
-        "url": "https://www.jiosaavn.com/album/jai-jai-ram-from-ramayana/VYCMBfSRsuY_",
-        "icon": "pics/MusicWebsiteLogos/saavn.png",
-        "language": "Hindi",
-        "label": "Stream on JioSaavn"
-      }
-    ],
-    "officialWebsite": null,
-    "socials": [
-      {
-        "platform": "Twitter / X",
-        "url": "https://twitter.com/share?url=http://oakshow.in/RamayanaPart1.html",
-        "icon": "images/twitter.png",
-        "language": "",
-        "label": "Share on Twitter / X"
-      }
-    ],
-    "similar": [
-      {
-        "title": "Baahubali: The Conclusion",
-        "link": "BaahubaliTheConclusion.html",
-        "poster": "pics/Films/Baahubali The Conclusion/1.jpg"
-      },
-      {
-        "title": "Dangal",
-        "link": "Dangal.html",
-        "poster": "pics/Films/Dangal/1.jpg"
-      },
-      {
-        "title": "Padmaavat",
-        "link": "Padmavati.html",
-        "poster": "pics/Films/Padmavati/1.jpg"
-      },
-      {
-        "title": "Sanju",
-        "link": "Sanju.html",
-        "poster": "pics/Films/Sanju/1.jpg"
-      }
-    ],
-    "videos": [
-      {
-        "url": "https://www.youtube.com/watch?v=74nF-FWAS6M",
-        "youtubeId": "74nF-FWAS6M",
-        "title": "Official Trailer (English)"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=1zip1rNaNYs",
-        "youtubeId": "1zip1rNaNYs",
-        "title": "Official Trailer (Hindi)"
-      },
-      {
-        "url": "https://youtu.be/8HiWKbDTc7w",
-        "youtubeId": "8HiWKbDTc7w",
-        "title": "The Introduction"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=YleIZgpTF6w",
-        "youtubeId": "YleIZgpTF6w",
-        "title": "Rama Teaser"
-      },
-      {
-        "url": "https://youtu.be/yWNPxS0sXnE",
-        "youtubeId": "yWNPxS0sXnE",
-        "title": "Jai Jai Ram (Official Song)"
-      }
-    ],
-    "articles": [
-      {
-        "headline": "Ramayana motion poster: Ranbir Kapoor and Sai Pallavi's Ram-Siya look revealed on Ganesh Chaturthi",
-        "url": "https://www.indiatoday.in/movies/bollywood/story/ramayana-motion-poster-ranbir-kapoor-sai-pallavi-ram-siya-ganesh-chaturthi-2994006-2026-09-14",
-        "author": "India Today",
-        "date": "September 14, 2026",
-        "section": "Hot Updates"
-      },
-      {
-        "headline": "Ramayana first song Jai Jai Ram: AR Rahman, Arijit Singh, Shreya Ghoshal celebrate Shri Ram",
-        "url": "https://indianexpress.com/article/entertainment/bollywood/ramayana-first-song-jai-jai-ram-ar-rahman-arijit-singh-shreya-ghoshal-celebrate-shri-ram-10877144/",
-        "author": "The Indian Express",
-        "date": "September 14, 2026",
-        "section": "Hot Updates"
-      },
-      {
-        "headline": "‘Jai Jai Ram’, first song from Nitesh Tiwari’s ‘Ramayana’ out",
-        "url": "https://www.thehindu.com/entertainment/movies/jai-jai-ram-first-song-from-nitesh-tiwaris-ramayana-out/article71465604.ece",
-        "author": "The Hindu",
-        "date": "September 14, 2026",
-        "section": "Hot Updates"
-      },
-      {
-        "headline": "Ramayana song Jai Jai Ram out: Arijit Singh, Shreya Ghoshal, AR Rahman create spiritual magic",
-        "url": "https://www.indiatoday.in/amp/movies/bollywood/story/ramayana-jai-jai-ram-song-out-arijit-singh-shreya-ghoshal-ar-rahman-2994063-2026-09-14",
-        "author": "India Today",
-        "date": "September 14, 2026",
-        "section": "More News & Updates"
-      },
-      {
-        "headline": "Ramayana: Ranbir Kapoor, Sai Pallavi's Ram-Siya poster captures their divine bond",
-        "url": "https://www.etvbharat.com/en/entertainment/ramayana-ranbir-kapoor-sai-pallavis-ram-siya-poster-captures-their-divine-bond-enn26091400399",
-        "author": "ETV Bharat",
-        "date": "September 14, 2026",
-        "section": "More News & Updates"
-      },
-      {
-        "headline": "Manoj Muntashir trolled for resharing Adipurush song after Ramayana Jai Jai Ram release",
-        "url": "https://www.idiva.com/entertainment/bollywood/manoj-muntashir-trolled-for-resharing-adipurush-song-after-ramayana-jai-jai-ram-release/18098228",
-        "author": "iDiva",
-        "date": "September 15, 2026",
-        "section": "More News & Updates"
-      },
-      {
-        "headline": "Manoj Muntashir trolled for sharing Adipurush song amid Ramayana Jai Jai Ram craze",
-        "url": "https://www.mensxp.com/entertainment/celebrities/185835-manoj-muntashir-trolled-sharing-adipurush-song-ramayana-jai-jai-ram.html",
-        "author": "MensXP",
-        "date": "September 15, 2026",
-        "section": "More News & Updates"
-      }
-    ],
-    "filePath": "E:/OakShow/RamayanaPart1.html",
-    "status": "upcoming"
   },
   {
     "id": "VishwanathandSons",
@@ -40629,6 +41001,11 @@
     ],
     "similar": [
       {
+        "title": "Jailer 2",
+        "link": "Jailer2.html",
+        "poster": "pics/Films/Jailer2/1.jpeg"
+      },
+      {
         "title": "Kaala",
         "link": "Kaala.html",
         "poster": "pics/Films/Kaala/1.jpg"
@@ -44081,6 +44458,11 @@
       }
     ],
     "similar": [
+      {
+        "title": "Jailer 2",
+        "link": "Jailer2.html",
+        "poster": "pics/Films/Jailer2/1.jpeg"
+      },
       {
         "title": "Pink",
         "link": "Pink.html",
@@ -62042,6 +62424,11 @@
     ],
     "similar": [
       {
+        "title": "Jailer 2",
+        "link": "Jailer2.html",
+        "poster": "pics/Films/Jailer2/1.jpeg"
+      },
+      {
         "title": "Chekka Chivantha Vaanam",
         "link": "Kabali.html",
         "poster": "pics/Films/ChekkaChivanthaVaanam/1.jpg"
@@ -62898,6 +63285,11 @@
       }
     ],
     "similar": [
+      {
+        "title": "Jailer 2",
+        "link": "Jailer2.html",
+        "poster": "pics/Films/Jailer2/1.jpeg"
+      },
       {
         "title": "Nerkonda Paarvai",
         "link": "NerkondaPaarvai.html",
@@ -64395,6 +64787,11 @@
       }
     ],
     "similar": [
+      {
+        "title": "Jailer 2",
+        "link": "Jailer2.html",
+        "poster": "pics/Films/Jailer2/1.jpeg"
+      },
       {
         "title": "Mandaadi",
         "link": "Mandaadi.html",
@@ -81289,6 +81686,11 @@
     ],
     "similar": [
       {
+        "title": "Jailer 2",
+        "link": "Jailer2.html",
+        "poster": "pics/Films/Jailer2/1.jpeg"
+      },
+      {
         "title": "Tik Tik Tik",
         "link": "TikTikTik.html",
         "poster": "pics/Films/TikTikTik/1.jpg"
@@ -84467,6 +84869,11 @@
       }
     ],
     "similar": [
+      {
+        "title": "Jailer 2",
+        "link": "Jailer2.html",
+        "poster": "pics/Films/Jailer2/1.jpeg"
+      },
       {
         "title": "Petta",
         "link": "Petta.html",
@@ -92724,7 +93131,13 @@
         "label": "Connect on Twitter / X"
       }
     ],
-    "similar": [],
+    "similar": [
+      {
+        "title": "Godzilla Minus Zero",
+        "link": "GodzillaMinusZero.html",
+        "poster": "pics/Films/GodzillaMinusZero/1.jpg"
+      }
+    ],
     "videos": [
       {
         "url": "https://www.youtube.com/watch?v=-hfwJfrqkOk",
@@ -94980,7 +95393,13 @@
         "label": "Connect on Twitter / X"
       }
     ],
-    "similar": [],
+    "similar": [
+      {
+        "title": "Jailer 2",
+        "link": "Jailer2.html",
+        "poster": "pics/Films/Jailer2/1.jpeg"
+      }
+    ],
     "videos": [
       {
         "url": "https://www.youtube.com/watch?v=VkkyaodksT4",
@@ -98700,7 +99119,13 @@
         "label": "Connect on Twitter / X"
       }
     ],
-    "similar": [],
+    "similar": [
+      {
+        "title": "Godzilla Minus Zero",
+        "link": "GodzillaMinusZero.html",
+        "poster": "pics/Films/GodzillaMinusZero/1.jpg"
+      }
+    ],
     "videos": [
       {
         "url": "https://www.youtube.com/watch?v=dzxFdtWmjto",
@@ -99299,7 +99724,13 @@
         "label": "Connect on Twitter / X"
       }
     ],
-    "similar": [],
+    "similar": [
+      {
+        "title": "Godzilla Minus Zero",
+        "link": "GodzillaMinusZero.html",
+        "poster": "pics/Films/GodzillaMinusZero/1.jpg"
+      }
+    ],
     "videos": [
       {
         "url": "https://www.youtube.com/watch?v=udm5jUA-2bs",
@@ -102091,7 +102522,13 @@
         "label": "Connect on Twitter / X"
       }
     ],
-    "similar": [],
+    "similar": [
+      {
+        "title": "Godzilla Minus Zero",
+        "link": "GodzillaMinusZero.html",
+        "poster": "pics/Films/GodzillaMinusZero/1.jpg"
+      }
+    ],
     "videos": [
       {
         "url": "https://www.youtube.com/watch?v=fUjicxMPDzs",
@@ -106907,7 +107344,13 @@
         "label": "Connect on Twitter / X"
       }
     ],
-    "similar": [],
+    "similar": [
+      {
+        "title": "Godzilla Minus Zero",
+        "link": "GodzillaMinusZero.html",
+        "poster": "pics/Films/GodzillaMinusZero/1.jpg"
+      }
+    ],
     "videos": [
       {
         "url": "https://www.youtube.com/watch?v=VPI9E-wNK8s",
@@ -109079,7 +109522,13 @@
         "label": "Connect on Twitter / X"
       }
     ],
-    "similar": [],
+    "similar": [
+      {
+        "title": "Godzilla Minus Zero",
+        "link": "GodzillaMinusZero.html",
+        "poster": "pics/Films/GodzillaMinusZero/1.jpg"
+      }
+    ],
     "videos": [
       {
         "url": "https://www.youtube.com/watch?v=coOKvrsmQiI",
@@ -118987,7 +119436,13 @@
         "label": "Connect on Twitter / X"
       }
     ],
-    "similar": [],
+    "similar": [
+      {
+        "title": "Jailer 2",
+        "link": "Jailer2.html",
+        "poster": "pics/Films/Jailer2/1.jpeg"
+      }
+    ],
     "videos": [
       {
         "url": "https://www.youtube.com/watch?v=gQDo5QuZTaw",
@@ -136986,7 +137441,13 @@
         "label": "Connect on Twitter / X"
       }
     ],
-    "similar": [],
+    "similar": [
+      {
+        "title": "Jailer 2",
+        "link": "Jailer2.html",
+        "poster": "pics/Films/Jailer2/1.jpeg"
+      }
+    ],
     "videos": [
       {
         "url": "https://www.youtube.com/watch?v=6QgLkw-rfc4",
@@ -150679,7 +151140,13 @@
         "label": "Connect on Twitter / X"
       }
     ],
-    "similar": [],
+    "similar": [
+      {
+        "title": "Jailer 2",
+        "link": "Jailer2.html",
+        "poster": "pics/Films/Jailer2/1.jpeg"
+      }
+    ],
     "videos": [
       {
         "url": "https://www.youtube.com/watch?v=uM7zTAMFRxc",
@@ -171254,7 +171721,13 @@
         "label": "Connect on Twitter / X"
       }
     ],
-    "similar": [],
+    "similar": [
+      {
+        "title": "Jailer 2",
+        "link": "Jailer2.html",
+        "poster": "pics/Films/Jailer2/1.jpeg"
+      }
+    ],
     "videos": [
       {
         "url": "https://www.youtube.com/watch?v=9mdJV5-eias",
@@ -176040,7 +176513,13 @@
         "label": "Connect on Twitter / X"
       }
     ],
-    "similar": [],
+    "similar": [
+      {
+        "title": "Jailer 2",
+        "link": "Jailer2.html",
+        "poster": "pics/Films/Jailer2/1.jpeg"
+      }
+    ],
     "videos": [
       {
         "url": "https://www.youtube.com/watch?v=iQbBBOL2BBE",

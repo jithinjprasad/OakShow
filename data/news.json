@@ -1,6 +1,156 @@
 [
   {
+    "id": "godzilla-minus-zero-news-5",
+    "movieId": "GodzillaMinusZero",
+    "movieTitle": "Godzilla Minus Zero",
+    "title": "Godzilla Minus Zero, review: Takashi Yamazaki's monster sequel delivers thunderous spectacle",
+    "source": "The Telegraph",
+    "date": "November 2026",
+    "url": "https://www.telegraph.co.uk/films/0/godzilla-minus-zero-review/",
+    "category": "Critic Reviews"
+  },
+  {
+    "id": "godzilla-minus-zero-news-4",
+    "movieId": "GodzillaMinusZero",
+    "movieTitle": "Godzilla Minus Zero",
+    "title": "Godzilla Minus Zero Review: A Towering Kaiju Clash Worthy of Its Oscar-Winning Predecessor",
+    "source": "Den of Geek",
+    "date": "November 2026",
+    "url": "https://www.denofgeek.com/movies/godzilla-minus-zero-review-kaiju/",
+    "category": "Critic Reviews"
+  },
+  {
+    "id": "ramayanapart1-news-8",
+    "movieId": "RamayanaPart1",
+    "movieTitle": "Ramayana: Part 1",
+    "title": "Ramayana: Rise of a Legend Movie Review: A grand, visually breathtaking mythological spectacle",
+    "source": "The Times of India",
+    "date": "November 5, 2026",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/movie-reviews/ramayana-rise-of-a-legend/movie-review/135561385.cms",
+    "category": "Bollywood"
+  },
+  {
+    "id": "ramayanapart1-news-7",
+    "movieId": "RamayanaPart1",
+    "movieTitle": "Ramayana: Part 1",
+    "title": "Ramayana: Rise of a Legend review – India's most expensive film ever becomes a spectacular, huge-scale epic",
+    "source": "The Guardian",
+    "date": "November 4, 2026",
+    "url": "https://www.theguardian.com/film/2026/nov/04/ramayana-rise-of-a-legend-review-indias-most-expensive-film-ever-becomes-spectacular-huge-scale-epic",
+    "category": "Bollywood"
+  },
+  {
+    "id": "ramayanapart1-news-6",
+    "movieId": "RamayanaPart1",
+    "movieTitle": "Ramayana: Part 1",
+    "title": "'Ramayana: Rise of a Legend' Review: Nitesh Tiwari's Lush Mythological Spectacle",
+    "source": "Variety",
+    "date": "November 2026",
+    "url": "https://variety.com/2026/film/reviews/ramayana-rise-of-a-legend-review-1236948024/",
+    "category": "Bollywood"
+  },
+  {
+    "id": "ramayanapart1-news-5",
+    "movieId": "RamayanaPart1",
+    "movieTitle": "Ramayana: Part 1",
+    "title": "Ramayana: Rise of a Legend Movie Review (2026)",
+    "source": "Roger Ebert",
+    "date": "November 2026",
+    "url": "https://www.rogerebert.com/reviews/ramayana-rise-of-a-legend-india-movie-review-2026",
+    "category": "Bollywood"
+  },
+  {
+    "id": "ramayanapart1-news-4",
+    "movieId": "RamayanaPart1",
+    "movieTitle": "Ramayana: Part 1",
+    "title": "Ramayana Review: Spectacle Overshadows Substance In Ranbir Kapoor And Yash Film",
+    "source": "NDTV",
+    "date": "November 5, 2026",
+    "url": "https://www.ndtv.com/entertainment/ramayana-review-spectacle-overshadows-substance-in-ranbir-kapoor-and-yash-film-3-stars-12285603",
+    "category": "Bollywood"
+  },
+  {
+    "id": "ramayanapart1-news-3",
+    "movieId": "RamayanaPart1",
+    "movieTitle": "Ramayana: Part 1",
+    "title": "Ramayana Part 1 Review: Ranbir's Rama, Yash's Ravana in a spellbinding epic for the ages",
+    "source": "India Today",
+    "date": "November 5, 2026",
+    "url": "https://www.indiatoday.in/movies/reviews/story/ramayana-part-1-review-ranbirs-rama-yashs-ravana-in-a-spellbinding-epic-for-the-ages-3032286-2026-11-05",
+    "category": "Bollywood"
+  },
+  {
+    "id": "ramayanapart1-news-2",
+    "movieId": "RamayanaPart1",
+    "movieTitle": "Ramayana: Part 1",
+    "title": "Ramayana Part 1 movie review: Ranbir Kapoor, Namit Malhotra deliver the perfect epic for Kalyuga",
+    "source": "The Indian Express",
+    "date": "November 5, 2026",
+    "url": "https://indianexpress.com/article/entertainment/movie-review/ramayana-part-1-movie-review-ranbir-kapoor-namit-malhotra-perfect-epic-for-kalyuga-10951499/",
+    "category": "Bollywood"
+  },
+  {
+    "id": "ramayanapart1-news-1",
+    "movieId": "RamayanaPart1",
+    "movieTitle": "Ramayana: Part 1",
+    "title": "Ramayana Part 1 review: Yash, Ranbir Kapoor, Sai Pallavi's spectacular film breathes new life into an epic we know by heart",
+    "source": "Hindustan Times",
+    "date": "November 5, 2026",
+    "url": "https://www.hindustantimes.com/entertainment/bollywood/ramayana-part-1-review-yash-ranbir-kapoor-sai-pallavis-spectacular-film-breathes-new-life-into-an-epic-we-know-by-heart-101793853147143.html",
+    "category": "Bollywood"
+  },
+  {
+    "id": "scene2026-news-5",
+    "movieId": "Scene2026TamilMovie",
+    "movieTitle": "Scene",
+    "title": "Suriya's Scene Review: Jithu Madhavan delivers an engaging investigative thriller",
+    "source": "Rediff",
+    "date": "November 6, 2026",
+    "url": "https://www.rediff.com/movies/review/suriyas-scene-review-jithu-madhavan-delivers-engaging-investigative-thriller/20261106.htm",
+    "category": "Kollywood"
+  },
+  {
     "id": "scene2026-news-4",
+    "movieId": "Scene2026TamilMovie",
+    "movieTitle": "Scene",
+    "title": "Scene Review: Suriya's Eccentric Cop Avatar Is A Total Delight",
+    "source": "NDTV",
+    "date": "November 6, 2026",
+    "url": "https://www.ndtv.com/entertainment/scene-review-suriyas-eccentric-cop-avatar-is-a-total-delight-3-5-stars-12291889",
+    "category": "Kollywood"
+  },
+  {
+    "id": "scene2026-news-3",
+    "movieId": "Scene2026TamilMovie",
+    "movieTitle": "Scene",
+    "title": "Scene Movie Review: Suriya, Jithu Madhavan, Nazriya and Naslen deliver a wildly entertaining serial-killer thriller",
+    "source": "India Today",
+    "date": "November 6, 2026",
+    "url": "https://www.indiatoday.in/movies/reviews/story/scene-movie-review-suriya-jithu-madhavan-nazriya-naslen-serial-killer-thriller-3033500-2026-11-06",
+    "category": "Kollywood"
+  },
+  {
+    "id": "scene2026-news-2",
+    "movieId": "Scene2026TamilMovie",
+    "movieTitle": "Scene",
+    "title": "Scene movie review: Suriya leads a wild, funny, dark roller-coaster",
+    "source": "The Indian Express",
+    "date": "November 6, 2026",
+    "url": "https://indianexpress.com/article/entertainment/movie-review/scene-movie-review-suriya-wild-funny-dark-roller-coaster-10953104/",
+    "category": "Kollywood"
+  },
+  {
+    "id": "scene2026-news-1",
+    "movieId": "Scene2026TamilMovie",
+    "movieTitle": "Scene",
+    "title": "Scene Movie Review: Jithu Madhavan's follow-up to Aavesham is an unserious, hero-esque crime comedy where Suriya, Nazriya Nazim and Naslen shine",
+    "source": "Hindustan Times",
+    "date": "November 6, 2026",
+    "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/scene-movie-review-jithu-madhavan-follow-up-aavesham-unserious-hero-esque-film-suriya-nazriya-nazim-naslen-101793953191346.html",
+    "category": "Kollywood"
+  },
+  {
+    "id": "scene2026-news-9",
     "movieId": "Scene2026TamilMovie",
     "movieTitle": "Scene",
     "title": "Jithu Madhavan reveals how Suriya replaced Fahadh Faasil in Scene, shares why Naslen was chosen as antagonist",
@@ -10,7 +160,7 @@
     "category": "Kollywood"
   },
   {
-    "id": "scene2026-news-3",
+    "id": "scene2026-news-8",
     "movieId": "Scene2026TamilMovie",
     "movieTitle": "Scene",
     "title": "Naslen says his Scene role is not evil and acting with Suriya scared him",
@@ -20,7 +170,7 @@
     "category": "Kollywood"
   },
   {
-    "id": "scene2026-news-2",
+    "id": "scene2026-news-7",
     "movieId": "Scene2026TamilMovie",
     "movieTitle": "Scene",
     "title": "Nazriya Nazim makes Tamil cinema comeback after 12 years with Suriya in Scene",
@@ -30,7 +180,7 @@
     "category": "Kollywood"
   },
   {
-    "id": "scene2026-news-1",
+    "id": "scene2026-news-6",
     "movieId": "Scene2026TamilMovie",
     "movieTitle": "Scene",
     "title": "Scene vs OM Chapter 1: Suriya thanks Dhanush for avoiding box office clash, asks fans if he should retain the 'Scene' title",
@@ -40,7 +190,7 @@
     "category": "Kollywood"
   },
   {
-    "id": "godzilla-minus-zero-news-5",
+    "id": "godzilla-minus-zero-news-7",
     "movieId": "GodzillaMinusZero",
     "movieTitle": "Godzilla Minus Zero",
     "title": "Godzilla Minus Zero Crashes Tokyo Film Festival with Ryunosuke Kamiki & Minami Hamabe",
@@ -50,7 +200,7 @@
     "category": "International Cinema"
   },
   {
-    "id": "godzilla-minus-zero-news-4",
+    "id": "godzilla-minus-zero-news-6",
     "movieId": "GodzillaMinusZero",
     "movieTitle": "Godzilla Minus Zero",
     "title": "What Is The Best Cinema Format For 'Godzilla Minus Zero'?",
@@ -63,24 +213,24 @@
     "id": "godzilla-minus-zero-news-3",
     "movieId": "GodzillaMinusZero",
     "movieTitle": "Godzilla Minus Zero",
-    "title": "Godzilla Minus Zero Roars To Life In Early Reviews For 2026 Sequel",
+    "title": "'Godzilla Minus Zero' Roars To Life In Early Reviews For 2026 Sequel",
     "source": "Forbes",
     "date": "October 31, 2026",
     "url": "https://www.forbes.com/sites/markhughes/2026/10/31/godzilla-minus-zero-roars-to-life-in-early-reviews-for-2026-sequel/",
     "category": "Critic Reviews"
   },
   {
-    "id": "godzilla-minus-zero-news-2",
+    "id": "godzilla-minus-zero-news-1",
     "movieId": "GodzillaMinusZero",
     "movieTitle": "Godzilla Minus Zero",
     "title": "Godzilla Minus Zero movie review & film summary (2026) — A breathtaking kaiju clash of titanic proportions",
     "source": "Roger Ebert",
-    "date": "September 2026",
+    "date": "November 2026",
     "url": "https://www.rogerebert.com/reviews/godzilla-minus-zero-toho-film-review-2026",
     "category": "Critic Reviews"
   },
   {
-    "id": "godzilla-minus-zero-news-1",
+    "id": "godzilla-minus-zero-news-2",
     "movieId": "GodzillaMinusZero",
     "movieTitle": "Godzilla Minus Zero",
     "title": "Godzilla Minus Zero review – Takashi Yamazaki's grand, visceral kaiju sequel electrifies New York Film Festival",
@@ -1200,74 +1350,74 @@
     "category": "Indian Cinema"
   },
   {
-    "id": "ramayana-news-7",
+    "id": "ramayanapart1-news-10",
     "movieId": "RamayanaPart1",
     "movieTitle": "Ramayana: Part 1",
     "title": "Manoj Muntashir trolled for sharing Adipurush song amid Ramayana Jai Jai Ram craze",
     "source": "MensXP",
     "date": "September 15, 2026",
     "url": "https://www.mensxp.com/entertainment/celebrities/185835-manoj-muntashir-trolled-sharing-adipurush-song-ramayana-jai-jai-ram.html",
-    "category": "Indian Cinema"
+    "category": "Bollywood"
   },
   {
-    "id": "ramayana-news-6",
+    "id": "ramayanapart1-news-9",
     "movieId": "RamayanaPart1",
     "movieTitle": "Ramayana: Part 1",
     "title": "Manoj Muntashir trolled for resharing Adipurush song after Ramayana Jai Jai Ram release",
     "source": "iDiva",
     "date": "September 15, 2026",
     "url": "https://www.idiva.com/entertainment/bollywood/manoj-muntashir-trolled-for-resharing-adipurush-song-after-ramayana-jai-jai-ram-release/18098228",
-    "category": "Indian Cinema"
+    "category": "Bollywood"
   },
   {
-    "id": "ramayana-news-5",
+    "id": "ramayanapart1-news-13",
     "movieId": "RamayanaPart1",
     "movieTitle": "Ramayana: Part 1",
     "title": "Ramayana: Ranbir Kapoor, Sai Pallavi's Ram-Siya poster captures their divine bond",
     "source": "ETV Bharat",
     "date": "September 14, 2026",
     "url": "https://www.etvbharat.com/en/entertainment/ramayana-ranbir-kapoor-sai-pallavis-ram-siya-poster-captures-their-divine-bond-enn26091400399",
-    "category": "Indian Cinema"
+    "category": "Bollywood"
   },
   {
-    "id": "ramayana-news-4",
+    "id": "ramayanapart1-news-15",
     "movieId": "RamayanaPart1",
     "movieTitle": "Ramayana: Part 1",
     "title": "Ramayana song Jai Jai Ram out: Arijit Singh, Shreya Ghoshal, AR Rahman create spiritual magic",
     "source": "India Today",
     "date": "September 14, 2026",
     "url": "https://www.indiatoday.in/amp/movies/bollywood/story/ramayana-jai-jai-ram-song-out-arijit-singh-shreya-ghoshal-ar-rahman-2994063-2026-09-14",
-    "category": "Indian Cinema"
+    "category": "Bollywood"
   },
   {
-    "id": "ramayana-news-3",
+    "id": "ramayanapart1-news-14",
     "movieId": "RamayanaPart1",
     "movieTitle": "Ramayana: Part 1",
     "title": "‘Jai Jai Ram’, first song from Nitesh Tiwari’s ‘Ramayana’ out",
     "source": "The Hindu",
     "date": "September 14, 2026",
     "url": "https://www.thehindu.com/entertainment/movies/jai-jai-ram-first-song-from-nitesh-tiwaris-ramayana-out/article71465604.ece",
-    "category": "Indian Cinema"
+    "category": "Bollywood"
   },
   {
-    "id": "ramayana-news-2",
+    "id": "ramayanapart1-news-12",
     "movieId": "RamayanaPart1",
     "movieTitle": "Ramayana: Part 1",
     "title": "Ramayana first song Jai Jai Ram: AR Rahman, Arijit Singh, Shreya Ghoshal celebrate Shri Ram",
     "source": "The Indian Express",
     "date": "September 14, 2026",
     "url": "https://indianexpress.com/article/entertainment/bollywood/ramayana-first-song-jai-jai-ram-ar-rahman-arijit-singh-shreya-ghoshal-celebrate-shri-ram-10877144/",
-    "category": "Indian Cinema"
+    "category": "Bollywood"
   },
   {
-    "id": "ramayana-news-1",
+    "id": "ramayanapart1-news-11",
     "movieId": "RamayanaPart1",
     "movieTitle": "Ramayana: Part 1",
     "title": "Ramayana motion poster: Ranbir Kapoor and Sai Pallavi's Ram-Siya look revealed on Ganesh Chaturthi",
     "source": "India Today",
     "date": "September 14, 2026",
     "url": "https://www.indiatoday.in/movies/bollywood/story/ramayana-motion-poster-ranbir-kapoor-sai-pallavi-ram-siya-ganesh-chaturthi-2994006-2026-09-14",
-    "category": "Indian Cinema"
+    "category": "Bollywood"
   },
   {
     "id": "vns-news-4",

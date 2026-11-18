@@ -18,10 +18,17 @@ const jailer2Movie = {
   score: 7.2,
   filename: "Jailer2.html",
   fileName: "Jailer2.html",
+  aliases: ["Jailer2", "Jailer-2", "Jailer2.html"],
   title: "Jailer 2",
   metaTitle: "Jailer 2 (2026) All Ratings, Reviews, Songs, Videos, Bookings and News — OakShow",
+  tag: "Highest-Grossing Tamil Film of All Time (₹826.74–834 Crore Worldwide)",
+  tags: [
+    "Highest-Grossing Tamil Film of All Time (₹826.74–834 Crore Worldwide)",
+    "Certified Fresh 91% on Rotten Tomatoes",
+    "Now Streaming on Amazon Prime Video"
+  ],
   description: "Tiger Muthuvel Pandian returns to confront an all-new criminal underworld and the formidable Kalpak family syndicate led by Bodhi and Chakri, in Nelson Dilipkumar's explosive high-octane action thriller sequel.",
-  plot: "Three months after dismantling Varman's idol-smuggling syndicate, retired jailer Tiger Muthuvel Pandian (Rajinikanth) is living quietly near the Kerala-Tamil Nadu border. However, Varman's ruthless associate Dileep (Suraj Venjaramoodu) and an investigator named Mukund track him down to avenge Varman. As danger closes in on Muthuvel's family, they are protected by his trusted pan-Indian allies Mathew (Mohanlal), Narasimha (Shiva Rajkumar), and Kamdev (Jackie Shroff). Soon, Muthuvel is pulled into an all-out war against the formidable Kalpak crime family operating from Goa, led by the calculating Bodhi Kalpak (S. J. Suryah), his patriarch father Chakri (Mithun Chakraborty), and sister Kantha (Vidya Balan). Armed with tactical brilliance, formidable undercover allies, and lethal explosive retribution, Muthuvel wages a relentless battle to safeguard his loved ones and obliterate the syndicate once and for all.",
+  plot: "Three months after dismantling Varman's idol-smuggling syndicate, retired jailer Tiger Muthuvel Pandian (Rajinikanth) is living quietly near the Kerala-Tamil Nadu border. However, Varman's ruthless associate Dileep (Suraj Venjaramoodu) and an investigator named Mukund track him down to avenge Varman. As danger closes in on Muthuvel's family, they are protected by his trusted pan-Indian allies Mathew (Mohanlal), Narasimha (Shiva Rajkumar), and Kamdev (Jackie Shroff). Soon, Muthuvel is pulled into an all-out war against the formidable Kalpak crime family operating from Goa, led by the calculating Bodhi Kalpak (S. J. Suryah), his patriarch father Chakri (Mithun Chakraborty), and sister Kantha (Vidya Balan). Armed with tactical brilliance, formidable undercover allies, and lethal explosive retribution, Muthuvel wages a relentless battle to safeguard his loved ones and obliterate the international idol-smuggling syndicate once and for all.",
   language: "Tamil",
   releaseDate: "October 15, 2026",
   year: "2026",
@@ -39,14 +46,15 @@ const jailer2Movie = {
   editing: "R. Nirmal",
   boxOffice: {
     budget: "₹250–350 crore",
-    worldwideGross: "₹424.25 crore ($51 million in 4 Days)",
-    openingDay: "₹120 crore (Worldwide Opening Day)",
-    openingWeekend: "₹424.25 crore (4-Day Opening Weekend)",
-    indiaGross: "₹260+ crore",
-    overseasGross: "₹164+ crore ($19.7M)",
-    verdict: "Blockbuster Opening / Highest-Grossing Tamil Film of 2026",
-    source: "Sacnilk / Trade Estimates / NDTV / The Telegraph",
-    lastUpdated: "October 19, 2026 (Day 4)"
+    worldwideGross: "₹826.74–834 crore (~$98.5 million)",
+    openingDay: "₹120+ crore (Worldwide Opening Day)",
+    openingWeekend: "₹424.25 crore ($51 million in 4-Day Opening Weekend)",
+    indiaGross: "₹554–560 crore (₹474 crore India Net)",
+    overseasGross: "₹275–280 crore ($29.43 million)",
+    verdict: "All-Time Industry Blockbuster / Highest-Grossing Tamil Film of All Time",
+    rank: "Highest-Grossing Tamil Film of All Time & #1 Highest-Grossing Tamil Film of 2026",
+    source: "Wikipedia / Sacnilk / Koimoi / NDTV / The Telegraph / Times of India",
+    lastUpdated: "November 2026"
   },
   budget: "₹250–350 crore",
   awards: [],
@@ -67,7 +75,7 @@ const jailer2Movie = {
       source: "OakShow",
       score: "7.2/10",
       url: "https://oakshow.in/Jailer2.html",
-      icon: "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-this-one-is-above-average.png"
+      icon: "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-safe.png"
     },
     {
       source: "IMDb",
@@ -88,22 +96,22 @@ const jailer2Movie = {
       icon: "pics/RatingSiteLogos/ndtv.ico"
     },
     {
-      source: "Times of India",
-      score: "3.0/5",
-      url: "https://timesofindia.indiatimes.com/entertainment/tamil/movie-reviews/jailer-2/movie-review/134961587.cms",
-      icon: "pics/RatingSiteLogos/times-of-india.ico"
-    },
-    {
       source: "India Today",
-      score: "3.0/5",
+      score: "3/5",
       url: "https://www.indiatoday.in/movies/reviews/story/jailer-2-movie-review-rajinikanth-swagger-and-nelsons-humour-strike-gold-again-3017726-2026-10-15",
       icon: "pics/RatingSiteLogos/india-today.ico"
     },
     {
       source: "Hindustan Times",
-      score: "3.0/5",
+      score: "3/5",
       url: "https://www.hindustantimes.com/entertainment/tamil-cinema/jailer-2-movie-review-75-year-old-rajinikanth-aura-farms-for-3-hours-in-a-nelson-dilipkumar-film-and-it-is-all-fans-need-sometimes-101792042345652.html",
       icon: "pics/RatingSiteLogos/hindustan-times.png"
+    },
+    {
+      source: "Times of India",
+      score: "3/5",
+      url: "https://timesofindia.indiatimes.com/entertainment/tamil/movie-reviews/jailer-2/movie-review/134961587.cms",
+      icon: "pics/RatingSiteLogos/times-of-india.ico"
     },
     {
       source: "Roger Ebert",
@@ -150,7 +158,7 @@ const jailer2Movie = {
   ],
   trailers: [
     {
-      title: "Jailer 2 Official Announcement Teaser",
+      title: "Announcement Teaser",
       url: "https://www.youtube.com/watch?v=aaNq2NL6D4A",
       embedUrl: "https://www.youtube-nocookie.com/embed/aaNq2NL6D4A",
       youtubeId: "aaNq2NL6D4A",
@@ -164,21 +172,21 @@ const jailer2Movie = {
       type: "Announcement"
     },
     {
-      title: "Suraj Venjaramoodu As Dileep (Character Glimpse)",
+      title: "Suraj Venjaramoodu As Dileep",
       url: "https://www.youtube.com/watch?v=V1Qir5w7so4",
       embedUrl: "https://www.youtube-nocookie.com/embed/V1Qir5w7so4",
       youtubeId: "V1Qir5w7so4",
       type: "Character Promo"
     },
     {
-      title: "SJ Suryah As Bodhi (Character Glimpse)",
+      title: "SJ Suryah As Bodhi",
       url: "https://www.youtube.com/watch?v=lzar-5xGA3o",
       embedUrl: "https://www.youtube-nocookie.com/embed/lzar-5xGA3o",
       youtubeId: "lzar-5xGA3o",
       type: "Character Promo"
     },
     {
-      title: "Hukum Reloaded from Jailer 2 (Song)",
+      title: "Song: Hukum Reloaded from Jailer 2",
       url: "https://www.youtube.com/watch?v=hIHUeuw2yj8",
       embedUrl: "https://www.youtube-nocookie.com/embed/hIHUeuw2yj8",
       youtubeId: "hIHUeuw2yj8",
@@ -187,7 +195,7 @@ const jailer2Movie = {
   ],
   videos: [
     {
-      title: "Jailer 2 Official Announcement Teaser",
+      title: "Announcement Teaser",
       url: "https://www.youtube.com/watch?v=aaNq2NL6D4A",
       youtubeId: "aaNq2NL6D4A"
     },
@@ -212,6 +220,7 @@ const jailer2Movie = {
       youtubeId: "hIHUeuw2yj8"
     }
   ],
+  trailerLink: "https://www.youtube.com/watch?v=aaNq2NL6D4A",
   music: [
     {
       provider: "Spotify",
@@ -223,13 +232,13 @@ const jailer2Movie = {
       provider: "Apple Music",
       url: "https://music.apple.com/in/album/jailer-2-original-motion-picture-soundtrack/6817733404",
       icon: "pics/MusicWebsiteLogos/itunes.png",
-      label: "Listen on Apple Music"
+      label: "Listen to Jailer 2 Soundtrack on Apple Music"
     },
     {
       provider: "JioSaavn",
       url: "https://www.jiosaavn.com/album/jailer-2-original-motion-picture-soundtrack/zg-RfbPQuWM_",
       icon: "pics/MusicWebsiteLogos/saavn.png",
-      label: "Listen on JioSaavn"
+      label: "Listen to Jailer 2 Soundtrack on JioSaavn"
     },
     {
       provider: "Spotify",
@@ -241,16 +250,26 @@ const jailer2Movie = {
       provider: "Apple Music",
       url: "https://music.apple.com/in/album/hukum-reloaded-from-jailer-2-single/1790376515",
       icon: "pics/MusicWebsiteLogos/itunes.png",
-      label: "Hukum Reloaded Single on Apple Music"
+      label: "Listen to Hukum Reloaded Single on Apple Music"
     },
     {
       provider: "JioSaavn",
       url: "https://www.jiosaavn.com/album/hukum-reloaded-tamil-from-jailer-2/HFN9QrK4GNE_",
       icon: "pics/MusicWebsiteLogos/saavn.png",
-      label: "Hukum Reloaded Single on JioSaavn"
+      label: "Listen to Hukum Reloaded Single on JioSaavn"
     }
   ],
-  watchOnline: [],
+  watchOnline: [
+    {
+      provider: "Amazon Prime Video",
+      platform: "Amazon Prime Video",
+      url: "https://www.primevideo.com/detail/0M0MP41XNWVO29LL977I63Z58J?ref_=atv_dp_share_cu_r",
+      icon: "pics/WatchOnline/amazon-prime.png",
+      language: "Tamil, Telugu, Hindi, Malayalam, Kannada",
+      lang: "Tamil, Telugu, Hindi, Malayalam, Kannada",
+      label: "Watch Jailer 2 on Amazon Prime Video"
+    }
+  ],
   bookings: [
     {
       provider: "BookMyShow",
@@ -489,7 +508,8 @@ const jailer2Movie = {
     }
   ],
   wikipedia: "https://en.wikipedia.org/wiki/Jailer_2",
-  imdb: "https://www.imdb.com/title/tt33318732/"
+  imdb: "https://www.imdb.com/title/tt33318732/",
+  filePath: "E:/OakShow/Jailer2.html"
 };
 
 // 2. Process movies.json
@@ -573,6 +593,25 @@ if (j1Idx !== -1) {
   console.log('Updated Jailer (2023) with Jailer 2 in its similar movies list.');
 }
 
+// Also cross-reference Jailer 2 in similar arrays of other Rajinikanth, Ajith Kumar, and Joseph Vijay movies
+const relatedTamMovies = [
+  'Petta', 'Darbar', 'Kaala', 'Kabali', '2point0',
+  'Bigil', 'Mersal', 'Sarkar', 'Theri', 'Bairavaa',
+  'Viswasam', 'Vivegam', 'NerkondaPaarvai'
+];
+movies.forEach(m => {
+  if (relatedTamMovies.includes(m.id)) {
+    if (!Array.isArray(m.similar)) m.similar = [];
+    if (!m.similar.some(s => s.link === 'Jailer2.html')) {
+      m.similar.unshift({
+        title: "Jailer 2",
+        link: "Jailer2.html",
+        poster: "pics/Films/Jailer2/1.jpeg"
+      });
+    }
+  }
+});
+
 // Remove any existing Jailer 2 entry and unshift the updated released Jailer 2 to top
 const j2Idx = movies.findIndex(m => m.id === 'Jailer2' || m.filename === 'Jailer2.html');
 if (j2Idx !== -1) {
@@ -586,6 +625,7 @@ console.log(`Placed released Jailer 2 at index 0 of movies.json (${movies.length
 let searchIndex = JSON.parse(fs.readFileSync(searchIndexPath, 'utf8'));
 const sItem = {
   id: "Jailer2",
+  slug: "jailer-2",
   title: "Jailer 2",
   type: "movie",
   category: "Indian",
@@ -594,8 +634,13 @@ const sItem = {
   language: "Tamil",
   score: 7.2,
   poster: "pics/Films/Jailer2/1.jpeg",
+  filename: "Jailer2.html",
+  fileName: "Jailer2.html",
+  releaseDate: "October 15, 2026",
   status: "released",
-  url: "Jailer2.html"
+  director: "Nelson Dilipkumar",
+  url: "Jailer2.html",
+  ratings: jailer2Movie.ratings.slice(0, 3)
 };
 const sIdx = searchIndex.findIndex(s => s.id === 'Jailer2' || s.url === 'Jailer2.html');
 if (sIdx !== -1) {
@@ -779,7 +824,7 @@ const releaseHubItem = {
       source: "OakShow",
       score: "7.2/10",
       url: "https://oakshow.in/Jailer2.html",
-      icon: "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-this-one-is-above-average.png"
+      icon: "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-safe.png"
     },
     {
       source: "IMDb",
@@ -823,19 +868,27 @@ if (allOct) {
 fs.writeFileSync(releasesPath, JSON.stringify(releases, null, 2), 'utf8');
 console.log('Updated releases.json (IndianReleases2026October & Releases2026October).');
 
-// 6. Ensure image directories exist in dist/
-const distPicsFilms = path.join(rootDir, 'dist', 'pics', 'Films', 'Jailer2');
+// 6. Ensure image directories exist in dist/ and pics/
 const srcPicsFilms = path.join(rootDir, 'pics', 'Films', 'Jailer2');
+const distPicsFilms = path.join(rootDir, 'dist', 'pics', 'Films', 'Jailer2');
+const srcPicsDirect = path.join(rootDir, 'pics', 'Jailer2');
+const distPicsDirect = path.join(rootDir, 'dist', 'pics', 'Jailer2');
 
-if (!fs.existsSync(distPicsFilms)) {
-  fs.mkdirSync(distPicsFilms, { recursive: true });
-}
+[distPicsFilms, srcPicsDirect, distPicsDirect].forEach(d => {
+  if (!fs.existsSync(d)) {
+    fs.mkdirSync(d, { recursive: true });
+  }
+});
+
 if (fs.existsSync(srcPicsFilms)) {
   const files = fs.readdirSync(srcPicsFilms);
   for (const f of files) {
-    fs.copyFileSync(path.join(srcPicsFilms, f), path.join(distPicsFilms, f));
+    const sFile = path.join(srcPicsFilms, f);
+    fs.copyFileSync(sFile, path.join(distPicsFilms, f));
+    fs.copyFileSync(sFile, path.join(srcPicsDirect, f));
+    fs.copyFileSync(sFile, path.join(distPicsDirect, f));
   }
-  console.log(`Copied ${files.length} images to dist/pics/Films/Jailer2`);
+  console.log(`Copied ${files.length} images to dist/pics/Films/Jailer2 and pics/Jailer2`);
 }
 
 console.log('=== All Data Successfully Updated ===');

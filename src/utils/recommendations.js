@@ -240,5 +240,6 @@ export function getSimilarRecommendations(target, pool = [], fallbackPool = [], 
   // 3. User requirement: Arrange the shows or movies based on their ratings (descending)
   result.sort((a, b) => getItemRatingScore(b) - getItemRatingScore(a));
 
-  return result.slice(0, maxCount);
+  const effectiveMax = Math.max(maxCount, (target.similar && Array.isArray(target.similar)) ? target.similar.length : 0);
+  return result.slice(0, effectiveMax);
 }
