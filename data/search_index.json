@@ -1,5 +1,43 @@
 [
   {
+    "id": "BachelorPartyDEux",
+    "slug": "bachelor-party-deux",
+    "title": "Bachelor Party D'Eux",
+    "type": "movie",
+    "category": "Indian",
+    "year": "2026",
+    "genre": "Action, Crime, Thriller, Gangster",
+    "language": "Malayalam",
+    "poster": "pics/Films/BachelorPartyDEux/1.jpg",
+    "score": 4,
+    "filename": "BachelorPartyDEux.html",
+    "fileName": "BachelorPartyDEux.html",
+    "releaseDate": "November 19, 2026",
+    "status": "released",
+    "director": "Amal Neerad",
+    "url": "BachelorPartyDEux.html",
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "4/10",
+        "url": "https://oakshow.in/BachelorPartyDEux.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-to-watch-it-at-your-own-risk.png"
+      },
+      {
+        "source": "The Indian Express",
+        "score": "1.5/5",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/bachelor-party-deux-movie-review-a-ghost-of-the-og-film-that-needs-to-be-exorcised-asap-10969128/",
+        "icon": "pics/RatingSiteLogos/indian-express.png"
+      },
+      {
+        "source": "India Today",
+        "score": "1/5",
+        "url": "https://www.indiatoday.in/movies/regional-cinema/story/bachelor-party-deux-review-amal-neerad-gangster-sequel-style-without-substance-3042388-2026-11-19",
+        "icon": "pics/RatingSiteLogos/india-today.ico"
+      }
+    ]
+  },
+  {
     "id": "GodzillaMinusZero",
     "slug": "godzilla-minus-zero",
     "title": "Godzilla Minus Zero",
@@ -8,7 +46,7 @@
     "year": "2026",
     "genre": "Action, Sci-Fi, Monster, Kaiju, Period Drama, Horror",
     "language": "Japanese, English",
-    "poster": "pics/Films/GodzillaMinusZero/1.jpg",
+    "poster": "pics/Films/GodzillaMinusZero/1.jpeg",
     "score": 8,
     "filename": "GodzillaMinusZero.html",
     "fileName": "GodzillaMinusZero.html",
