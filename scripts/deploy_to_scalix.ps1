@@ -1,4 +1,4 @@
-param(
+﻿param(
     [string]$Target = ""
 )
 
@@ -131,6 +131,9 @@ if (-not $Target) {
         $destBlog = "$workDir\dist\blog"
         if (-not (Test-Path $destBlog)) { New-Item -ItemType Directory -Force -Path $destBlog | Out-Null }
         Copy-Item -Path "$srcDir\blog\*" -Destination "$destBlog\" -Recurse -Force
+        if (Test-Path "$srcDir\dist\blog\30-feel-good-films-to-watch-during-lockdown.html") {
+            Copy-Item -Path "$srcDir\dist\blog\30-feel-good-films-to-watch-during-lockdown.html" -Destination "$destBlog\30-feel-good-films-to-watch-during-lockdown.html" -Force
+        }
         Write-Host "Synced blog to oakshow-prod dist."
     }
 }
