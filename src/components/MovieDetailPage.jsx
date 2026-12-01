@@ -1262,6 +1262,12 @@ export default function MovieDetailPage({
                           <span className="bo-m-val">{bo.indiaGross}</span>
                         </div>
                       )}
+                      {!bo.indiaGross && bo.domesticGross && (
+                        <div className="bo-metric-box">
+                          <span className="bo-m-label">Domestic Gross</span>
+                          <span className="bo-m-val">{bo.domesticGross}</span>
+                        </div>
+                      )}
                       {bo.overseasGross && (
                         <div className="bo-metric-box">
                           <span className="bo-m-label">Overseas Total</span>
