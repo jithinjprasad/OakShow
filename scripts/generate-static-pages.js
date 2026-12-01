@@ -167,6 +167,8 @@ async function run() {
       const fileProp = m.fileName || m.filename;
       const filename = fileProp ? fileProp.replace(/^\/+/, '') : (m.id ? `${m.id}.html` : null);
       if (!filename) continue;
+      // Skip blog editorial articles that should be prerendered as editorial articles, not movies
+      if (filename.toLowerCase() === '30-feel-good-films-to-watch-during-lockdown.html') continue;
 
     const outPath = path.join(distDir, filename);
     const outDir = path.dirname(outPath);
@@ -602,6 +604,96 @@ async function run() {
       });
 
       fs.writeFileSync(profilePath, html, 'utf8');
+      count++;
+    }
+  }
+
+  // 7. Prerender Full Editorial Blog Articles (e.g. 30-feel-good-films-to-watch-during-lockdown.html)
+  const allBlogs = loadJson('blogs.json');
+  const fullBlogs = allBlogs.filter(b => Array.isArray(b.movies) && b.movies.length > 0 && b.link);
+  const blogsToRender = target
+    ? fullBlogs.filter(b =>
+        (b.id || '').toLowerCase() === target ||
+        (b.link || '').toLowerCase().replace(/\.html$/, '') === target
+      )
+    : fullBlogs;
+
+  if (blogsToRender.length > 0) {
+    console.log(`📦 Prerendering ${blogsToRender.length} editorial blog article(s)...`);
+
+    for (const b of blogsToRender) {
+      const cleanFilename = b.link.replace(/^\/+/, '');
+      const canonical = `${DOMAIN}/${cleanFilename}`;
+      const title = `${b.title} — OakShow Editorial`;
+      const desc = b.excerpt || `Read ${b.title} by ${b.author || 'OakShow Editorial'} on OakShow.`;
+      const ogImage = b.image ? `${DOMAIN}/${b.image.replace(/^\/+/, '')}` : `${DOMAIN}/favicon.png`;
+
+      // Copy blog cover image to dist/ so dist is self-contained
+      if (b.image) {
+        const srcImg = path.join(rootDir, b.image.replace(/^\/+/, ''));
+        const dstImg = path.join(distDir, b.image.replace(/^\/+/, ''));
+        if (fs.existsSync(srcImg)) {
+          fs.mkdirSync(path.dirname(dstImg), { recursive: true });
+          fs.copyFileSync(srcImg, dstImg);
+        }
+      }
+
+      const schema = {
+        '@context': 'https://schema.org',
+        '@type': 'Article',
+        'headline': b.title,
+        'description': desc,
+        'image': ogImage,
+        'url': canonical,
+        'datePublished': '2020-04-03',
+        'author': {
+          '@type': 'Person',
+          'name': b.author || 'Jithin J Prasad'
+        },
+        'publisher': {
+          '@type': 'Organization',
+          'name': 'OakShow',
+          'logo': {
+            '@type': 'ImageObject',
+            'url': `${DOMAIN}/favicon.png`
+          }
+        }
+      };
+
+      const movieListHtml = b.movies.map(m => {
+        const href = m.primaryLink ? `${DOMAIN}/${m.primaryLink.replace(/^\/+/, '')}` : DOMAIN;
+        return `<li><strong>#${escapeHtml(String(m.rank))} <a href="${href}">${escapeHtml(m.title)}</a></strong> (${escapeHtml(m.language)} • ${escapeHtml(m.genre)}) — OakShow Rating: ${escapeHtml(m.rating)}<br/>${escapeHtml(m.inShort)}</li>`;
+      }).join('\n');
+
+      const bodyContent = `
+        <article>
+          <h1>${escapeHtml(b.title)}</h1>
+          <p><strong>By ${escapeHtml(b.author || 'Jithin J Prasad')}</strong> • Published ${escapeHtml(b.date || '03-04-2020')}</p>
+          <p>${escapeHtml(desc)}</p>
+          <ol>${movieListHtml}</ol>
+          <p><a href="${DOMAIN}/OakShowBlog.html">Back to OakShow Editorial Blogs</a></p>
+        </article>
+      `;
+
+      const html = generatePrerenderHtml(baseHtml, {
+        title,
+        description: desc,
+        canonicalUrl: canonical,
+        ogImage,
+        ogType: 'article',
+        schemaJson: schema,
+        bodyContent
+      });
+
+      const outPath = path.join(distDir, cleanFilename);
+      fs.mkdirSync(path.dirname(outPath), { recursive: true });
+      fs.writeFileSync(outPath, html, 'utf8');
+      count++;
+
+      // Also prerender under dist/blog/<filename> for legacy /blog/... backlinks
+      const legacyBlogPath = path.join(distDir, 'blog', cleanFilename);
+      fs.mkdirSync(path.dirname(legacyBlogPath), { recursive: true });
+      fs.writeFileSync(legacyBlogPath, html, 'utf8');
       count++;
     }
   }

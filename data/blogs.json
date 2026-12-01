@@ -1,15 +1,1014 @@
 [
   {
     "id": "30-feel-good-films-to-watch-during-lockdown",
-    "title": "Some of The Feel Good Movies that You Should Watch Rigt Now",
+    "title": "30 Feel Good Movies to Watch During Corona Lockdown",
     "image": "blog/pics/30-feel-good-films-to-watch-during-lockdown.jpg",
     "author": "Jithin J Prasad",
     "authorLink": "#/critic/jithinjprasad",
-    "date": "31-03-2020",
+    "date": "03-04-2020",
     "link": "30-feel-good-films-to-watch-during-lockdown.html",
     "category": "Cinema Feature & Recommendations",
-    "excerpt": "I know it's messed up right now across the globe, and you might be thinking about various ways to make yourself feel better, right? Well I got some good news,and that's I am going to give away the list of almost every feel good films in almost every languages that could literally boost up your mood, well before that I gotta tell you that these are the list of movies that have been released after 2015,that's because we have been here since 2016, so to make it even better we most probably will release another list in the coming days, so stay tuned and try to watch the whole list, you can leave your comments to use personally from here.",
-    "content": "I know it's messed up right now across the globe, and you might be thinking about various ways to make yourself feel better, right? Well I got some good news, and that's I am going to give away the list of almost every feel-good films in almost every language that could literally boost up your mood.\n\nThese are the list of movies that have been released after 2015, curated to bring joy, hope, and heartwarming cinematic excellence during challenging times."
+    "excerpt": "I know it's messed up right now across the globe, and you might be thinking about various ways to make yourself feel better, right? Well I got some good news — here is our curated list of feel-good films across Hindi, English, Malayalam, Tamil, and Telugu cinema that could literally boost up your mood.",
+    "content": "I know it's messed up right now across the globe, and you might be thinking about various ways to make yourself feel better, right? Well I got some good news, and that's I am going to give away the list of almost every feel-good film in almost every language that could literally boost up your mood.\n\nWell before that I gotta tell you that these are the list of movies that have been released after 2015, that's because we have been here since 2016. Every pick below includes our OakShow rating, official verdict certificate, and direct streaming links.",
+    "movies": [
+      {
+        "rank": 1,
+        "title": "Badhaai Ho",
+        "links": [
+          {
+            "text": "Badhaai Ho",
+            "href": "BadhaaiHo.html"
+          }
+        ],
+        "primaryLink": "BadhaaiHo.html",
+        "image": "pics/Films/BadhaaiHo/Badhaai-Ho-Movie-Reviews-and-Ratings.jpg",
+        "language": "Hindi",
+        "genre": "Comedy,Drama",
+        "inShort": "What happens if your parents got pregent in a time while you are suppose to give them grand children? Well find out by watching this. Watch this film even if you miss out the rest,it's that good.",
+        "rating": "9/10",
+        "certIcon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png",
+        "certTitle": "Must Watch",
+        "watchOnline": [
+          {
+            "provider": "Google Play",
+            "url": "https://play.google.com/store/movies/details/Badhaai_Ho?id=BE16B1464726FDDFMV&hl=en_IN",
+            "icon": "pics/WatchOnline/google-play.png"
+          },
+          {
+            "provider": "Disney+ Hotstar",
+            "url": "https://www.hotstar.com/in/movies/badhaai-ho/1000120365/watch?utm_source=gwa",
+            "icon": "pics/WatchOnline/hotstar.png"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Karwaan",
+        "links": [
+          {
+            "text": "Karwaan",
+            "href": "Karwaan.html"
+          }
+        ],
+        "primaryLink": "Karwaan.html",
+        "image": "pics/Films/Karwaan/Karwaan-Movie-Reviews-and-Ratings.jpg",
+        "language": "Hindi",
+        "genre": "Comedy,Drama",
+        "inShort": "Revolves around 3 people on a road trip to exchange the dead bodies which were delivered to each other's addresses.",
+        "rating": "8/10",
+        "certIcon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png",
+        "certTitle": "Must Watch",
+        "watchOnline": [
+          {
+            "provider": "Amazon Prime",
+            "url": "https://www.primevideo.com/detail/Karwaan/0QSTX993OL5A98RSS66MK8HULL",
+            "icon": "pics/WatchOnline/amazon-prime.png"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Wonder",
+        "links": [
+          {
+            "text": "Wonder",
+            "href": "Wonder.html"
+          }
+        ],
+        "primaryLink": "Wonder.html",
+        "image": "pics/Films/Wonder/Wonder-Movie-Reviews-and-Ratings.jpg",
+        "language": "English",
+        "genre": "Drama",
+        "inShort": "A boy with facial differences goes to school for the first time and the movie revolves around how hard is he being treated by others and at the same time made a bunch of good friends for life.",
+        "rating": "8/10",
+        "certIcon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png",
+        "certTitle": "Must Watch",
+        "watchOnline": [
+          {
+            "provider": "YouTube",
+            "url": "https://www.youtube.com/watch?v=2LKbtuKSfBQ",
+            "icon": "pics/WatchOnline/youtube.png"
+          },
+          {
+            "provider": "Google Play",
+            "url": "https://play.google.com/store/movies/details?id=2LKbtuKSfBQ",
+            "icon": "pics/WatchOnline/google-play.png"
+          },
+          {
+            "provider": "Apple TV / iTunes",
+            "url": "https://itunes.apple.com/au/movie/wonder-2017/id1289533766",
+            "icon": "pics/WatchOnline/itunes.png"
+          },
+          {
+            "provider": "Amazon Prime",
+            "url": "https://www.primevideo.com/detail/Wonder/0FSE8GVTEVSFKRP6XCPQT3TFGO",
+            "icon": "pics/WatchOnline/amazon-prime.png"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Unda",
+        "links": [
+          {
+            "text": "Unda",
+            "href": "Unda.html"
+          }
+        ],
+        "primaryLink": "Unda.html",
+        "image": "pics/Films/Unda/Unda-Movie-Reviews-and-Ratings.jpg",
+        "language": "Malayalam",
+        "genre": "Drama",
+        "inShort": "It narrates the situation of a bunch of Policemen who were left to guard an election campaign in a dangerous and isolated place with a low supply of Ammo, The script,narration and the cast does makes the perfect out of each other.",
+        "rating": "9.5/10",
+        "certIcon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png",
+        "certTitle": "Must Watch",
+        "watchOnline": [
+          {
+            "provider": "Amazon Prime",
+            "url": "https://www.primevideo.com/detail/Unda/0IMQJ9SU17TFIEVFKBFG4GN058",
+            "icon": "pics/WatchOnline/amazon-prime.png"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Kettyolaanu Ente Malakha",
+        "links": [
+          {
+            "text": "Kettyolaanu Ente Malakha",
+            "href": "KettyolaanuEnteMalakha.html"
+          }
+        ],
+        "primaryLink": "KettyolaanuEnteMalakha.html",
+        "image": "pics/Films/KettyolaanuEnteMalakha/Kettyolaanu-Ente-Malakha-Movie-Reviews-and-Ratings.jpg",
+        "language": "Malayalam",
+        "genre": "Comedy,Drama",
+        "inShort": "Story revolves around a Mid 30's Virgin Guy who end up getting married to a younger Woman, the wonderful narrations about how his innocence got confused to everyone else in a bad manner.",
+        "rating": "8/10",
+        "certIcon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png",
+        "certTitle": "Must Watch",
+        "watchOnline": [
+          {
+            "provider": "Amazon Prime",
+            "url": "https://www.primevideo.com/detail/Kettiyolaanu-Ente-Malakha/0RZHX6HLZFQ3VLHOZT1ZRAEA6F",
+            "icon": "pics/WatchOnline/amazon-prime.png"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Irudhi Suttru/Saala Khadoos",
+        "links": [
+          {
+            "text": "Irudhi Suttru",
+            "href": "IrudhiSuttru.html"
+          },
+          {
+            "text": "Saala Khadoos",
+            "href": "SaalaKhadoos.html"
+          }
+        ],
+        "primaryLink": "IrudhiSuttru.html",
+        "image": "pics/Films/IrudhiSuttru/Irudhi-Suttru-Movie-Reviews-and-Ratings.jpg",
+        "language": "Tamil(Irudhi Suttru),Hindi(Saala Khadoos)",
+        "genre": "Sports,Drama",
+        "inShort": "A failed wrestler finds talent in a slum girl and thus decided to coach her to achieve what he couldn't.",
+        "rating": "9.5/10",
+        "certIcon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png",
+        "certTitle": "Must Watch",
+        "watchOnline": [
+          {
+            "provider": "YouTube",
+            "url": "https://www.youtube.com/watch?v=VJU0VIlHBsw",
+            "icon": "pics/WatchOnline/youtube.png"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Marriage Story",
+        "links": [
+          {
+            "text": "Marriage Story",
+            "href": "MarriageStory.html"
+          }
+        ],
+        "primaryLink": "MarriageStory.html",
+        "image": "pics/Films/MarriageStory/Marriage-Story-Movie-Reviews-and-Ratings.jpg",
+        "language": "English",
+        "genre": "Drama",
+        "inShort": "The movie revolves around a couple going on in a phase where they are mutually deciding get divorce despite being the fact about how they respect each other a lot.",
+        "rating": "9.5/10",
+        "certIcon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png",
+        "certTitle": "Must Watch",
+        "watchOnline": [
+          {
+            "provider": "Apple TV / iTunes",
+            "url": "https://tv.apple.com/us/movie/marriage-story/umc.cmc.6ktknynxwbzlarmmfhh91ebe5",
+            "icon": "pics/WatchOnline/itunes.png"
+          },
+          {
+            "provider": "Netflix",
+            "url": "https://www.netflix.com/watch/80223779?source=35",
+            "icon": "pics/WatchOnline/netflix.png"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Call Me by Your Name",
+        "links": [
+          {
+            "text": "Call Me by Your Name",
+            "href": "CallMebyYourNameFilm.html"
+          }
+        ],
+        "primaryLink": "CallMebyYourNameFilm.html",
+        "image": "pics/Films/CallMebyYourName/3.jpg",
+        "language": "English",
+        "genre": "Romance,Drama",
+        "inShort": "A coming of age movie where a 17 year old boy fell love with a 24 year old man,the plot revolves around the beautiful times they have spend together which's worth remembering, the Music,Screenplay,Casting and The Amazing Cinematography does makes it a must watch.",
+        "rating": "9.5/10",
+        "certIcon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png",
+        "certTitle": "Must Watch",
+        "watchOnline": [
+          {
+            "provider": "Apple TV / iTunes",
+            "url": "https://itunes.apple.com/us/movie/call-me-by-your-name/id1300348171",
+            "icon": "pics/WatchOnline/itunes.png"
+          },
+          {
+            "provider": "Netflix",
+            "url": "https://www.netflix.com/pl-en/title/80169498",
+            "icon": "pics/WatchOnline/netflix.png"
+          },
+          {
+            "provider": "Amazon Prime",
+            "url": "https://www.primevideo.com/detail/Call-Me-By-Your-Name/0I9WZ14COD56MK0TR0NK3MZDNK",
+            "icon": "pics/WatchOnline/amazon-prime.png"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Ala Vaikuntapuramulo(Telugu) / Angu Vaikuntapurathu(Malayalam)",
+        "links": [
+          {
+            "text": "Ala Vaikuntapuramulo(Telugu) / Angu Vaikuntapurathu(Malayalam)",
+            "href": "AA19.html"
+          }
+        ],
+        "primaryLink": "AA19.html",
+        "image": "pics/Films/AA19/AA19-film-Reviews-and-Ratings.jpg",
+        "language": "Telugu,Malayalam",
+        "genre": "Comedy,Drama",
+        "inShort": "Two boys one born to a Billiaonaire and another to a Clerk had been interchaged by the clerk inorder to get his own son a better life. 25 years later destiny brings them together. The plot could be said a little cliche but the narration,casting,songs,and every other aspects of the movie does makes it a must watch.",
+        "rating": "8.5/10",
+        "certIcon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png",
+        "certTitle": "Must Watch",
+        "watchOnline": [
+          {
+            "provider": "Netflix (Telugu)",
+            "url": "https://www.netflix.com/title/81252029",
+            "icon": "pics/WatchOnline/netflix.png"
+          },
+          {
+            "provider": "Sun NXT (Telugu)",
+            "url": "https://www.sunnxt.com/movie/detail/99307/ala-vaikunthapurramuloo/",
+            "icon": "pics/WatchOnline/sun-nxt.png"
+          },
+          {
+            "provider": "Netflix (Malayalam)",
+            "url": "https://www.netflix.com/in/title/81259350",
+            "icon": "pics/WatchOnline/netflix.png"
+          },
+          {
+            "provider": "Sun NXT (Malayalam)",
+            "url": "https://www.sunnxt.com/movie/detail/99775/angu-vaikuntapurathu/",
+            "icon": "pics/WatchOnline/sun-nxt.png"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Set It Up",
+        "links": [
+          {
+            "text": "Set It Up",
+            "href": "SetItUp.html"
+          }
+        ],
+        "primaryLink": "SetItUp.html",
+        "image": "pics/Films/SetItUp/Set-It-Up-Movie-Reviews-and-Ratings.jpg",
+        "language": "English",
+        "genre": "Romance,Comedy",
+        "inShort": "Two corporate assistants working for two CEO's got fed up with their job and in the urge of getting themselves some break,they both counter themselves together to comeup with the idea of seting their respective bosses to eachother. Well I am not giving away all the spoilers but, just for the record i gotta tell you that,Set It Up revived the whole New Generation Rom-Com, I did'nt said it but a lot other critics, see for yoursef.",
+        "rating": "8.2/10",
+        "certIcon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png",
+        "certTitle": "Must Watch",
+        "watchOnline": [
+          {
+            "provider": "Netflix",
+            "url": "https://www.netflix.com/in/title/80184100?source=35",
+            "icon": "pics/WatchOnline/netflix.png"
+          }
+        ]
+      },
+      {
+        "rank": 11,
+        "title": "96",
+        "links": [
+          {
+            "text": "96",
+            "href": "96.html"
+          }
+        ],
+        "primaryLink": "96.html",
+        "image": "pics/Films/96/96-Movie-Reviews-and-Ratings.jpg",
+        "language": "Tamil",
+        "genre": "Romance,Drama",
+        "inShort": "Two High School sweet hearts meet each other after 22 years, thanks to the unexpected reunion organized by their friends. The movie is going in a wonderful pace that you will jog your own Highschool memories, the casting,music,direction and the cinematography will give a heartwarming feel.",
+        "rating": "9.5/10",
+        "certIcon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png",
+        "certTitle": "Must Watch",
+        "watchOnline": [
+          {
+            "provider": "Sun NXT",
+            "url": "https://www.sunnxt.com/movie/detail/82850",
+            "icon": "pics/WatchOnline/sun-nxt.png"
+          },
+          {
+            "provider": "MX Player",
+            "url": "https://www.mxplayer.in/movie/watch-96-movie-online-9c848ba3d0206a1c3c18f7954eb92428",
+            "icon": "pics/WatchOnline/mx-player.png"
+          }
+        ]
+      },
+      {
+        "rank": 12,
+        "title": "Good Newwz",
+        "links": [
+          {
+            "text": "Good Newwz",
+            "href": "GoodNewwz.html"
+          }
+        ],
+        "primaryLink": "GoodNewwz.html",
+        "image": "pics/Films/GoodNewwz/Good-Newwz-Movie-Reviews-and-Ratings.jpg",
+        "language": "Hindi",
+        "genre": "Comedy",
+        "inShort": "Sperms of Two Couples with similar Surnames got interchanged and the film revolves around the funny incidents that happens afterwards, Well you will not get bored, I can Guarantee that.",
+        "rating": "8.5/10",
+        "certIcon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png",
+        "certTitle": "Must Watch",
+        "watchOnline": [
+          {
+            "provider": "Amazon Prime",
+            "url": "https://www.amazon.com/Good-Newwz-Akshay-Kumar/dp/B084QKCHGC",
+            "icon": "pics/WatchOnline/amazon-prime.png"
+          }
+        ]
+      },
+      {
+        "rank": 13,
+        "title": "Kubo and the Two Strings",
+        "links": [
+          {
+            "text": "Kubo and the Two Strings",
+            "href": "KuboandtheTwoStrings.html"
+          }
+        ],
+        "primaryLink": "KuboandtheTwoStrings.html",
+        "image": "pics/Films/Kubo and the Two Strings/2.jpg",
+        "language": "English",
+        "genre": "Fantasy,Drama",
+        "inShort": "A young boy named Kubo must find a Magical Armour worn by his father inorder to protect himself from the evil spirit of his Grandfather and two sisters of his mother.",
+        "rating": "8.9/10",
+        "certIcon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png",
+        "certTitle": "Must Watch",
+        "watchOnline": [
+          {
+            "provider": "Google Play",
+            "url": "https://play.google.com/store/movies/details/Kubo_and_the_Two_Strings?id=RNLpeiX3uLc&hl=en",
+            "icon": "pics/WatchOnline/google-play.png"
+          },
+          {
+            "provider": "Apple TV / iTunes",
+            "url": "https://tv.apple.com/ca/movie/kubo-and-the-two-strings/umc.cmc.4beamb7zlan6qut8dzr8z4el4",
+            "icon": "pics/WatchOnline/itunes.png"
+          },
+          {
+            "provider": "Netflix",
+            "url": "https://www.netflix.com/ca/title/80099365",
+            "icon": "pics/WatchOnline/netflix.png"
+          },
+          {
+            "provider": "Amazon Prime",
+            "url": "https://www.amazon.com/Kubo-Two-Strings-Charlize-Theron/dp/B01K5BSWX0",
+            "icon": "pics/WatchOnline/amazon-prime.png"
+          }
+        ]
+      },
+      {
+        "rank": 14,
+        "title": "Instant Family",
+        "links": [
+          {
+            "text": "Instant Family",
+            "href": "InstantFamily.html"
+          }
+        ],
+        "primaryLink": "InstantFamily.html",
+        "image": "pics/Films/InstantFamily/Instant-Family-Movie-Reviews-and-Ratings.jpg",
+        "language": "English",
+        "genre": "Fantasy,Drama",
+        "inShort": "A couple instead of having their own kids agrees upon adopting some, so they ends up being the fosters for 3 siblings. Based on a true story the remaing part of the movies follows the manner the kids and the cople got mingle with eachother to form a perfect parent-child bond.",
+        "rating": "8/10",
+        "certIcon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png",
+        "certTitle": "Must Watch",
+        "watchOnline": [
+          {
+            "provider": "Google Play",
+            "url": "https://play.google.com/store/movies/details/Instant_Family?id=q5y6ZYBXL7U&hl=en",
+            "icon": "pics/WatchOnline/google-play.png"
+          },
+          {
+            "provider": "Apple TV / iTunes",
+            "url": "https://itunes.apple.com/us/movie/instant-family/id1440858253",
+            "icon": "pics/WatchOnline/itunes.png"
+          },
+          {
+            "provider": "Netflix",
+            "url": "https://www.netflix.com/ca/title/81018383",
+            "icon": "pics/WatchOnline/netflix.png"
+          },
+          {
+            "provider": "Amazon Prime",
+            "url": "https://www.primevideo.com/detail/Instant-Family/0NLRRWBTZU8OK74NVIVZMEEXVP",
+            "icon": "pics/WatchOnline/amazon-prime.png"
+          }
+        ]
+      },
+      {
+        "rank": 15,
+        "title": "The Big Sick",
+        "links": [
+          {
+            "text": "The Big Sick",
+            "href": "TheBigSick.html"
+          }
+        ],
+        "primaryLink": "TheBigSick.html",
+        "image": "pics/Films/TheBigSick/4.jpg",
+        "language": "English",
+        "genre": "Comedy,Drama",
+        "inShort": "The true story about how the Actor Kumail Nanjiani met his wife Emily V. Gordon.The story is cowritten by the couple which tells how close they have became and how they had eachother's back during their hardtimes.",
+        "rating": "8.5/10",
+        "certIcon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png",
+        "certTitle": "Must Watch",
+        "watchOnline": [
+          {
+            "provider": "YouTube",
+            "url": "https://www.youtube.com/watch?v=mSBPeSIFmck",
+            "icon": "pics/WatchOnline/youtube.png"
+          },
+          {
+            "provider": "Google Play",
+            "url": "https://play.google.com/store/movies/details?id=mSBPeSIFmck",
+            "icon": "pics/WatchOnline/google-play.png"
+          },
+          {
+            "provider": "Apple TV / iTunes",
+            "url": "https://itunes.apple.com/us/movie/the-big-sick/id1246483301",
+            "icon": "pics/WatchOnline/itunes.png"
+          },
+          {
+            "provider": "Netflix",
+            "url": "https://www.netflix.com/ae-en/title/80170989",
+            "icon": "pics/WatchOnline/netflix.png"
+          },
+          {
+            "provider": "Amazon Prime",
+            "url": "https://www.primevideo.com/detail/The-Big-Sick/0NYI65XXK4H2JU4KN108U2NACU",
+            "icon": "pics/WatchOnline/amazon-prime.png"
+          }
+        ]
+      },
+      {
+        "rank": 16,
+        "title": "Vijay Superum Pournamiyum",
+        "links": [
+          {
+            "text": "Vijay Superum Pournamiyum",
+            "href": "VijaySuperumPournamiyum.html"
+          }
+        ],
+        "primaryLink": "VijaySuperumPournamiyum.html",
+        "image": "pics/Films/VijaySuperumPournamiyum/Vijay-Superum-Pournamiyum-Movie-Reviews-and-Ratings.jpg",
+        "language": "Malayalam",
+        "genre": "Comedy,Drama",
+        "inShort": "Two people met each other by accident,while talking for a while they realise that they are having alot of things in common and then decided to go on to start a business together. The entrepreneurial mind of Pornami and the Cooking skills of Vijay does makes the perfect combo for the bsuiess they have started. The hardship starts when some misunderstanding rises in between them.",
+        "rating": "7/10",
+        "certIcon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-safe.png",
+        "certTitle": "Safe to Watch",
+        "watchOnline": []
+      },
+      {
+        "rank": 17,
+        "title": "Petta",
+        "links": [
+          {
+            "text": "Petta",
+            "href": "Petta.html"
+          }
+        ],
+        "primaryLink": "Petta.html",
+        "image": "pics/Films/Petta/Petta-Movie-Reviews-and-Ratings.jpg",
+        "language": "Tamil",
+        "genre": "Action,Drama",
+        "inShort": "The best treat for everyone out there who once or who still loves the Superstar Rajinikanth. Watch it and you will not regret it.",
+        "rating": "8.5/10",
+        "certIcon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png",
+        "certTitle": "Must Watch",
+        "watchOnline": [
+          {
+            "provider": "Netflix",
+            "url": "https://www.netflix.com/watch/81091423?source=35",
+            "icon": "pics/WatchOnline/netflix.png"
+          },
+          {
+            "provider": "Sun NXT (Tamil)",
+            "url": "https://www.sunnxt.com/tamil-movie/detail/80120/petta/",
+            "icon": "pics/WatchOnline/sun-nxt.png"
+          },
+          {
+            "provider": "Sun NXT (Telugu)",
+            "url": "https://www.sunnxt.com/telugu-movie/detail/80119/petta/",
+            "icon": "pics/WatchOnline/sun-nxt.png"
+          },
+          {
+            "provider": "Voot",
+            "url": "https://www.voot.com/movie/petta/806692",
+            "icon": "pics/WatchOnline/voot.png"
+          }
+        ]
+      },
+      {
+        "rank": 18,
+        "title": "La La Land",
+        "links": [
+          {
+            "text": "La La Land",
+            "href": "LaLaLand.html"
+          }
+        ],
+        "primaryLink": "LaLaLand.html",
+        "image": "pics/Films/La La Land/4.jpg",
+        "language": "English",
+        "genre": "Comedy,Romance,Drama",
+        "inShort": "Sebastian and Mia ends up together by the fact that they both want to do what they really love. As for Sebastian it's to open a Jazz club in LA and Mia wants to be an Actress in Hollywood. The beautiful narration and the screenplay does makes the movie a must watch.",
+        "rating": "9/10",
+        "certIcon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png",
+        "certTitle": "Must Watch",
+        "watchOnline": [
+          {
+            "provider": "YouTube",
+            "url": "https://www.youtube.com/watch?v=iIiQdLotrrA",
+            "icon": "pics/WatchOnline/youtube.png"
+          },
+          {
+            "provider": "Google Play",
+            "url": "https://play.google.com/store/movies/details?id=iIiQdLotrrA",
+            "icon": "pics/WatchOnline/google-play.png"
+          },
+          {
+            "provider": "Apple TV / iTunes",
+            "url": "https://itunes.apple.com/us/movie/la-la-land/id1179249419",
+            "icon": "pics/WatchOnline/itunes.png"
+          },
+          {
+            "provider": "Netflix",
+            "url": "https://www.netflix.com/gb/title/80095365",
+            "icon": "pics/WatchOnline/netflix.png"
+          },
+          {
+            "provider": "Amazon Prime",
+            "url": "https://www.primevideo.com/detail/La-La-Land/0RV5C1FQ5E2HCQ7SYIY5E61BUC",
+            "icon": "pics/WatchOnline/amazon-prime.png"
+          }
+        ]
+      },
+      {
+        "rank": 19,
+        "title": "Gifted",
+        "links": [
+          {
+            "text": "Gifted",
+            "href": "Gifted.html"
+          }
+        ],
+        "primaryLink": "Gifted.html",
+        "image": "pics/Films/Gifted/4.jpg",
+        "language": "English",
+        "genre": "Drama",
+        "inShort": "Frank after his sister dies raises his niece away from his Mother(Frank and His sister's mother) to give the child a better life instead of utilising the gift of mathematics that she have inherited from her mother(Frank's sister).",
+        "rating": "8/10",
+        "certIcon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png",
+        "certTitle": "Must Watch",
+        "watchOnline": [
+          {
+            "provider": "YouTube",
+            "url": "https://www.youtube.com/watch?v=iIiQdLotrrA",
+            "icon": "pics/WatchOnline/youtube.png"
+          },
+          {
+            "provider": "Google Play",
+            "url": "https://play.google.com/store/movies/details?id=iIiQdLotrrA",
+            "icon": "pics/WatchOnline/google-play.png"
+          },
+          {
+            "provider": "Apple TV / iTunes",
+            "url": "https://itunes.apple.com/us/movie/la-la-land/id1179249419",
+            "icon": "pics/WatchOnline/itunes.png"
+          },
+          {
+            "provider": "Netflix",
+            "url": "https://www.netflix.com/gb/title/80095365",
+            "icon": "pics/WatchOnline/netflix.png"
+          },
+          {
+            "provider": "Amazon Prime",
+            "url": "https://www.primevideo.com/detail/La-La-Land/0RV5C1FQ5E2HCQ7SYIY5E61BUC",
+            "icon": "pics/WatchOnline/amazon-prime.png"
+          }
+        ]
+      },
+      {
+        "rank": 20,
+        "title": "Wonder Woman",
+        "links": [
+          {
+            "text": "Wonder Woman",
+            "href": "WonderWoman.html"
+          }
+        ],
+        "primaryLink": "WonderWoman.html",
+        "image": "pics/Films/Wonder Woman/4.jpg",
+        "language": "English",
+        "genre": "Superheroine,Drama",
+        "inShort": "The events that happened After the crash landing of pilot Steve Trevor into a land without men made Diana Prince(Wonder Woman) realises her true power and destiny along with falling in love with Steve. There is a reason why Wonder Woman is the only Super Heroin/Super Hero movie in this list, watch to find out.",
+        "rating": "9.2/10",
+        "certIcon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png",
+        "certTitle": "Must Watch",
+        "watchOnline": [
+          {
+            "provider": "Google Play",
+            "url": "https://play.google.com/store/movies/details/Wonder_Woman_2017?id=95a2aqEAbo8&hl=en_US",
+            "icon": "pics/WatchOnline/google-play.png"
+          },
+          {
+            "provider": "Apple TV / iTunes",
+            "url": "https://itunes.apple.com/us/movie/wonder-woman-2017/id1235765633",
+            "icon": "pics/WatchOnline/itunes.png"
+          },
+          {
+            "provider": "Netflix",
+            "url": "https://www.netflix.com/tr-en/title/80157091",
+            "icon": "pics/WatchOnline/netflix.png"
+          },
+          {
+            "provider": "Amazon Prime",
+            "url": "https://www.primevideo.com/detail/Wonder-Woman-2017/0G0X3Y41F8HX0BHVRJWXWNKZ3Q",
+            "icon": "pics/WatchOnline/amazon-prime.png"
+          },
+          {
+            "provider": "Disney+ Hotstar",
+            "url": "https://www.hotstar.com/in/movies/wonder-woman/1221124904/watch?utm_source=gwa",
+            "icon": "pics/WatchOnline/hotstar.png"
+          }
+        ]
+      },
+      {
+        "rank": 21,
+        "title": "The Art of Racing in the Rain",
+        "links": [
+          {
+            "text": "The Art of Racing in the Rain",
+            "href": "TheArtofRacingintheRain.html"
+          }
+        ],
+        "primaryLink": "TheArtofRacingintheRain.html",
+        "image": "pics/Films/TheArtofRacingintheRain/The-Art-of-Racing-in-the-RainMovie-Reviews-and-Ratings.jpg",
+        "language": "English",
+        "genre": "Drama",
+        "inShort": "Golden retriever Enzo learns the meaning and way of human life through the bond that he have with his owner Formula One race car driver Denny.Every aspects of the movie is not so perfect but something about this one does gives you a heart warm feel.",
+        "rating": "8.5/10",
+        "certIcon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png",
+        "certTitle": "Must Watch",
+        "watchOnline": [
+          {
+            "provider": "Google Play",
+            "url": "https://play.google.com/store/movies/details/The_Art_of_Racing_in_the_Rain?id=ItzLrJ8GnH8&hl=en",
+            "icon": "pics/WatchOnline/google-play.png"
+          },
+          {
+            "provider": "Apple TV / iTunes",
+            "url": "https://itunes.apple.com/us/movie/the-art-of-racing-in-the-rain/id1474313154",
+            "icon": "pics/WatchOnline/itunes.png"
+          },
+          {
+            "provider": "Amazon Prime",
+            "url": "https://www.amazon.com/Art-Racing-Rain-Milo-Ventimiglia/dp/B07W4H1WHS",
+            "icon": "pics/WatchOnline/amazon-prime.png"
+          }
+        ]
+      },
+      {
+        "rank": 22,
+        "title": "Oopiri/Thozha",
+        "links": [
+          {
+            "text": "Oopiri/Thozha",
+            "href": "Oopiri.html"
+          }
+        ],
+        "primaryLink": "Oopiri.html",
+        "image": "pics/Films/Oopiri/Oopiri-Movie-Reviews-and-Ratings.jpg",
+        "language": "Telugu/Tamil",
+        "genre": "Comedy,Drama",
+        "inShort": "Impressed by his persona,A handicaped billionaire hires a convict as his caretaker despite the later's past.The story goes on in a beautiful manner. It will definitely makes you feel good. This one is actually the remake of French film The Intouchables which also is great, there is another Hollywood remake,The Upside released on 2017,but unlike the rest it didn't lived up-to my expectations.",
+        "rating": "8.5/10",
+        "certIcon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png",
+        "certTitle": "Must Watch",
+        "watchOnline": [
+          {
+            "provider": "YouTube",
+            "url": "https://www.youtube.com/watch?v=uTPysqqi4Mw",
+            "icon": "pics/WatchOnline/youtube.png"
+          },
+          {
+            "provider": "Google Play",
+            "url": "https://play.google.com/store/movies/details?id=C3nM2S3EhFU.P",
+            "icon": "pics/WatchOnline/google-play.png"
+          },
+          {
+            "provider": "Sun NXT (Telugu)",
+            "url": "https://www.sunnxt.com/movie/detail/7761/oopiri/",
+            "icon": "pics/WatchOnline/sun-nxt.png"
+          },
+          {
+            "provider": "Sun NXT (Tamil)",
+            "url": "https://www.sunnxt.com/movie/detail/7276",
+            "icon": "pics/WatchOnline/sun-nxt.png"
+          },
+          {
+            "provider": "MX Player (Telugu)",
+            "url": "https://www.mxplayer.in/movie/watch-oopiri-movie-online-d97411e8aafda722a01a452fe57695e4",
+            "icon": "pics/WatchOnline/mx-player.png"
+          },
+          {
+            "provider": "MX Player (Tamil)",
+            "url": "https://www.mxplayer.in/movie/watch-thozha-movie-online-32a195c72bfe87b1bb4089ea747c1e77",
+            "icon": "pics/WatchOnline/mx-player.png"
+          }
+        ]
+      },
+      {
+        "rank": 24,
+        "title": "Me Before You",
+        "links": [
+          {
+            "text": "Me Before You",
+            "href": "MeBeforeYou.html"
+          }
+        ],
+        "primaryLink": "MeBeforeYou.html",
+        "image": "pics/Films/Me Before You/2.jpg",
+        "language": "English",
+        "genre": "Romance,Drama",
+        "inShort": "A Rich family hires a maid as a caretaker for their Son who got paralyzed after an accident, the movie is so heartwarming that I would say it's one of the best romantic films that I have ever watched.There are a few similarities between the above mentioned film Oopiri/Thozha and this one, like a Billionaire got handicapped after an accident,then hires a caretaker,etc.. but apart from that these two are entirely different.Me Before You is an adaption of Jojo Moyes's novel of the same name.",
+        "rating": "8/10",
+        "certIcon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png",
+        "certTitle": "Must Watch",
+        "watchOnline": [
+          {
+            "provider": "YouTube",
+            "url": "https://www.youtube.com/watch?v=YU9uIx2qhUs",
+            "icon": "pics/WatchOnline/youtube.png"
+          },
+          {
+            "provider": "Google Play",
+            "url": "https://play.google.com/store/movies/details?id=YU9uIx2qhUs",
+            "icon": "pics/WatchOnline/google-play.png"
+          },
+          {
+            "provider": "Apple TV / iTunes",
+            "url": "https://itunes.apple.com/in/movie/me-before-you/id1119695330",
+            "icon": "pics/WatchOnline/itunes.png"
+          },
+          {
+            "provider": "Netflix",
+            "url": "https://www.netflix.com/ar-en/TITLE/80043744",
+            "icon": "pics/WatchOnline/netflix.png"
+          },
+          {
+            "provider": "Amazon Prime",
+            "url": "https://www.primevideo.com/detail/Me-Before-You/0G0V807UK7KF79IACS2OG933Y5",
+            "icon": "pics/WatchOnline/amazon-prime.png"
+          }
+        ]
+      },
+      {
+        "rank": 25,
+        "title": "Moana",
+        "links": [
+          {
+            "text": "Moana",
+            "href": "Moana.html"
+          }
+        ],
+        "primaryLink": "Moana.html",
+        "image": "pics/Films/Moana/3.jpg",
+        "language": "English",
+        "genre": "Fantasy,Drama",
+        "inShort": "In Ancient Polynesia, when a terrible curse incurred by the Demigod Maui reaches Moana's island, she answers the Ocean's call to seek out the Demigod to set things right.Source:IMDB",
+        "rating": "9.5/10",
+        "certIcon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png",
+        "certTitle": "Must Watch",
+        "watchOnline": [
+          {
+            "provider": "YouTube",
+            "url": "https://www.youtube.com/watch?v=5xYd6NoeJWc",
+            "icon": "pics/WatchOnline/youtube.png"
+          },
+          {
+            "provider": "Google Play",
+            "url": "https://play.google.com/store/movies/details?id=5xYd6NoeJWc",
+            "icon": "pics/WatchOnline/google-play.png"
+          },
+          {
+            "provider": "Apple TV / iTunes",
+            "url": "https://itunes.apple.com/us/movie/moana-2016/id1175204079",
+            "icon": "pics/WatchOnline/itunes.png"
+          },
+          {
+            "provider": "Netflix",
+            "url": "https://www.netflix.com/kr-en/title/80108238",
+            "icon": "pics/WatchOnline/netflix.png"
+          },
+          {
+            "provider": "Amazon Prime",
+            "url": "https://www.primevideo.com/detail/Moana/0MNO47VE1WR6SP55E4IEF18696",
+            "icon": "pics/WatchOnline/amazon-prime.png"
+          }
+        ]
+      },
+      {
+        "rank": 26,
+        "title": "Njandukalude Nattil Oridavela",
+        "links": [
+          {
+            "text": "Njandukalude Nattil Oridavela",
+            "href": "NjandukaludeNattilOridavela.html"
+          }
+        ],
+        "primaryLink": "NjandukaludeNattilOridavela.html",
+        "image": "pics/Films/NjandukaludeNattilOridavela/4.jpg",
+        "language": "Malayalam",
+        "genre": "Comedy,Drama",
+        "inShort": "Kurian returns from London to home when his family summons him, believing it to have something to do with his marriage. However, he learns that his mother has cancer and then decided to fight with his family.The narration of the story will tell us how to face a hard situation in ease.",
+        "rating": "7.2/10",
+        "certIcon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-safe.png",
+        "certTitle": "Safe to Watch",
+        "watchOnline": [
+          {
+            "provider": "Disney+ Hotstar",
+            "url": "https://www.hotstar.com/in/movies/njandukalude-nattil-oridavela/1000196114/watch?utm_source=gwa",
+            "icon": "pics/WatchOnline/hotstar.png"
+          },
+          {
+            "provider": "Google Play",
+            "url": "https://play.google.com/store/movies/details/Njandukalude_Nattil_Oridavela?id=B6CF91BDE9E64930MV&hl=en",
+            "icon": "pics/WatchOnline/google-play.png"
+          }
+        ]
+      },
+      {
+        "rank": 27,
+        "title": "Super 30",
+        "links": [
+          {
+            "text": "Super 30",
+            "href": "Super30.html"
+          }
+        ],
+        "primaryLink": "Super30.html",
+        "image": "pics/Films/Super30/Super-30-Movie-Reviews-and-Ratings.jpg",
+        "language": "Hindi",
+        "genre": "Drama",
+        "inShort": "Based on the true story of Anand Kumar,A Mathematics teacher quits his highly paying job in a private entrance coaching institute to dedicate his life's work to give free IIT-JEE Entrance exam coaching with food and accomodation to 30 underprivileged students every year.",
+        "rating": "7/10",
+        "certIcon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-safe.png",
+        "certTitle": "Safe to Watch",
+        "watchOnline": [
+          {
+            "provider": "Disney+ Hotstar",
+            "url": "https://www.hotstar.com/in/movies/super-30/1260009172/watch?utm_source=gwa",
+            "icon": "pics/WatchOnline/hotstar.png"
+          }
+        ]
+      },
+      {
+        "rank": 28,
+        "title": "The Edge of Seventeen",
+        "links": [
+          {
+            "text": "The Edge of Seventeen",
+            "href": "TheEdgeofSeventeen.html"
+          }
+        ],
+        "primaryLink": "TheEdgeofSeventeen.html",
+        "image": "pics/Films/The Edge of Seventeen/3.jpg",
+        "language": "English",
+        "genre": "Comedy,Drama",
+        "inShort": "High-school life gets even more unbearable for Nadine when her best friend, Krista, starts dating her older brother.Source:IMDB",
+        "rating": "8.4/10",
+        "certIcon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png",
+        "certTitle": "Must Watch",
+        "watchOnline": [
+          {
+            "provider": "Google Play",
+            "url": "https://play.google.com/store/movies/details/The_Edge_of_Seventeen?id=s_1nYXsDm1c&hl=en_US",
+            "icon": "pics/WatchOnline/google-play.png"
+          },
+          {
+            "provider": "Apple TV / iTunes",
+            "url": "https://itunes.apple.com/us/movie/the-edge-of-seventeen/id1170750766",
+            "icon": "pics/WatchOnline/itunes.png"
+          },
+          {
+            "provider": "Netflix",
+            "url": "https://www.netflix.com/watch/80104316?source=35",
+            "icon": "pics/WatchOnline/netflix.png"
+          },
+          {
+            "provider": "Amazon Prime",
+            "url": "https://www.primevideo.com/detail/The-Edge-Of-Seventeen/0I5N0EN5KRF4B1TYK3Q3MWY447",
+            "icon": "pics/WatchOnline/amazon-prime.png"
+          }
+        ]
+      },
+      {
+        "rank": 29,
+        "title": "Mayaanadhi",
+        "links": [
+          {
+            "text": "Mayaanadhi",
+            "href": "Mayaanadhi.html"
+          }
+        ],
+        "primaryLink": "Mayaanadhi.html",
+        "image": "pics/Films/Mayaanadhi/Mayaanadhi-Movie-Reviews-and-Ratings.jpg",
+        "language": "Malayalam",
+        "genre": "Romance,Thriller,Drama",
+        "inShort": "After a long gap Aparna(Appu) met her ex-boyfriend and college super senior John Mathew(Maathan) who fleas away after stealing Rs 50,000 from one of her friends. Maathan tries to win Appu back,but the deeds that Maathan had pup himself into in past haunts him and at the same time he tries to stay close to Appu without letting her the dangers that's caught upon him.",
+        "rating": "8.5/10",
+        "certIcon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png",
+        "certTitle": "Must Watch",
+        "watchOnline": [
+          {
+            "provider": "Sun NXT",
+            "url": "https://www.sunnxt.com/malayalam-movie/detail/72252/mayaanadhi/",
+            "icon": "pics/WatchOnline/sun-nxt.png"
+          },
+          {
+            "provider": "MX Player",
+            "url": "https://www.mxplayer.in/movie/watch-mayaanadhi-movie-online-5ab51be301b9bd1efa65dd21790afc75",
+            "icon": "pics/WatchOnline/mx-player.png"
+          }
+        ]
+      },
+      {
+        "rank": 30,
+        "title": "Oh My Kadavule",
+        "links": [
+          {
+            "text": "Oh My Kadavule",
+            "href": "OhMyKadavule.html"
+          }
+        ],
+        "primaryLink": "OhMyKadavule.html",
+        "image": "pics/Films/OhMyKadavule/Oh-My-Kadavule-Movie-Reviews-and-Ratings.jpg",
+        "language": "Tamil",
+        "genre": "Comedy,Romance",
+        "inShort": "Anu, who doesn't like the idea of arrange marriage does asks her bestfriend to marry her, because she thought it's better to marry someone that she knows since child hood instead of marrying a total stranger,but things turns into the other way around after the marriage, well now what will they do?Watch it to find out.",
+        "rating": "7/10",
+        "certIcon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-safe.png",
+        "certTitle": "Safe to Watch",
+        "watchOnline": []
+      }
+    ]
   },
   {
     "id": "oakshow-remarks-philosophy-guide",
