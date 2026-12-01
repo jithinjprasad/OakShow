@@ -1,5 +1,81 @@
 [
   {
+    "id": "HailMaryMalayalam",
+    "slug": "hail-mary-malayalam",
+    "title": "Hail Mary",
+    "type": "movie",
+    "category": "Indian",
+    "year": "2026",
+    "genre": "Crime, Mystery, Thriller, Drama",
+    "language": "Malayalam",
+    "poster": "pics/Films/HailMaryMalayalam/1.jpg",
+    "score": 6.6,
+    "filename": "HailMaryMalayalam.html",
+    "fileName": "HailMaryMalayalam.html",
+    "releaseDate": "November 26, 2026",
+    "status": "released",
+    "director": "Vishnu Revikumar",
+    "url": "HailMaryMalayalam.html",
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "6.6/10",
+        "url": "https://oakshow.in/HailMaryMalayalam.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-safe.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "7.7/10",
+        "url": "https://www.imdb.com/title/tt44090225/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Rediff",
+        "score": "3.5/5",
+        "url": "https://www.rediff.com/movies/review/hail-mary-movie-review-absorbing-thriller/20261127.htm",
+        "icon": "pics/RatingSiteLogos/rediff.png"
+      }
+    ]
+  },
+  {
+    "id": "OMOperationMole",
+    "slug": "om-operation-mole",
+    "title": "O.M Operation Mole",
+    "type": "movie",
+    "category": "Indian",
+    "year": "2026",
+    "genre": "Spy, Action, Thriller, Crime",
+    "language": "Tamil",
+    "poster": "pics/Films/OMOperationMole/1.jpg",
+    "score": 6.5,
+    "filename": "OMOperationMole.html",
+    "fileName": "OMOperationMole.html",
+    "releaseDate": "November 20, 2026",
+    "status": "released",
+    "director": "Rajkumar Periasamy",
+    "url": "OMOperationMole.html",
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "6.5/10",
+        "url": "https://oakshow.in/OMOperationMole.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-safe.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "8.8/10",
+        "url": "https://www.imdb.com/title/tt34515768/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "NDTV",
+        "score": "3.5/5",
+        "url": "https://www.ndtv.com/entertainment/om-review-dhanush-and-mammootty-power-this-engaging-spy-thriller-by-rajkumar-periasamy-3-5-stars-12353064",
+        "icon": "pics/RatingSiteLogos/ndtv.ico"
+      }
+    ]
+  },
+  {
     "id": "BachelorPartyDEux",
     "slug": "bachelor-party-deux",
     "title": "Bachelor Party D'Eux",

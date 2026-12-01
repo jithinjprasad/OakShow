@@ -1,5 +1,115 @@
 [
   {
+    "id": "hail-mary-malayalam-news-5",
+    "movieId": "HailMaryMalayalam",
+    "movieTitle": "Hail Mary",
+    "title": "Hail Mary Movie Review: Kunchacko Boban and Suraj Venjaramoodu headline an intriguing cold-case mystery",
+    "source": "The Times of India",
+    "date": "November 26, 2026",
+    "url": "https://timesofindia.indiatimes.com/entertainment/malayalam/movie-reviews/hail-mary/movie-review/136195855.cms",
+    "category": "Mollywood"
+  },
+  {
+    "id": "hail-mary-malayalam-news-4",
+    "movieId": "HailMaryMalayalam",
+    "movieTitle": "Hail Mary",
+    "title": "Hail Mary Movie Review: Absorbing investigative thriller",
+    "source": "Rediff",
+    "date": "November 27, 2026",
+    "url": "https://www.rediff.com/movies/review/hail-mary-movie-review-absorbing-thriller/20261127.htm",
+    "category": "Mollywood"
+  },
+  {
+    "id": "hail-mary-malayalam-news-3",
+    "movieId": "HailMaryMalayalam",
+    "movieTitle": "Hail Mary",
+    "title": "Hail Mary Review: Kunchacko Boban Anchors A Gripping 23-Year-Old Cold Case Thriller",
+    "source": "NDTV",
+    "date": "November 27, 2026",
+    "url": "https://www.ndtv.com/entertainment/hail-mary-review-kunchacko-boban-anchors-a-gripping-23-year-old-cold-case-thriller-3-stars-12384805",
+    "category": "Mollywood"
+  },
+  {
+    "id": "hail-mary-malayalam-news-2",
+    "movieId": "HailMaryMalayalam",
+    "movieTitle": "Hail Mary",
+    "title": "Hail Mary Review: Kunchacko Boban anchors a gripping thriller with a weak climax",
+    "source": "India Today",
+    "date": "November 27, 2026",
+    "url": "https://www.indiatoday.in/movies/reviews/story/hail-mary-review-kunchacko-boban-gripping-thriller-weak-climax-3047952-2026-11-27",
+    "category": "Mollywood"
+  },
+  {
+    "id": "hail-mary-malayalam-news-1",
+    "movieId": "HailMaryMalayalam",
+    "movieTitle": "Hail Mary",
+    "title": "Hail Mary movie review: Kunchacko Boban, Suraj Venjaramoodu mystery loses steam midway",
+    "source": "The Indian Express",
+    "date": "November 27, 2026",
+    "url": "https://indianexpress.com/article/entertainment/movie-review/hail-mary-movie-review-kunchacko-boban-suraj-venjaramoodu-mystery-loses-steam-midway-10978918/",
+    "category": "Mollywood"
+  },
+  {
+    "id": "om-operation-mole-news-6",
+    "movieId": "OMOperationMole",
+    "movieTitle": "O.M Operation Mole",
+    "title": "O.M: Operation Mole Movie Review: Dhanush and Mammootty anchor a grand undercover action thriller",
+    "source": "The Times of India",
+    "date": "November 20, 2026",
+    "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movie-reviews/o-m-operation-mole/movie-review/136018598.cms",
+    "category": "Kollywood"
+  },
+  {
+    "id": "om-operation-mole-news-5",
+    "movieId": "OMOperationMole",
+    "movieTitle": "O.M Operation Mole",
+    "title": "O.M Movie Review: Dhanush, Mammootty and Sai Pallavi elevate Rajkumar Periasamy's spy actioner",
+    "source": "Times Now",
+    "date": "November 20, 2026",
+    "url": "https://www.timesnownews.com/entertainment-news/reviews/om-movie-review-2026-dhanush-mammootty-sai-pallavi-tamil-movie-first-review-rating-story-and-cast-review-156536809",
+    "category": "Kollywood"
+  },
+  {
+    "id": "om-operation-mole-news-4",
+    "movieId": "OMOperationMole",
+    "movieTitle": "O.M Operation Mole",
+    "title": "O.M Operation Mole Movie Review: Engaging but predictable thriller",
+    "source": "Rediff",
+    "date": "November 21, 2026",
+    "url": "https://www.rediff.com/movies/review/om-operation-mole-movie-review-engaging-but-predictable-thriller/20261121.htm",
+    "category": "Kollywood"
+  },
+  {
+    "id": "om-operation-mole-news-3",
+    "movieId": "OMOperationMole",
+    "movieTitle": "O.M Operation Mole",
+    "title": "O.M Review: Dhanush And Mammootty Power This Engaging Spy Thriller By Rajkumar Periasamy",
+    "source": "NDTV",
+    "date": "November 20, 2026",
+    "url": "https://www.ndtv.com/entertainment/om-review-dhanush-and-mammootty-power-this-engaging-spy-thriller-by-rajkumar-periasamy-3-5-stars-12353064",
+    "category": "Kollywood"
+  },
+  {
+    "id": "om-operation-mole-news-2",
+    "movieId": "OMOperationMole",
+    "movieTitle": "O.M Operation Mole",
+    "title": "O.M Operation Mole Review: Dhanush and Mammootty deliver, Sai Pallavi reigns supreme",
+    "source": "India Today",
+    "date": "November 20, 2026",
+    "url": "https://www.indiatoday.in/movies/reviews/story/om-operation-mole-review-dhanush-mammootty-deliver-sai-pallavi-reigns-supreme-3042890-2026-11-20",
+    "category": "Kollywood"
+  },
+  {
+    "id": "om-operation-mole-news-1",
+    "movieId": "OMOperationMole",
+    "movieTitle": "O.M Operation Mole",
+    "title": "OM movie review: Dhanush goes undercover as Sai Pallavi takes command in the spy thriller",
+    "source": "The Indian Express",
+    "date": "November 20, 2026",
+    "url": "https://indianexpress.com/article/entertainment/movie-review/om-movie-review-dhanush-goes-undercover-as-sai-pallavi-takes-command-in-the-spy-thriller-10971079/",
+    "category": "Kollywood"
+  },
+  {
     "id": "bachelor-party-deux-news-4",
     "movieId": "BachelorPartyDEux",
     "movieTitle": "Bachelor Party D'Eux",
