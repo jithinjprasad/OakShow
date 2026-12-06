@@ -1,5 +1,976 @@
 [
   {
+    "id": "MayanChapter1BeyondtheShadows",
+    "slug": "mayan-chapter-1-beyond-the-shadows",
+    "type": "movie",
+    "category": "Indian",
+    "score": 7.5,
+    "filename": "MayanChapter1BeyondtheShadows.html",
+    "fileName": "MayanChapter1BeyondtheShadows.html",
+    "aliases": [
+      "MayanChapter1BeyondtheShadows",
+      "mayan-chapter-1-beyond-the-shadows",
+      "MayanChapter1",
+      "Mayan2026"
+    ],
+    "title": "Mayan: Chapter 1 – Beyond the Shadows",
+    "metaTitle": "Mayan: Chapter 1 – Beyond the Shadows (2026) All Ratings, Reviews, Songs, Videos, Bookings and News — OakShow",
+    "description": "Directed by Jithin K. Jose and starring Jayasurya and Nyla Usha, Mayan: Chapter 1 – Beyond the Shadows is a Malayalam supernatural mystery-thriller following a grieving police officer whose missing-person inquiry draws him into a chilling underworld of occult rituals and dark folklore.",
+    "plot": "Directed by Jithin K. Jose and produced by Magic Moon Productions, Mayan: Chapter 1 – Beyond the Shadows stars Jayasurya as SI Jeson Varghese, a grieving police officer haunted by personal loss and unsettling hallucinations. When he takes up a seemingly routine missing-person investigation, clues pull him deeper into a shadowy underworld of occult practices, black magic rituals, body-swapping lore, and ancient folklore.\n\nFeaturing Nyla Usha, Vijay Babu, Vishnu Agasthya, Aiswarya Raj, Niranjana Anoop, Aarsha Chandini Baiju, and Gibin Gopinath, with atmospheric cinematography by Faisal Ali and an evocative score by Mujeeb Majeed, this first chapter builds a dark-fantasy supernatural universe.",
+    "language": "Malayalam",
+    "releaseDate": "December 3, 2026",
+    "year": "2026",
+    "status": "released",
+    "genre": "Supernatural, Dark Fantasy, Mystery, Thriller",
+    "duration": "2hr 18min",
+    "certificate": "U/A 16+",
+    "director": "Jithin K. Jose",
+    "writer": "Jithin K. Jose, Raffi, Sreekhil Sreenivasan",
+    "producers": "Rajeev Govindan, Rohit R. Nair",
+    "productionCompanies": "Magic Moon Productions",
+    "cinematography": "Faisal Ali",
+    "editor": "Praveen Prabhakar",
+    "musicDirector": "Mujeeb Majeed",
+    "boxOffice": {
+      "worldwideGross": "₹26 crore (3 Days)",
+      "openingDay": "₹3.00 crore (India Net)",
+      "indiaNet": "₹10.35–12.50 crore (Opening Weekend)",
+      "indiaGross": "₹12.05–13.87 crore",
+      "overseas": "₹13.95 crore",
+      "verdict": "Running in Theatres",
+      "lastUpdated": "December 2026",
+      "source": "Wikipedia / Sacnilk"
+    },
+    "poster": "pics/Films/MayanChapter1BeyondtheShadows/1.jpg",
+    "banner": "pics/Films/MayanChapter1BeyondtheShadows/2.jpg",
+    "gallery": [
+      {
+        "src": "pics/Films/MayanChapter1BeyondtheShadows/1.jpg",
+        "alt": "Mayan: Chapter 1 – Beyond the Shadows Official Theatrical Poster"
+      },
+      {
+        "src": "pics/Films/MayanChapter1BeyondtheShadows/2.jpg",
+        "alt": "Mayan: Chapter 1 – Beyond the Shadows Official Key Art Banner"
+      }
+    ],
+    "awards": [],
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "7.5/10",
+        "url": "https://oakshow.in/MayanChapter1BeyondtheShadows.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-safe.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "7.4/10",
+        "url": "https://www.imdb.com/title/tt40919730/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Times of India",
+        "score": "2.5/5",
+        "url": "https://timesofindia.indiatimes.com/entertainment/malayalam/movie-reviews/mayan/movie-review/136454460.cms",
+        "icon": "pics/RatingSiteLogos/times-of-india.ico"
+      },
+      {
+        "source": "NDTV",
+        "score": "2.5/5",
+        "url": "https://www.ndtv.com/entertainment/mayan-chapter-1-review-jayasuryas-strong-performance-cant-save-this-occult-thriller-12413479/amp/1",
+        "icon": "pics/RatingSiteLogos/ndtv.ico"
+      },
+      {
+        "source": "The Indian Express",
+        "score": "2/5",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/mayan-movie-review-rating-spectacular-jayasurya-dark-fantasy-lost-in-lore-lacking-soul-nyla-usha-10989813/",
+        "icon": "pics/RatingSiteLogos/indian-express.png"
+      },
+      {
+        "source": "Rediff",
+        "score": "2/5",
+        "url": "https://www.rediff.com/movies/review/mayan-movie-review-jayasurya-shines-in-jithin-k-joses-faltering-supernatural-thriller/20261204.htm",
+        "icon": "pics/RatingSiteLogos/rediff.png"
+      }
+    ],
+    "cast": [
+      {
+        "actor": "Jayasurya",
+        "role": "SI Jeson Varghese",
+        "description": "Grieving police officer drawn into a chilling occult mystery while investigating a missing-person case"
+      },
+      {
+        "actor": "Nyla Usha",
+        "role": "Lead Role",
+        "description": "Pivotal role in the supernatural thriller"
+      },
+      {
+        "actor": "Vijay Babu",
+        "role": "Supporting Role",
+        "description": "Key supporting role"
+      },
+      {
+        "actor": "Vishnu Agasthya",
+        "role": "Supporting Role",
+        "description": "Key character in the investigation"
+      },
+      {
+        "actor": "Aiswarya Raj",
+        "role": "Supporting Role",
+        "description": "Supporting role"
+      },
+      {
+        "actor": "Niranjana Anoop",
+        "role": "Supporting Role",
+        "description": "Supporting role"
+      },
+      {
+        "actor": "Aarsha Chandini Baiju",
+        "role": "Supporting Role",
+        "description": "Supporting role"
+      },
+      {
+        "actor": "Gibin Gopinath",
+        "role": "Supporting Role",
+        "description": "Supporting role"
+      }
+    ],
+    "videos": [
+      {
+        "title": "Main Trailer",
+        "url": "https://www.youtube.com/watch?v=Y488C2KfdmQ",
+        "youtubeId": "Y488C2KfdmQ"
+      },
+      {
+        "title": "Teaser",
+        "url": "https://www.youtube.com/watch?v=hhkVtNELTFE",
+        "youtubeId": "hhkVtNELTFE"
+      },
+      {
+        "title": "Song 1",
+        "url": "https://www.youtube.com/watch?v=O1ATpNHkz5M",
+        "youtubeId": "O1ATpNHkz5M"
+      }
+    ],
+    "music": [
+      {
+        "provider": "Spotify",
+        "url": "https://open.spotify.com/album/7HuJfU8xKfHJOS4wRtzxs5",
+        "icon": "pics/MusicWebsiteLogos/spotify.png",
+        "label": "Listen to Mayan: Chapter 1 on Spotify"
+      },
+      {
+        "provider": "Apple Music",
+        "url": "https://music.apple.com/eg/album/maari-minnal-from-mayan-chapter-1-single/6840712609",
+        "icon": "pics/MusicWebsiteLogos/itunes.png",
+        "label": "Listen to Maari Minnal on Apple Music"
+      },
+      {
+        "provider": "JioSaavn",
+        "url": "https://www.jiosaavn.com/album/kollipraakk-from-mayan-chapter-1/9sGFyyj5LYI_",
+        "icon": "pics/MusicWebsiteLogos/saavn.png",
+        "label": "Listen to Kollipraakk on JioSaavn"
+      }
+    ],
+    "watchOnline": [],
+    "bookings": [
+      {
+        "provider": "BookMyShow",
+        "url": "https://in.bookmyshow.com/movies/ernakulam/mayan-beyond-the-shadows/ET00526481",
+        "icon": "pics/BookngWebSiteLogos/book-my-show.png",
+        "label": "Book Tickets on BookMyShow",
+        "rank": 1
+      },
+      {
+        "provider": "District",
+        "url": "https://www.district.in/movies/mayan-chapter-1-movie-tickets-in-indukurpet-MV237240?srsltid=AY6E9636ENNuHgxrjxetYIdGmDIE90_G3ZElsRFKPWmiZUbCJzxaDyCA",
+        "icon": "pics/BookngWebSiteLogos/district.png",
+        "label": "Book Tickets on District",
+        "rank": 2
+      },
+      {
+        "provider": "TicketNew",
+        "url": "https://ticketnew.com/movies/mayan-beyond-the-shadows-movie-detail-237240",
+        "icon": "pics/BookngWebSiteLogos/ticket-new.png",
+        "label": "Book Tickets on TicketNew",
+        "rank": 3
+      },
+      {
+        "provider": "Fandango",
+        "url": "https://www.fandango.com/movies-in-theaters?GenreFilter=Sci-Fi%2FFantasy",
+        "icon": "pics/BookngWebSiteLogos/fandango.png",
+        "label": "Book Tickets on Fandango",
+        "rank": 4
+      }
+    ],
+    "articles": [
+      {
+        "headline": "Mayan: Chapter 1 Review: Jayasurya's strong performance can't save this occult thriller",
+        "url": "https://www.ndtv.com/entertainment/mayan-chapter-1-review-jayasuryas-strong-performance-cant-save-this-occult-thriller-12413479/amp/1",
+        "author": "NDTV",
+        "date": "December 4, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Mayan: Chapter 1 Movie Review: Dated treatment drags down an engaging narrative",
+        "url": "https://www.thehindu.com/entertainment/movies/mayan-chapter-1-movie-review-dated-treatment-drags-down-an-engaging-narrative/article71773706.ece",
+        "author": "The Hindu",
+        "date": "December 4, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Mayan Movie Review & Rating: Spectacular Jayasurya in a dark fantasy lost in lore, lacking soul",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/mayan-movie-review-rating-spectacular-jayasurya-dark-fantasy-lost-in-lore-lacking-soul-nyla-usha-10989813/",
+        "author": "The Indian Express",
+        "date": "December 3, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Mayan: Chapter 1 Movie Review: A gripping second half leaves room for a promising next chapter",
+        "url": "https://www.newindianexpress.com/entertainment/review/2026/Dec/04/malayalamreview2026dec03mayan-chapter-1-movie-review-a-gripping-second-half-leaves-room-for-a-promising-next-chapter",
+        "author": "The New Indian Express",
+        "date": "December 4, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Mayan Movie Review: Jayasurya shines in Jithin K. Jose's faltering supernatural thriller",
+        "url": "https://www.rediff.com/movies/review/mayan-movie-review-jayasurya-shines-in-jithin-k-joses-faltering-supernatural-thriller/20261204.htm",
+        "author": "Rediff",
+        "date": "December 4, 2026",
+        "section": "Critic Reviews"
+      }
+    ],
+    "similar": [
+      {
+        "title": "Hail Mary",
+        "link": "HailMaryMalayalam.html",
+        "poster": "pics/Films/HailMaryMalayalam/1.jpg"
+      },
+      {
+        "title": "9 Malayalam Movie",
+        "link": "9.html",
+        "poster": "pics/Films/9/2.jpg"
+      },
+      {
+        "title": "Forensic : The Science of a Crime",
+        "link": "Forensic.html",
+        "poster": "pics/Films/Forensic/2.jpg"
+      },
+      {
+        "title": "Titans",
+        "link": "TitansMalayalamMovie.html",
+        "poster": "pics/Films/TitansMalayalamMovie/1.jpg"
+      },
+      {
+        "title": "Aadu 2",
+        "link": "Aadu2.html",
+        "poster": "pics/Films/Aadu2/1.jpg"
+      },
+      {
+        "title": "Jallikkattu",
+        "link": "Jallikkattu.html",
+        "poster": "pics/Films/Jallikkattu/2.jpg"
+      }
+    ],
+    "wikipedia": "https://en.wikipedia.org/wiki/Mayan:_Chapter_1_%E2%80%93_Beyond_the_Shadows",
+    "imdb": "https://www.imdb.com/title/tt40919730/",
+    "filePath": "E:/OakShow/MayanChapter1BeyondtheShadows.html"
+  },
+  {
+    "id": "Eetha",
+    "slug": "eetha",
+    "type": "movie",
+    "category": "Indian",
+    "score": 6.5,
+    "filename": "Eetha.html",
+    "fileName": "Eetha.html",
+    "aliases": [
+      "Eetha",
+      "eetha",
+      "Eetha2026"
+    ],
+    "title": "Eetha",
+    "metaTitle": "Eetha (2026) All Ratings, Reviews, Songs, Videos, Bookings and News — OakShow",
+    "description": "Directed by Laxman Utekar and produced by Maddock Films, Eetha is a Hindi biographical musical drama starring Shraddha Kapoor as legendary Tamasha and Lavani performer Vithabai Bhau Mang Narayangaonkar, alongside Randeep Hooda.",
+    "plot": "Directed by Laxman Utekar and produced by Dinesh Vijan's Maddock Films and Kathputli Creations, Eetha chronicles the extraordinary life and artistic legacy of legendary Marathi Tamasha and Lavani performer Vithabai Bhau Mang Narayangaonkar (Shraddha Kapoor).\n\nSpanning decades of folk theatre across Maharashtra, the biographical musical drama follows Vithabai's rise from humble beginnings to becoming the celebrated 'Tamasha Samradnyi', navigating societal prejudice, personal sacrifice, and devotion to her art, with pivotal supporting performances by Randeep Hooda, Mohammed Zeeshan Ayyub, Siddharth Jadhav, and a special appearance by Nana Patekar.",
+    "language": "Hindi",
+    "releaseDate": "December 4, 2026",
+    "year": "2026",
+    "status": "released",
+    "genre": "Biography, Musical, Drama",
+    "duration": "2hr 52min",
+    "certificate": "U/A 16+",
+    "director": "Laxman Utekar",
+    "writer": "Laxman Utekar",
+    "producers": "Dinesh Vijan, Laxman Utekar, Karishma Sharma",
+    "productionCompanies": "Maddock Films, Kathputli Creations",
+    "musicDirector": "Ajay–Atul",
+    "budget": "₹120–140 crore",
+    "boxOffice": {
+      "budget": "₹120–140 crore",
+      "worldwideGross": "₹22.36+ crore (Opening Weekend)",
+      "openingDay": "₹6.15 crore (India Net)",
+      "indiaNet": "₹18.79 crore (3 Days)",
+      "indiaGross": "₹22.36 crore (3 Days)",
+      "verdict": "Running in Theatres",
+      "lastUpdated": "December 2026",
+      "source": "Wikipedia / Sacnilk"
+    },
+    "poster": "pics/Films/Eetha/1.jpg",
+    "banner": "pics/Films/Eetha/2.jpg",
+    "gallery": [
+      {
+        "src": "pics/Films/Eetha/1.jpg",
+        "alt": "Eetha Official Theatrical Poster"
+      },
+      {
+        "src": "pics/Films/Eetha/2.jpg",
+        "alt": "Eetha Official Key Art Banner"
+      }
+    ],
+    "awards": [],
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "6.5/10",
+        "url": "https://oakshow.in/Eetha.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-safe.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "9.3/10",
+        "url": "https://www.imdb.com/title/tt38840418/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Times of India",
+        "score": "3.5/5",
+        "url": "https://timesofindia.indiatimes.com/entertainment/hindi/eetha/movie-review/136439702.cms",
+        "icon": "pics/RatingSiteLogos/times-of-india.ico"
+      },
+      {
+        "source": "Hindustan Times",
+        "score": "3/5",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/eetha-review-shraddha-kapoor-gets-the-moves-right-in-this-engaging-yet-overextended-musical-drama-101796393094363.html",
+        "icon": "pics/RatingSiteLogos/hindustan-times.png"
+      },
+      {
+        "source": "India Today",
+        "score": "3/5",
+        "url": "https://www.indiatoday.in/movies/reviews/story/eetha-review-shraddha-kapoor-laxman-utekar-lavani-drama-3053534-2026-12-04",
+        "icon": "pics/RatingSiteLogos/india-today.ico"
+      },
+      {
+        "source": "News18",
+        "score": "3/5",
+        "url": "https://www.news18.com/movies/bollywood/eetha-review-shraddha-kapoor-looks-the-part-but-laxman-utekars-overlong-melodramatic-film-misses-a-beat-ws-l-10451987.html",
+        "icon": "pics/RatingSiteLogos/news-18.png"
+      },
+      {
+        "source": "Times Now",
+        "score": "3/5",
+        "url": "https://www.timesnownews.com/entertainment-news/reviews/eetha-movie-review-shraddha-kapoor-orchestrates-a-sincere-vithabai-biopic-randeep-hooda-perfects-it-review-156608758",
+        "icon": "pics/RatingSiteLogos/times-now.ico"
+      },
+      {
+        "source": "The Indian Express",
+        "score": "2.5/5",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/eetha-movie-review-shraddha-kapoor-film-starts-well-becomes-too-much-10991781/",
+        "icon": "pics/RatingSiteLogos/indian-express.png"
+      },
+      {
+        "source": "NDTV",
+        "score": "2/5",
+        "url": "https://www.ndtv.com/entertainment/eetha-review-shraddha-kapoor-gives-the-role-her-all-but-its-not-enough-2-stars-12415749",
+        "icon": "pics/RatingSiteLogos/ndtv.ico"
+      },
+      {
+        "source": "Rediff",
+        "score": "2/5",
+        "url": "https://www.rediff.com/movies/review/eetha-review-a-legend-is-reduced-to-a-tearjerker/20261204.htm",
+        "icon": "pics/RatingSiteLogos/rediff.png"
+      }
+    ],
+    "cast": [
+      {
+        "actor": "Shraddha Kapoor",
+        "role": "Vithabai Bhau Mang Narayangaonkar (\"Eetha\")",
+        "description": "Legendary Marathi Tamasha and Lavani performer at the heart of the biopic"
+      },
+      {
+        "actor": "Randeep Hooda",
+        "role": "Lead Supporting Role",
+        "description": "Key dramatic role alongside Shraddha Kapoor"
+      },
+      {
+        "actor": "Mohammed Zeeshan Ayyub",
+        "role": "Supporting Role",
+        "description": "Pivotal character in Vithabai's journey"
+      },
+      {
+        "actor": "Siddharth Jadhav",
+        "role": "Supporting Role",
+        "description": "Key troupe member in the Tamasha world"
+      },
+      {
+        "actor": "Ishtiyak Khan",
+        "role": "Supporting Role",
+        "description": "Supporting role"
+      },
+      {
+        "actor": "Anant Joshi",
+        "role": "Supporting Role",
+        "description": "Supporting role"
+      },
+      {
+        "actor": "Nana Patekar",
+        "role": "Special Appearance",
+        "description": "Special appearance"
+      },
+      {
+        "actor": "Akshara Singh",
+        "role": "Supporting Role",
+        "description": "Supporting role"
+      },
+      {
+        "actor": "Ulka Gupta",
+        "role": "Supporting Role",
+        "description": "Supporting role"
+      }
+    ],
+    "videos": [
+      {
+        "title": "Main Trailer",
+        "url": "https://www.youtube.com/watch?v=OXS4CaoyWkY",
+        "youtubeId": "OXS4CaoyWkY"
+      },
+      {
+        "title": "Song 1",
+        "url": "https://www.youtube.com/watch?v=I2-d9wjlNu4",
+        "youtubeId": "I2-d9wjlNu4"
+      },
+      {
+        "title": "Song 2",
+        "url": "https://www.youtube.com/watch?v=0HPTMnDgH5U",
+        "youtubeId": "0HPTMnDgH5U"
+      }
+    ],
+    "music": [
+      {
+        "provider": "Spotify",
+        "url": "https://open.spotify.com/album/0mFq5bLDSIIvAs7h5V7TPa",
+        "icon": "pics/MusicWebsiteLogos/spotify.png",
+        "label": "Listen to Eetha Soundtrack on Spotify"
+      },
+      {
+        "provider": "Apple Music",
+        "url": "https://music.apple.com/in/album/eetha-original-motion-picture-soundtrack/6841124083",
+        "icon": "pics/MusicWebsiteLogos/itunes.png",
+        "label": "Listen to Eetha Soundtrack on Apple Music"
+      },
+      {
+        "provider": "JioSaavn",
+        "url": "https://www.jiosaavn.com/album/eetha/3,4QSbCmS3Q_",
+        "icon": "pics/MusicWebsiteLogos/saavn.png",
+        "label": "Listen to Eetha Soundtrack on JioSaavn"
+      }
+    ],
+    "watchOnline": [],
+    "bookings": [
+      {
+        "provider": "BookMyShow",
+        "url": "https://in.bookmyshow.com/movies/kozhikode/eetha/ET00502500",
+        "icon": "pics/BookngWebSiteLogos/book-my-show.png",
+        "label": "Book Tickets on BookMyShow",
+        "rank": 1
+      },
+      {
+        "provider": "District",
+        "url": "https://www.district.in/movies/eetha-movie-tickets-MV224797?srsltid=AY6E962Gg4RsF3iFZP6jP8idwXzSYqJYIjrtt4dYalj3pYMK9b3htFpF",
+        "icon": "pics/BookngWebSiteLogos/district.png",
+        "label": "Book Tickets on District",
+        "rank": 2
+      },
+      {
+        "provider": "TicketNew",
+        "url": "https://ticketnew.com/movies/eetha-movie-detail-224797",
+        "icon": "pics/BookngWebSiteLogos/ticket-new.png",
+        "label": "Book Tickets on TicketNew",
+        "rank": 3
+      },
+      {
+        "provider": "Fandango",
+        "url": "https://www.fandango.com/eetha-2026-248462/movie-overview",
+        "icon": "pics/BookngWebSiteLogos/fandango.png",
+        "label": "Book Tickets on Fandango",
+        "rank": 4
+      },
+      {
+        "provider": "Cineworld",
+        "url": "https://www.cineworld.co.uk/films/1000047975-eetha/",
+        "icon": "pics/BookngWebSiteLogos/cineworld.png",
+        "label": "Book Tickets on Cineworld",
+        "rank": 5
+      }
+    ],
+    "articles": [
+      {
+        "headline": "Eetha Reviews: Shraddha Kapoor's Vithabai portrayal draws mixed reactions in Pune",
+        "url": "https://www.indiatoday.in/movies/bollywood/story/eetha-reviews-shraddha-kapoor-vithabai-portrayal-mixed-reactions-pune-3053118-2026-12-03",
+        "author": "India Today",
+        "date": "December 3, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Eetha Review: Shraddha Kapoor gets the moves right in this engaging yet overextended musical drama",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/eetha-review-shraddha-kapoor-gets-the-moves-right-in-this-engaging-yet-overextended-musical-drama-101796393094363.html",
+        "author": "Hindustan Times",
+        "date": "December 4, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Eetha Review: Shraddha Kapoor Gives The Role Her All, But It's Not Enough (2 Stars)",
+        "url": "https://www.ndtv.com/entertainment/eetha-review-shraddha-kapoor-gives-the-role-her-all-but-its-not-enough-2-stars-12415749",
+        "author": "NDTV",
+        "date": "December 4, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Eetha Review: Shraddha Kapoor shines in Laxman Utekar's Lavani biographical drama",
+        "url": "https://www.indiatoday.in/movies/reviews/story/eetha-review-shraddha-kapoor-laxman-utekar-lavani-drama-3053534-2026-12-04",
+        "author": "India Today",
+        "date": "December 4, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Eetha Review: Shraddha Kapoor looks the part, but Laxman Utekar's overlong melodramatic film misses a beat",
+        "url": "https://www.news18.com/movies/bollywood/eetha-review-shraddha-kapoor-looks-the-part-but-laxman-utekars-overlong-melodramatic-film-misses-a-beat-ws-l-10451987.html",
+        "author": "News18",
+        "date": "December 4, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Eetha Review: A legend is reduced to a tearjerker",
+        "url": "https://www.rediff.com/movies/review/eetha-review-a-legend-is-reduced-to-a-tearjerker/20261204.htm",
+        "author": "Rediff",
+        "date": "December 4, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Eetha Movie Review: Shraddha Kapoor orchestrates a sincere Vithabai biopic, Randeep Hooda perfects it",
+        "url": "https://www.timesnownews.com/entertainment-news/reviews/eetha-movie-review-shraddha-kapoor-orchestrates-a-sincere-vithabai-biopic-randeep-hooda-perfects-it-review-156608758",
+        "author": "Times Now",
+        "date": "December 4, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Eetha vs Maatrubhumi Advance Booking: Which Film Is Leading The Race Ahead Of December 4 Release?",
+        "url": "https://www.ndtv.com/entertainment/eetha-vs-maatrubhumi-advance-booking-which-film-is-leading-the-race-ahead-of-december-4-release-12406715",
+        "author": "NDTV",
+        "date": "December 3, 2026",
+        "section": "News"
+      },
+      {
+        "headline": "Maatrubhumi vs Eetha Advance Box Office Collection: Neck-and-neck contest ahead of release",
+        "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/maatrubhumi-vs-eetha-advance-box-office-collection-salman-khans-film-takes-a-slight-lead-over-shraddha-kapoors-movie-in-a-neck-and-neck-contest/articleshow/136370283.cms",
+        "author": "The Times of India",
+        "date": "December 3, 2026",
+        "section": "News"
+      },
+      {
+        "headline": "Vithabai Narayangaonkar's Real Story: Why Family Objected to Shraddha Kapoor's Eetha",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/vithabai-narayangaonkar-real-story-why-family-objecting-shraddha-kapoor-eetha-raj-kapoor-tamasha-10986369/",
+        "author": "The Indian Express",
+        "date": "December 3, 2026",
+        "section": "News"
+      },
+      {
+        "headline": "Shraddha Kapoor Offers Prayers at Vitthal Rukmini Temple in Pandharpur Ahead of Eetha Release on December 4",
+        "url": "https://www.moneycontrol.com/entertainment/shraddha-kapoor-offers-prayers-at-vitthal-rukmini-temple-in-pandharpur-ahead-of-eetha-release-on-december-4-article-14094391.html",
+        "author": "Moneycontrol",
+        "date": "December 3, 2026",
+        "section": "News"
+      },
+      {
+        "headline": "Shraddha Kapoor Seeks Vithoba's Blessings at Pandharpur's Vitthal Rukmini Temple as Eetha Advance Bookings Go Live",
+        "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shraddha-kapoor-seeks-vithobas-blessings-at-pandharpurs-vitthal-rukmini-temple-as-eetha-advance-bookings-go-live/articleshow/136375436.cms",
+        "author": "The Times of India",
+        "date": "December 3, 2026",
+        "section": "News"
+      }
+    ],
+    "similar": [
+      {
+        "title": "Stree",
+        "link": "Stree.html",
+        "poster": "pics/Films/Stree/1.jpg"
+      },
+      {
+        "title": "Super 30",
+        "link": "Super30.html",
+        "poster": "pics/Films/Super30/2.jpg"
+      },
+      {
+        "title": "Secret Superstar",
+        "link": "SecretSuperstar.html",
+        "poster": "pics/Films/Secret%20Superstar/1.jpg"
+      },
+      {
+        "title": "Sanju",
+        "link": "Sanju.html",
+        "poster": "pics/Films/Sanju/1.jpg"
+      },
+      {
+        "title": "Pad Man",
+        "link": "PadMan.html",
+        "poster": "pics/Films/PadMan/1.jpg"
+      },
+      {
+        "title": "Dangal",
+        "link": "Dangal.html",
+        "poster": "pics/Films/Dangal/1.jpg"
+      }
+    ],
+    "wikipedia": "https://en.wikipedia.org/wiki/Eetha",
+    "imdb": "https://www.imdb.com/title/tt38840418/",
+    "filePath": "E:/OakShow/Eetha.html"
+  },
+  {
+    "id": "MaatrubhumiMayWarRestinPeace",
+    "slug": "maatrubhumi-may-war-rest-in-peace",
+    "type": "movie",
+    "category": "Indian",
+    "score": 4,
+    "filename": "MaatrubhumiMayWarRestinPeace.html",
+    "fileName": "MaatrubhumiMayWarRestinPeace.html",
+    "aliases": [
+      "MaatrubhumiMayWarRestinPeace",
+      "maatrubhumi-may-war-rest-in-peace",
+      "Maatrubhumi",
+      "BattleOfGalwan"
+    ],
+    "title": "Maatrubhumi: May War Rest in Peace",
+    "metaTitle": "Maatrubhumi: May War Rest in Peace (2026) All Ratings, Reviews, Songs, Videos, Bookings and News — OakShow",
+    "description": "Directed by Apoorva Lakhia and starring Salman Khan and Chitrangda Singh, Maatrubhumi: May War Rest in Peace is a Hindi-language war drama inspired by the 2020 Galwan Valley skirmishes along the Line of Actual Control.",
+    "plot": "Originally developed under the title Battle of Galwan, Maatrubhumi: May War Rest in Peace is a Hindi-language war drama directed by Apoorva Lakhia and produced under Salman Khan Films. Loosely inspired by the 2020–2021 India–China border skirmishes in Ladakh's Galwan Valley, the film centers on an Indian Army commanding officer (Salman Khan), inspired by Colonel B. Santosh Babu, leading his battalion through extreme altitude, harsh terrain, and intense hand-to-hand conflict along the Line of Actual Control (LAC).\n\nBalancing battlefield duty with the personal sacrifice of soldiers and their families back home—including the officer's wife (Chitrangda Singh)—the film portrays the courage, brotherhood, and human cost of war.",
+    "language": "Hindi",
+    "releaseDate": "December 4, 2026",
+    "year": "2026",
+    "status": "released",
+    "genre": "War, Drama, Action",
+    "duration": "2hr 37min",
+    "certificate": "U/A 16+",
+    "director": "Apoorva Lakhia",
+    "writer": "Mayank Aggarwal, Chintan Shah",
+    "producers": "Salma Khan, Salman Khan",
+    "productionCompanies": "Salman Khan Films",
+    "cinematography": "Fasahat Khan",
+    "musicDirector": "Himesh Reshammiya, Meet Bros, Sajid Khan, Shamir Tandon, Ayaan Lall (Songs); Ravi Basrur (Score)",
+    "budget": "₹120 crore",
+    "boxOffice": {
+      "budget": "₹120 crore",
+      "worldwideGross": "₹23.75 crore (Opening Weekend)",
+      "openingDay": "₹6.75 crore (India Net)",
+      "indiaNet": "₹15.88–17.20 crore (3 Days)",
+      "overseas": "₹7.75 crore",
+      "verdict": "Running in Theatres",
+      "lastUpdated": "December 2026",
+      "source": "Wikipedia / Sacnilk / Bollywood Hungama"
+    },
+    "poster": "pics/Films/MaatrubhumiMayWarRestinPeace/1.jpg",
+    "banner": "pics/Films/MaatrubhumiMayWarRestinPeace/2.jpg",
+    "gallery": [
+      {
+        "src": "pics/Films/MaatrubhumiMayWarRestinPeace/1.jpg",
+        "alt": "Maatrubhumi: May War Rest in Peace Official Theatrical Poster"
+      },
+      {
+        "src": "pics/Films/MaatrubhumiMayWarRestinPeace/2.jpg",
+        "alt": "Maatrubhumi: May War Rest in Peace Official Key Art Banner"
+      }
+    ],
+    "awards": [],
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "4/10",
+        "url": "https://oakshow.in/MaatrubhumiMayWarRestinPeace.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-to-watch-it-at-your-own-risk.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "7.5/10",
+        "url": "https://www.imdb.com/title/tt27610832/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Hindustan Times",
+        "score": "2.5/5",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/maatrubhumi-review-salman-khans-war-drama-has-a-moving-climax-but-getting-there-is-an-exhausting-battle-101796373200906.html",
+        "icon": "pics/RatingSiteLogos/hindustan-times.png"
+      },
+      {
+        "source": "NDTV",
+        "score": "2/5",
+        "url": "https://www.ndtv.com/entertainment/maatrubhumi-review-salman-khan-does-the-heavy-lifting-in-an-exhausting-war-drama-2-stars-12416923",
+        "icon": "pics/RatingSiteLogos/ndtv.ico"
+      },
+      {
+        "source": "India Today",
+        "score": "2/5",
+        "url": "https://www.indiatoday.in/movies/reviews/story/maatrubhumi-review-salman-khan-war-film-has-the-right-message-but-very-little-to-fight-for-3053669-2026-12-04",
+        "icon": "pics/RatingSiteLogos/india-today.ico"
+      },
+      {
+        "source": "The Indian Express",
+        "score": "1.5/5",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/maatrubhumi-movie-review-rating-salman-khan-chitrangada-singh-10991261/",
+        "icon": "pics/RatingSiteLogos/indian-express.png"
+      },
+      {
+        "source": "Rediff",
+        "score": "1/5",
+        "url": "https://www.rediff.com/movies/review/maatrubhumi-movie-review-salman-khans-war-drama-is-absurd/20261204.htm",
+        "icon": "pics/RatingSiteLogos/rediff.png"
+      }
+    ],
+    "cast": [
+      {
+        "actor": "Salman Khan",
+        "role": "Colonel Sandeep / Commanding Officer",
+        "description": "Indian Army officer leading his battalion at the Line of Actual Control in Galwan Valley"
+      },
+      {
+        "actor": "Chitrangda Singh",
+        "role": "Sakshi",
+        "description": "Wife of the commanding officer"
+      },
+      {
+        "actor": "Anoop Bikram Shahi",
+        "role": "Key Role",
+        "description": "Supporting role in the war drama"
+      },
+      {
+        "actor": "Zeyn Shaw",
+        "role": "Key Role",
+        "description": "Supporting role"
+      },
+      {
+        "actor": "Prashant Tamang",
+        "role": "Key Role",
+        "description": "Final film appearance"
+      },
+      {
+        "actor": "Ankur Bhatia",
+        "role": "Supporting Role",
+        "description": "Indian Army officer"
+      },
+      {
+        "actor": "Dayashankar Pandey",
+        "role": "Supporting Role",
+        "description": "Supporting role"
+      },
+      {
+        "actor": "Jason Tham",
+        "role": "Supporting Role",
+        "description": "Supporting role"
+      },
+      {
+        "actor": "Abhilash Chaudhary",
+        "role": "Supporting Role",
+        "description": "Supporting role"
+      }
+    ],
+    "videos": [
+      {
+        "title": "Main Trailer",
+        "url": "https://www.youtube.com/watch?v=fA8-gXDoAk8",
+        "youtubeId": "fA8-gXDoAk8"
+      },
+      {
+        "title": "Teaser",
+        "url": "https://www.youtube.com/watch?v=WWthtnGbxUM",
+        "youtubeId": "WWthtnGbxUM"
+      },
+      {
+        "title": "Song 1 — Maatrubhumi",
+        "url": "https://www.youtube.com/watch?v=9gpZ1VBm4Ws",
+        "youtubeId": "9gpZ1VBm4Ws"
+      }
+    ],
+    "music": [
+      {
+        "provider": "Spotify",
+        "url": "https://open.spotify.com/track/3kvTEKHAxKZLKXnMi5ev6L",
+        "icon": "pics/MusicWebsiteLogos/spotify.png",
+        "label": "Listen to Maatrubhumi on Spotify"
+      },
+      {
+        "provider": "Apple Music",
+        "url": "https://music.apple.com/jo/album/maatrubhumi-from-maatrubhumi-may-war-rest-in-peace-single/1871392584",
+        "icon": "pics/MusicWebsiteLogos/itunes.png",
+        "label": "Listen to Maatrubhumi on Apple Music"
+      },
+      {
+        "provider": "JioSaavn",
+        "url": "https://www.jiosaavn.com/album/maatrubhumi-from-maatrubhumi-may-war-rest-in-peace/uxzQuzca,qI_",
+        "icon": "pics/MusicWebsiteLogos/saavn.png",
+        "label": "Listen to Maatrubhumi on JioSaavn"
+      }
+    ],
+    "watchOnline": [],
+    "bookings": [
+      {
+        "provider": "BookMyShow",
+        "url": "https://in.bookmyshow.com/movies/maatrubhumi-may-war-rest-in-peace/et00452351",
+        "icon": "pics/BookngWebSiteLogos/book-my-show.png",
+        "label": "Book Tickets on BookMyShow",
+        "rank": 1
+      },
+      {
+        "provider": "District",
+        "url": "https://www.district.in/movies/maatrubhumi-may-war-rest-in-peace-movie-tickets-MV201390?srsltid=AY6E961m6S5YxGyYifPXV0XhCIafX175zpIMZhndw3MT_A4RvaTNAb-U",
+        "icon": "pics/BookngWebSiteLogos/district.png",
+        "label": "Book Tickets on District",
+        "rank": 2
+      },
+      {
+        "provider": "TicketNew",
+        "url": "https://ticketnew.com/movies/maatrubhumi-may-war-rest-in-peace-movie-detail-201390",
+        "icon": "pics/BookngWebSiteLogos/ticket-new.png",
+        "label": "Book Tickets on TicketNew",
+        "rank": 3
+      },
+      {
+        "provider": "Fandango",
+        "url": "https://www.fandango.com/maatrubhumi-may-war-rest-in-peace-248550/movie-overview",
+        "icon": "pics/BookngWebSiteLogos/fandango.png",
+        "label": "Book Tickets on Fandango",
+        "rank": 4
+      },
+      {
+        "provider": "Cineworld",
+        "url": "https://www.cineworld.co.uk/films/1000027191-maatrubhumi-may-war-rest-in-peace/",
+        "icon": "pics/BookngWebSiteLogos/cineworld.png",
+        "label": "Book Tickets on Cineworld",
+        "rank": 5
+      }
+    ],
+    "articles": [
+      {
+        "headline": "Maatrubhumi Review: Salman Khan's war drama has a moving climax, but getting there is an exhausting battle",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/maatrubhumi-review-salman-khans-war-drama-has-a-moving-climax-but-getting-there-is-an-exhausting-battle-101796373200906.html",
+        "author": "Hindustan Times",
+        "date": "December 4, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Maatrubhumi Movie Review & Rating: Salman Khan, Chitrangda Singh star in war drama",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/maatrubhumi-movie-review-rating-salman-khan-chitrangada-singh-10991261/",
+        "author": "The Indian Express",
+        "date": "December 4, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Maatrubhumi Review: Salman Khan war film has the right message, but very little to fight for",
+        "url": "https://www.indiatoday.in/movies/reviews/story/maatrubhumi-review-salman-khan-war-film-has-the-right-message-but-very-little-to-fight-for-3053669-2026-12-04",
+        "author": "India Today",
+        "date": "December 4, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Maatrubhumi Review: Salman Khan Does The Heavy Lifting In An Exhausting War Drama (2 Stars)",
+        "url": "https://www.ndtv.com/entertainment/maatrubhumi-review-salman-khan-does-the-heavy-lifting-in-an-exhausting-war-drama-2-stars-12416923",
+        "author": "NDTV",
+        "date": "December 4, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Maatrubhumi Review: Salman Khan Cast and Plot — Everything You Need to Know About Battle of Galwan Film",
+        "url": "https://www.news18.com/movies/bollywood/maatrubhumi-review-salman-khan-cast-and-plot-everything-you-need-to-know-about-battle-of-galwan-film-ws-l-10452062.html",
+        "author": "News18",
+        "date": "December 4, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Maatrubhumi Movie Review: Salman Khan's war drama is absurd",
+        "url": "https://www.rediff.com/movies/review/maatrubhumi-movie-review-salman-khans-war-drama-is-absurd/20261204.htm",
+        "author": "Rediff",
+        "date": "December 4, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Salman Khan's Maatrubhumi: May War Rest in Peace theatrical release update for December 4",
+        "url": "https://www.hindustantimes.com/htcity/cinema/salman-khans-maatrubhumi-may-war-rest-in-peace-not-releasing-in-theatres-anymore-on-december-4-101796307738572.html",
+        "author": "Hindustan Times",
+        "date": "December 3, 2026",
+        "section": "News"
+      },
+      {
+        "headline": "Battle of Galwan / Maatrubhumi Fifth Day Advance Booking Report",
+        "url": "https://www.sacnilk.com/quicknews/Battle_of_Galwan_2026_Fifth_Day_Advance_Booking_Report",
+        "author": "Sacnilk",
+        "date": "December 3, 2026",
+        "section": "News"
+      },
+      {
+        "headline": "Maatrubhumi Movie Release Date, Cast, Ticket Price & Advance Booking Details",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/maatrubhumi-movie-release-date-cast-ticket-price-advance-booking-10989690/",
+        "author": "The Indian Express",
+        "date": "December 3, 2026",
+        "section": "News"
+      },
+      {
+        "headline": "Salman Khan’s Maatrubhumi Records Lower Advance Booking Than Sikandar & Tiger 3, Trails Eetha",
+        "url": "https://www.idiva.com/entertainment/bollywood/salman-khan-maatrubhumi-records-lower-advance-booking-than-sikandar-tiger-3-trails-eetha/18099118",
+        "author": "iDiva",
+        "date": "December 3, 2026",
+        "section": "News"
+      },
+      {
+        "headline": "Just Rs 2.35 Crore Pre-Sales: Advance Booking For Salman Khan’s Maatrubhumi Day 1 Signals Box Office Challenge",
+        "url": "https://www.indiatoday.in/movies/bollywood/story/just-rs-235-crore-pre-sales-advance-booking-for-salman-khan-maatrubhumi-day-1-a-box-office-shock-waiting-3052838-2026-12-03",
+        "author": "India Today",
+        "date": "December 3, 2026",
+        "section": "News"
+      }
+    ],
+    "similar": [
+      {
+        "title": "Uri: The Surgical Strike",
+        "link": "UriTheSurgicalStrike.html",
+        "poster": "pics/Films/UriTheSurgicalStrike/2.jpg"
+      },
+      {
+        "title": "Kesari",
+        "link": "Kesari.html",
+        "poster": "pics/Films/Kesari/2.jpg"
+      },
+      {
+        "title": "Tiger Zinda Hai",
+        "link": "TigerZindaHai.html",
+        "poster": "pics/Films/TigerZindaHai/1.jpg"
+      },
+      {
+        "title": "Bharat",
+        "link": "Bharat.html",
+        "poster": "pics/Films/Bharat/2.jpg"
+      },
+      {
+        "title": "War",
+        "link": "War.html",
+        "poster": "pics/Films/War/2.jpg"
+      },
+      {
+        "title": "Sultan",
+        "link": "Sultan.html",
+        "poster": "pics/Films/Sultan/4.jpg"
+      }
+    ],
+    "wikipedia": "https://en.wikipedia.org/wiki/Maatrubhumi:_May_War_Rest_in_Peace",
+    "imdb": "https://www.imdb.com/title/tt27610832/",
+    "filePath": "E:/OakShow/MaatrubhumiMayWarRestinPeace.html"
+  },
+  {
     "id": "HailMaryMalayalam",
     "slug": "hail-mary-malayalam",
     "type": "movie",
