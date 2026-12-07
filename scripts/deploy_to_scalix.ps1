@@ -1,4 +1,4 @@
-param(
+﻿param(
     [string]$Target = ""
 )
 
@@ -94,7 +94,7 @@ if ($Target) {
         "MatchboxTheMovie.html",
         "HollywoodReleases2026October.html", "Releases2026October.html",
         "Hope2026.html", "StreetFighter2026.html", "TheSocialReckoning.html", "Whalefall.html", "Animals2026.html", "TitansMalayalamMovie.html", "UdtaTeer.html", "Clayface2026.html", "LoveofYourLife.html",
-        "GodzillaMinusOne.html", "GodzillaMinusZero.html", "Scene2026TamilMovie.html", "BachelorPartyDEux.html", "OMOperationMole.html", "HailMaryMalayalam.html", "MaatrubhumiMayWarRestinPeace.html", "Eetha.html", "MayanChapter1BeyondtheShadows.html"
+        "GodzillaMinusOne.html", "GodzillaMinusZero.html", "Scene2026TamilMovie.html", "BachelorPartyDEux.html", "OMOperationMole.html", "HailMaryMalayalam.html", "MaatrubhumiMayWarRestinPeace.html", "Eetha.html", "MayanChapter1BeyondtheShadows.html", "Train2026Movie.html", "TheManwiththeBag.html"
     )
     foreach ($rf in $rootHtmls) {
         if (Test-Path "$srcDir\dist\$rf") {
@@ -208,7 +208,9 @@ if ($Target) {
         @{ Src = "$srcDir\pics\Films\HailMaryMalayalam"; Dest = "$workDir\dist\pics\Films\HailMaryMalayalam" },
         @{ Src = "$srcDir\pics\Films\MaatrubhumiMayWarRestinPeace"; Dest = "$workDir\dist\pics\Films\MaatrubhumiMayWarRestinPeace" },
         @{ Src = "$srcDir\pics\Films\Eetha"; Dest = "$workDir\dist\pics\Films\Eetha" },
-        @{ Src = "$srcDir\pics\Films\MayanChapter1BeyondtheShadows"; Dest = "$workDir\dist\pics\Films\MayanChapter1BeyondtheShadows" }
+        @{ Src = "$srcDir\pics\Films\MayanChapter1BeyondtheShadows"; Dest = "$workDir\dist\pics\Films\MayanChapter1BeyondtheShadows" },
+        @{ Src = "$srcDir\pics\Films\Train2026Movie"; Dest = "$workDir\dist\pics\Films\Train2026Movie" },
+        @{ Src = "$srcDir\pics\Films\TheManwiththeBag"; Dest = "$workDir\dist\pics\Films\TheManwiththeBag" }
     )
 
     foreach ($m in $mediaDirs) {

@@ -1,5 +1,507 @@
 [
   {
+    "id": "TheManwiththeBag",
+    "slug": "the-man-with-the-bag",
+    "type": "movie",
+    "category": "Hollywood",
+    "score": 4.3,
+    "filename": "TheManwiththeBag.html",
+    "fileName": "TheManwiththeBag.html",
+    "aliases": [
+      "TheManwiththeBag",
+      "the-man-with-the-bag",
+      "ManWithTheBag"
+    ],
+    "title": "The Man with the Bag",
+    "metaTitle": "The Man with the Bag (2026) All Ratings, Reviews, Songs, Videos, Watch Online and News — OakShow",
+    "description": "Directed by Adam Shankman and starring Arnold Schwarzenegger as Santa Claus and Alan Ritchson as former thief Vance, The Man with the Bag is a holiday action-comedy streaming on Amazon Prime Video in which Santa recruits a misfit heist crew to recover his stolen magic bag before Christmas.",
+    "plot": "Directed by Adam Shankman and written by Allan Rice for Amazon MGM Studios, The Man with the Bag stars Arnold Schwarzenegger as Santa Claus, whose magical gift bag is stolen by Swizzle (Awkwafina), a rebellious, disgruntled elf.\n\nRunning out of time before Christmas Eve, Santa turns to his Naughty List and recruits Vance (Alan Ritchson), a former thief trying to turn his life around for his daughter Emma (Berkeley James). Together with Vance's ragtag crew of misfits—and featuring Liza Koshy, Kyle Mooney, Jane Krakowski, and Ken Jeong—they must pull off an unlikely holiday heist to recover the magic bag and save Christmas.",
+    "language": "English",
+    "releaseDate": "December 2, 2026",
+    "year": "2026",
+    "status": "released",
+    "genre": "Action, Comedy, Family, Holiday",
+    "duration": "1hr 52min",
+    "certificate": "PG",
+    "director": "Adam Shankman",
+    "writer": "Allan Rice",
+    "producers": "Lawrence Grey, Ben Everard, Reg Tigerman, Dan Spilo, Alan Ritchson",
+    "productionCompanies": "Amazon MGM Studios, Grey Matter Productions",
+    "cinematography": "Jonathan Sela",
+    "musicDirector": "John Debney",
+    "poster": "pics/Films/TheManwiththeBag/1.jpg",
+    "banner": "pics/Films/TheManwiththeBag/2.jpg",
+    "gallery": [
+      {
+        "src": "pics/Films/TheManwiththeBag/1.jpg",
+        "alt": "The Man with the Bag Official Poster"
+      },
+      {
+        "src": "pics/Films/TheManwiththeBag/2.jpg",
+        "alt": "The Man with the Bag Official Key Art Banner"
+      }
+    ],
+    "awards": [],
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "4.3/10",
+        "url": "https://oakshow.in/TheManwiththeBag.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-to-watch-it-at-your-own-risk.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "5.7/10",
+        "url": "https://www.imdb.com/title/tt16995302/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Rotten Tomatoes",
+        "score": "17%",
+        "url": "https://www.rottentomatoes.com/m/the_man_with_the_bag",
+        "icon": "pics/RatingSiteLogos/rotten-tomatoes-rotten.png"
+      },
+      {
+        "source": "Metacritic",
+        "score": "38%",
+        "url": "https://www.metacritic.com/movie/the-man-with-the-bag/?ftag=MCD-06-10aaa1c",
+        "icon": "pics/RatingSiteLogos/metacritic.png"
+      },
+      {
+        "source": "Common Sense Media",
+        "score": "3/5",
+        "url": "https://www.commonsensemedia.org/movie-reviews/the-man-with-the-bag",
+        "icon": "pics/RatingSiteLogos/common-sense-media.png"
+      },
+      {
+        "source": "Times of India",
+        "score": "3/5",
+        "url": "https://timesofindia.indiatimes.com/entertainment/english/the-man-with-the-bag/ottmoviereview/136401807.cms",
+        "icon": "pics/RatingSiteLogos/times-of-india.ico"
+      },
+      {
+        "source": "IGN",
+        "score": "5/10",
+        "url": "https://www.ign.com/articles/the-man-with-the-bag-review-arnold-schwarzenegger",
+        "icon": "pics/RatingSiteLogos/ign.png"
+      },
+      {
+        "source": "RogerEbert.com",
+        "score": "1/4",
+        "url": "https://www.rogerebert.com/reviews/the-man-with-the-bag-arnold-schwarzenegger-alan-ritchson-prime-video-movie-review-2026",
+        "icon": "pics/RatingSiteLogos/rogerebert.ico"
+      },
+      {
+        "source": "The Guardian",
+        "score": "2/5",
+        "url": "https://www.theguardian.com/film/2026/dec/02/amazon-the-man-with-the-bag-arnold-schwarzenegger-review",
+        "icon": "pics/RatingSiteLogos/the-guardian.png"
+      }
+    ],
+    "cast": [
+      {
+        "actor": "Arnold Schwarzenegger",
+        "role": "Santa Claus",
+        "description": "Santa Claus recruiting a crew from his Naughty List to recover his stolen magic bag"
+      },
+      {
+        "actor": "Alan Ritchson",
+        "role": "Vance",
+        "description": "Former thief enlisted by Santa to lead the holiday heist"
+      },
+      {
+        "actor": "Awkwafina",
+        "role": "Swizzle",
+        "description": "Rogue, disgruntled elf who steals Santa's magic gift bag"
+      },
+      {
+        "actor": "Berkeley James",
+        "role": "Emma",
+        "description": "Vance's daughter"
+      },
+      {
+        "actor": "Liza Koshy",
+        "role": "Supporting Role",
+        "description": "Supporting role"
+      },
+      {
+        "actor": "Kyle Mooney",
+        "role": "Supporting Role",
+        "description": "Supporting role"
+      },
+      {
+        "actor": "Jane Krakowski",
+        "role": "Supporting Role",
+        "description": "Supporting role"
+      },
+      {
+        "actor": "Ken Jeong",
+        "role": "Supporting Role",
+        "description": "Supporting role"
+      }
+    ],
+    "videos": [
+      {
+        "title": "Main Trailer",
+        "url": "https://www.youtube.com/watch?v=PEVkJHLq4rQ",
+        "youtubeId": "PEVkJHLq4rQ"
+      },
+      {
+        "title": "Teaser",
+        "url": "https://www.youtube.com/watch?v=Lyztl-xEeFM",
+        "youtubeId": "Lyztl-xEeFM"
+      }
+    ],
+    "music": [
+      {
+        "provider": "Spotify",
+        "url": "https://open.spotify.com/album/4US5gaocenSnwkrDCRepLi",
+        "icon": "pics/MusicWebsiteLogos/spotify.png",
+        "label": "Listen to The Man with the Bag on Spotify"
+      },
+      {
+        "provider": "Apple Music",
+        "url": "https://music.apple.com/au/playlist/the-man-with-the-bag-official-playlist/pl.44ff9441303e40bb96d6a1faab8af5fb",
+        "icon": "pics/MusicWebsiteLogos/itunes.png",
+        "label": "Listen to The Man with the Bag Official Playlist on Apple Music"
+      }
+    ],
+    "watchOnline": [
+      {
+        "provider": "Amazon Prime Video",
+        "platform": "Amazon Prime Video",
+        "url": "https://www.primevideo.com/detail/0KNW7EGFPTSTAD0R3T05LT9JVU",
+        "icon": "pics/WatchOnline/amazon-prime.png",
+        "label": "Watch on Prime Video",
+        "lang": "English"
+      }
+    ],
+    "bookings": [],
+    "articles": [
+      {
+        "headline": "The Man with the Bag Review: Arnold Schwarzenegger returns as Santa in holiday heist comedy",
+        "url": "https://www.ign.com/articles/the-man-with-the-bag-review-arnold-schwarzenegger",
+        "author": "IGN",
+        "date": "December 2, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "The Man with the Bag Review: All Nice, No Naughty — Arnold Schwarzenegger's Christmas Film Plays It Too Safe",
+        "url": "https://www.koimoi.com/reviews/hollywood-movie-reviews/the-man-with-the-bag-review-all-nice-no-naughty-arnold-schwarzeneggers-christmas-film-plays-it-too-safe/",
+        "author": "Koimoi",
+        "date": "December 2, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "The Man with the Bag Review: Arnold Schwarzenegger and Alan Ritchson headline Prime Video holiday caper",
+        "url": "https://www.theguardian.com/film/2026/dec/02/amazon-the-man-with-the-bag-arnold-schwarzenegger-review",
+        "author": "The Guardian",
+        "date": "December 2, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "The Man with the Bag Review: Arnold Schwarzenegger and Alan Ritchson Team Up for Amazon Holiday Action Comedy",
+        "url": "https://variety.com/2026/film/reviews/the-man-with-the-bag-review-1236963174/",
+        "author": "Variety",
+        "date": "December 2, 2026",
+        "section": "Critic Reviews"
+      }
+    ],
+    "similar": [
+      {
+        "title": "Central Intelligence",
+        "link": "CentralIntelligence.html",
+        "poster": "pics/Films/Central Intelligence/4.jpg"
+      },
+      {
+        "title": "Shazam!",
+        "link": "Shazam.html",
+        "poster": "pics/Films/Shazam/2.jpg"
+      },
+      {
+        "title": "Guardians of the Galaxy Vol. 2",
+        "link": "GuardiansoftheGalaxyVol2.html",
+        "poster": "pics/Films/Guardians%20of%20the%20Galaxy%20Vol.%202/1.jpg"
+      },
+      {
+        "title": "Deadpool 2",
+        "link": "Deadpool2.html",
+        "poster": "pics/Films/Deadpool%202/5.jpg"
+      },
+      {
+        "title": "Love of Your Life",
+        "link": "LoveofYourLife.html",
+        "poster": "pics/Films/LoveofYourLife/1.jpg"
+      }
+    ],
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Man_with_the_Bag_(film)",
+    "imdb": "https://www.imdb.com/title/tt16995302/",
+    "filePath": "E:/OakShow/TheManwiththeBag.html"
+  },
+  {
+    "id": "Train2026Movie",
+    "slug": "train-2026-movie",
+    "type": "movie",
+    "category": "Indian",
+    "score": 6,
+    "filename": "Train2026Movie.html",
+    "fileName": "Train2026Movie.html",
+    "aliases": [
+      "Train2026Movie",
+      "train-2026-movie",
+      "Train2026",
+      "TrainTamilMovie"
+    ],
+    "title": "Train (2026 Tamil Movie)",
+    "metaTitle": "Train (2026 Tamil Movie) All Ratings, Reviews, Songs, Videos, Bookings and News — OakShow",
+    "description": "Written, directed, and scored by Mysskin, Train stars Vijay Sethupathi as former CB-CID profiler Chandrababu, who is pulled into investigating a series of brutal murders aboard the Blue Mountain Express before a brake failure and armed hijacking turn the journey into a desperate fight for survival.",
+    "plot": "Written, directed, and composed by Mysskin and produced by Kalaipuli S. Thanu under V Creations, Train follows Chandrababu aka Chandra (Vijay Sethupathi), a grief-stricken former CB-CID criminal profiler traveling aboard the Blue Mountain Express from Mettupalayam to Chennai to visit his late wife's grave.\n\nWhen a series of mysterious murders breaks out among the train's 1,500+ passengers, panicked railway authorities compel Chandra to investigate. The mystery rapidly escalates into full-blown chaos when the train's brakes fail and armed mercenaries—linked to wealthy tycoon Rohit (Nassar) and a high-stakes tech chip—hijack the runaway express, forcing Chandra to outwit killers, battle hijackers in cramped coaches, and save innocent passengers.",
+    "language": "Tamil",
+    "releaseDate": "December 4, 2026",
+    "year": "2026",
+    "status": "released",
+    "genre": "Action, Crime, Mystery, Thriller",
+    "duration": "2hr 26min",
+    "certificate": "U/A 16+",
+    "director": "Mysskin",
+    "writer": "Mysskin",
+    "producers": "Kalaipuli S. Thanu",
+    "productionCompanies": "V Creations",
+    "cinematography": "Fowzia Fathima",
+    "musicDirector": "Mysskin",
+    "boxOffice": {
+      "worldwideGross": "₹7.32 crore (Opening Weekend)",
+      "openingDay": "₹1.95 crore (India Net)",
+      "indiaNet": "₹6.30 crore (3 Days)",
+      "verdict": "Running in Theatres",
+      "lastUpdated": "December 2026",
+      "source": "Wikipedia / Sacnilk"
+    },
+    "poster": "pics/Films/Train2026Movie/1.jpg",
+    "banner": "pics/Films/Train2026Movie/2.jpg",
+    "gallery": [
+      {
+        "src": "pics/Films/Train2026Movie/1.jpg",
+        "alt": "Train (2026 Tamil Movie) Official Theatrical Poster"
+      },
+      {
+        "src": "pics/Films/Train2026Movie/2.jpg",
+        "alt": "Train (2026 Tamil Movie) Official Key Art Banner"
+      }
+    ],
+    "awards": [],
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "6/10",
+        "url": "https://oakshow.in/Train2026Movie.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-safe.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "6.4/10",
+        "url": "https://www.imdb.com/title/tt27192640/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "India Today",
+        "score": "2.5/5",
+        "url": "https://www.indiatoday.in/movies/reviews/story/train-movie-review-vijay-sethupathi-mysskin-investigative-thriller-3053924-2026-12-04",
+        "icon": "pics/RatingSiteLogos/india-today.ico"
+      },
+      {
+        "source": "NDTV",
+        "score": "2.5/5",
+        "url": "https://www.ndtv.com/entertainment/train-review-vijay-sethupathis-thriller-is-letdown-by-a-cluttered-screenplay-2-5-stars-12417124",
+        "icon": "pics/RatingSiteLogos/ndtv.ico"
+      },
+      {
+        "source": "Times of India",
+        "score": "2.5/5",
+        "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movie-reviews/train/movie-review/136469722.cms",
+        "icon": "pics/RatingSiteLogos/times-of-india.ico"
+      }
+    ],
+    "cast": [
+      {
+        "actor": "Vijay Sethupathi",
+        "role": "Chandrababu (\"Chandra\")",
+        "description": "Grief-stricken former CB-CID criminal profiler drawn into a murder investigation and hijacking aboard the Blue Mountain Express"
+      },
+      {
+        "actor": "Shruti Haasan",
+        "role": "Lead Role",
+        "description": "Key character caught in the unfolding thriller"
+      },
+      {
+        "actor": "Nassar",
+        "role": "Rohit",
+        "description": "Powerful multi-millionaire tied to the high-stakes conspiracy aboard the train"
+      },
+      {
+        "actor": "Yugi Sethu",
+        "role": "Key Role",
+        "description": "Supporting role"
+      },
+      {
+        "actor": "Narain",
+        "role": "Key Role",
+        "description": "Supporting role"
+      },
+      {
+        "actor": "K. S. Ravikumar",
+        "role": "Supporting Role",
+        "description": "Supporting role"
+      },
+      {
+        "actor": "Sampath Raj",
+        "role": "Supporting Role",
+        "description": "Supporting role"
+      },
+      {
+        "actor": "Kalaiyarasan",
+        "role": "Supporting Role",
+        "description": "Supporting role"
+      },
+      {
+        "actor": "Ira Dayanand",
+        "role": "Supporting Role",
+        "description": "Supporting role"
+      },
+      {
+        "actor": "Vincent Ashokan",
+        "role": "Supporting Role",
+        "description": "Supporting role"
+      }
+    ],
+    "videos": [
+      {
+        "title": "Main Trailer",
+        "url": "https://www.youtube.com/watch?v=RpjvbsqyUUQ",
+        "youtubeId": "RpjvbsqyUUQ"
+      },
+      {
+        "title": "Sneak Peek",
+        "url": "https://www.youtube.com/watch?v=KIP_mdXqpdE",
+        "youtubeId": "KIP_mdXqpdE"
+      },
+      {
+        "title": "Teaser",
+        "url": "https://www.youtube.com/watch?v=Lx9vuPJs9Ww",
+        "youtubeId": "Lx9vuPJs9Ww"
+      }
+    ],
+    "music": [
+      {
+        "provider": "Spotify",
+        "url": "https://open.spotify.com/playlist/67fxf6oJJPkQeWP0aYiOCz",
+        "icon": "pics/MusicWebsiteLogos/spotify.png",
+        "label": "Listen to Train on Spotify"
+      },
+      {
+        "provider": "Apple Music",
+        "url": "https://music.apple.com/in/album/train-original-motion-picture-soundtrack-ep/6790419588",
+        "icon": "pics/MusicWebsiteLogos/itunes.png",
+        "label": "Listen to Train Soundtrack EP on Apple Music"
+      },
+      {
+        "provider": "JioSaavn",
+        "url": "https://www.jiosaavn.com/album/train/9c5aS9M3HUg_",
+        "icon": "pics/MusicWebsiteLogos/saavn.png",
+        "label": "Listen to Train on JioSaavn"
+      }
+    ],
+    "watchOnline": [],
+    "bookings": [
+      {
+        "provider": "BookMyShow",
+        "url": "https://in.bookmyshow.com/movies/THAL/train/ET00522201",
+        "icon": "pics/BookngWebSiteLogos/book-my-show.png",
+        "label": "Book Tickets on BookMyShow",
+        "rank": 1
+      },
+      {
+        "provider": "District",
+        "url": "https://www.district.in/movies/train-movie-tickets-MV168832?srsltid=AY6E962Xm-FabjIwrHDWaCk6p21CwwSoCFkDJGwOjjZsk1ntU8KPXolG",
+        "icon": "pics/BookngWebSiteLogos/district.png",
+        "label": "Book Tickets on District",
+        "rank": 2
+      },
+      {
+        "provider": "Fandango",
+        "url": "https://www.fandango.com/train-2026-248734/movie-overview",
+        "icon": "pics/BookngWebSiteLogos/fandango.png",
+        "label": "Book Tickets on Fandango",
+        "rank": 3
+      }
+    ],
+    "articles": [
+      {
+        "headline": "Train Movie Review: Mysskin, Vijay Sethupathi, Shruti Haasan and Nassar board an eccentric investigative ride",
+        "url": "https://www.thehindu.com/entertainment/movies/train-movie-review-mysskin-vijay-sethupathi-shruti-haasan-nasser/article71778475.ece",
+        "author": "The Hindu",
+        "date": "December 4, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Train Movie Review: Weird, chaotic, never boring",
+        "url": "https://www.newindianexpress.com/entertainment/review/2026/Dec/05/tamilreview2026dec04train-movie-review-weird-chaotic-never-boring",
+        "author": "The New Indian Express",
+        "date": "December 5, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Train Movie Review: Vijay Sethupathi anchors Mysskin's investigative thriller",
+        "url": "https://www.indiatoday.in/movies/reviews/story/train-movie-review-vijay-sethupathi-mysskin-investigative-thriller-3053924-2026-12-04",
+        "author": "India Today",
+        "date": "December 4, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Train Review: Vijay Sethupathi's Thriller Is Letdown By A Cluttered Screenplay (2.5 Stars)",
+        "url": "https://www.ndtv.com/entertainment/train-review-vijay-sethupathis-thriller-is-letdown-by-a-cluttered-screenplay-2-5-stars-12417124",
+        "author": "NDTV",
+        "date": "December 4, 2026",
+        "section": "Critic Reviews"
+      }
+    ],
+    "similar": [
+      {
+        "title": "Thupparivaalan",
+        "link": "Thupparivaalan.html",
+        "poster": "pics/Films/Thupparivaalan/1.jpg"
+      },
+      {
+        "title": "Vikram Vedha",
+        "link": "VikramVedha.html",
+        "poster": "pics/Films/VikramVedha/1.jpg"
+      },
+      {
+        "title": "Super Deluxe",
+        "link": "SuperDeluxe.html",
+        "poster": "pics/Films/SuperDeluxe/2.jpg"
+      },
+      {
+        "title": "Kaithi",
+        "link": "Kaithi.html",
+        "poster": "pics/Films/Kaithi/2.jpg"
+      },
+      {
+        "title": "Scene",
+        "link": "Scene2026TamilMovie.html",
+        "poster": "pics/Films/Scene2026TamilMovie/1.jpeg"
+      },
+      {
+        "title": "96",
+        "link": "96.html",
+        "poster": "pics/Films/96/1.jpg"
+      }
+    ],
+    "wikipedia": "https://en.wikipedia.org/wiki/Train_(2026_film)",
+    "imdb": "https://www.imdb.com/title/tt27192640/",
+    "filePath": "E:/OakShow/Train2026Movie.html"
+  },
+  {
     "id": "MayanChapter1BeyondtheShadows",
     "slug": "mayan-chapter-1-beyond-the-shadows",
     "type": "movie",
