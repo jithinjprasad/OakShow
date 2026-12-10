@@ -81,7 +81,7 @@ export default function UpcomingMoviesView({
     if (!movies || !Array.isArray(movies)) return [];
     const now = Date.now();
 
-    const priorityUpcomingIds = ['RamayanaPart1'];
+    const priorityUpcomingIds = [];
 
     return movies.filter((m) => {
       if (!m || !m.title) return false;
@@ -196,7 +196,6 @@ export default function UpcomingMoviesView({
 
       const getPriority = (item) => {
         if (!item || !item.id) return 999;
-        if (item.id === 'RamayanaPart1') return 1;
         if (item.id === 'Digger') return 2;
         return 999;
       };

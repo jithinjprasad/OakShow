@@ -1,5 +1,291 @@
 [
   {
+    "id": "MakkalKaavalan",
+    "slug": "makkal-kaavalan",
+    "type": "movie",
+    "category": "Indian",
+    "score": 8,
+    "filename": "MakkalKaavalan.html",
+    "fileName": "MakkalKaavalan.html",
+    "aliases": [
+      "MakkalKaavalan",
+      "makkal-kaavalan",
+      "MakkalKaavalan2026"
+    ],
+    "title": "Makkal Kaavalan",
+    "metaTitle": "Makkal Kaavalan (2026) All Ratings, Reviews, Songs, Videos, Bookings and News — OakShow",
+    "description": "Written and directed by debutant Santhosh Kumar and co-produced by Pa. Ranjith's Neelam Studios and Birla Studios, Makkal Kaavalan stars K. Manikandan as trainee sub-inspector S. Ambethkar, who confronts entrenched caste prejudice and political backlash while upholding the law in rural Tamil Nadu.",
+    "plot": "Written and directed by debutant Santhosh Kumar and produced by Birla Studios and Pa. Ranjith's Neelam Studios, Makkal Kaavalan (transl. People's Protector) stars K. Manikandan as S. Ambethkar, an earnest trainee sub-inspector posted to Sethanur in Virudhunagar, a region torn by longstanding caste tensions over a disputed hilltop temple.\n\nConfronting bias both from dominant-caste villagers and within his own police department because of his name and identity, Ambethkar tries to do his duty by the book. When a tense peace meeting erupts into a full-scale riot and he orders a lathi-charge to restore order, local political forces and dominant groups unite against him—forcing him to stand tall for justice, dignity, and the uniform he wears.",
+    "language": "Tamil",
+    "releaseDate": "December 4, 2026",
+    "year": "2026",
+    "status": "released",
+    "genre": "Social Drama, Crime, Action",
+    "duration": "2hr 26min",
+    "certificate": "U/A 16+",
+    "director": "Santhosh Kumar",
+    "writer": "Santhosh Kumar",
+    "producers": "Ananya Birla, Aditi Anand, Priti Shahani, Pa. Ranjith",
+    "productionCompanies": "Birla Studios, Neelam Studios",
+    "cinematography": "Pratheepan Selvaratnam",
+    "editor": "Arul Moses",
+    "musicDirector": "Nivas K. Prasanna",
+    "boxOffice": {
+      "indiaNet": "₹8.40 crore (7 Days)",
+      "indiaGross": "₹9.67 crore (7 Days)",
+      "openingDay": "₹0.90 crore (India Net)",
+      "verdict": "Running in Theatres",
+      "lastUpdated": "December 2026",
+      "source": "Wikipedia / Sacnilk"
+    },
+    "poster": "pics/Films/MakkalKaavalan/1.jpg",
+    "banner": "pics/Films/MakkalKaavalan/2.jpg",
+    "gallery": [
+      {
+        "src": "pics/Films/MakkalKaavalan/1.jpg",
+        "alt": "Makkal Kaavalan Official Theatrical Poster"
+      },
+      {
+        "src": "pics/Films/MakkalKaavalan/2.jpg",
+        "alt": "Makkal Kaavalan Official Key Art Banner"
+      }
+    ],
+    "awards": [],
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "8/10",
+        "url": "https://oakshow.in/MakkalKaavalan.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "9/10",
+        "url": "https://www.imdb.com/title/tt43748976/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "NDTV",
+        "score": "3.5/5",
+        "url": "https://www.ndtv.com/entertainment/makkal-kaavalan-review-manikandans-film-makes-its-point-without-naming-its-protagonist-ambedkar-3-5-stars-12428040/amp/1",
+        "icon": "pics/RatingSiteLogos/ndtv.ico"
+      },
+      {
+        "source": "Times of India",
+        "score": "3.5/5",
+        "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movie-reviews/makkal-kaavalan/movie-review/136484374.cms",
+        "icon": "pics/RatingSiteLogos/times-of-india.ico"
+      },
+      {
+        "source": "India Today",
+        "score": "3/5",
+        "url": "https://www.indiatoday.in/movies/reviews/story/makkal-kaavalan-review-manikandan-santhosh-kumar-caste-cop-drama-makes-a-point-misses-punch-3054140-2026-12-04",
+        "icon": "pics/RatingSiteLogos/india-today.ico"
+      }
+    ],
+    "cast": [
+      {
+        "actor": "K. Manikandan",
+        "role": "S. Ambethkar",
+        "description": "Trainee sub-inspector standing up to entrenched caste prejudice and political retaliation in rural Tamil Nadu"
+      },
+      {
+        "actor": "Divya Sripada",
+        "role": "Lead Role",
+        "description": "Key dramatic role alongside Manikandan"
+      },
+      {
+        "actor": "Vagai Chandrasekar",
+        "role": "Supporting Role",
+        "description": "Key supporting role"
+      },
+      {
+        "actor": "Sabumon Abdusamad",
+        "role": "Supporting Role",
+        "description": "Supporting role"
+      },
+      {
+        "actor": "Unnimaya Prasad",
+        "role": "Supporting Role",
+        "description": "Supporting role"
+      },
+      {
+        "actor": "Jensan Diwakar",
+        "role": "Supporting Role",
+        "description": "Supporting role"
+      },
+      {
+        "actor": "A. Venkatesh",
+        "role": "Supporting Role",
+        "description": "Supporting role"
+      },
+      {
+        "actor": "R. K. Vijaimurugan",
+        "role": "Supporting Role",
+        "description": "Supporting role"
+      },
+      {
+        "actor": "Shanmugam Muthusamy",
+        "role": "Supporting Role",
+        "description": "Supporting role"
+      },
+      {
+        "actor": "Lallu",
+        "role": "Supporting Role",
+        "description": "Supporting role"
+      }
+    ],
+    "videos": [
+      {
+        "title": "Main Trailer",
+        "url": "https://www.youtube.com/watch?v=_kmYit57O_4",
+        "youtubeId": "_kmYit57O_4"
+      },
+      {
+        "title": "Teaser / Trailer 2",
+        "url": "https://www.youtube.com/watch?v=XXK_CYFA870",
+        "youtubeId": "XXK_CYFA870"
+      }
+    ],
+    "music": [
+      {
+        "provider": "Spotify",
+        "url": "https://open.spotify.com/album/4AzDoZn0NlIHqXgZ3NO5Qf",
+        "icon": "pics/MusicWebsiteLogos/spotify.png",
+        "label": "Listen to Makkal Kaavalan on Spotify"
+      },
+      {
+        "provider": "Apple Music",
+        "url": "https://music.apple.com/in/album/rise-of-a-guardian-from-makkal-kaavalan-single/6817872419?l=ta",
+        "icon": "pics/MusicWebsiteLogos/itunes.png",
+        "label": "Listen to Rise of a Guardian on Apple Music"
+      },
+      {
+        "provider": "JioSaavn",
+        "url": "https://www.jiosaavn.com/album/makkal-kaavalan-original-motion-picture-soundtrack/y9hiGoBNs-Q_",
+        "icon": "pics/MusicWebsiteLogos/saavn.png",
+        "label": "Listen to Makkal Kaavalan Soundtrack on JioSaavn"
+      }
+    ],
+    "watchOnline": [],
+    "bookings": [
+      {
+        "provider": "BookMyShow",
+        "url": "https://in.bookmyshow.com/movies/kozhikode/makkal-kaavalan/ET00519986",
+        "icon": "pics/BookngWebSiteLogos/book-my-show.png",
+        "label": "Book Tickets on BookMyShow",
+        "rank": 1
+      },
+      {
+        "provider": "District",
+        "url": "https://www.district.in/movies/makkal-kaavalan-movie-tickets-MV235146?srsltid=AY6E960aEmmg03YR2p17GEYKGpPhxnxMm3Fi8GDq41fEXkILK29A04Np",
+        "icon": "pics/BookngWebSiteLogos/district.png",
+        "label": "Book Tickets on District",
+        "rank": 2
+      },
+      {
+        "provider": "TicketNew",
+        "url": "https://ticketnew.com/movies/makkal-kaavalan-movie-detail-235146",
+        "icon": "pics/BookngWebSiteLogos/ticket-new.png",
+        "label": "Book Tickets on TicketNew",
+        "rank": 3
+      },
+      {
+        "provider": "Fandango",
+        "url": "https://www.fandango.com/makkal-kaavalan-248732/movie-overview",
+        "icon": "pics/BookngWebSiteLogos/fandango.png",
+        "label": "Book Tickets on Fandango",
+        "rank": 4
+      },
+      {
+        "provider": "Cineworld",
+        "url": "https://www.cineworld.co.uk/films/1000050550-makkal-kaavalan/",
+        "icon": "pics/BookngWebSiteLogos/cineworld.png",
+        "label": "Book Tickets on Cineworld",
+        "rank": 5
+      }
+    ],
+    "articles": [
+      {
+        "headline": "Makkal Kaavalan Review: Manikandan's Film Makes Its Point Without Naming Its Protagonist Ambedkar (3.5 Stars)",
+        "url": "https://www.ndtv.com/entertainment/makkal-kaavalan-review-manikandans-film-makes-its-point-without-naming-its-protagonist-ambedkar-3-5-stars-12428040/amp/1",
+        "author": "NDTV",
+        "date": "December 5, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Makkal Kaavalan Movie Review: Manikandan powers Santhosh Kumar and Pa. Ranjith's hard-hitting social drama",
+        "url": "https://www.thehindu.com/entertainment/movies/makkal-kaavalan-movie-review-manikandan-pa-ranjith-neelam-productions-santhosh-kumar-nivas-prasanna/article71777554.ece",
+        "author": "The Hindu",
+        "date": "December 4, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Makkal Kaavalan Movie Review: A biting take on a system that refuses to let people be",
+        "url": "https://www.newindianexpress.com/entertainment/review/2026/Dec/05/tamilreview2026dec04makkal-kaavalan-movie-review-a-biting-take-on-a-system-that-refuses-to-let-people-be",
+        "author": "The New Indian Express",
+        "date": "December 5, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "Makkal Kaavalan Review: Manikandan and Santhosh Kumar caste cop drama makes a point, misses punch",
+        "url": "https://www.indiatoday.in/movies/reviews/story/makkal-kaavalan-review-manikandan-santhosh-kumar-caste-cop-drama-makes-a-point-misses-punch-3054140-2026-12-04",
+        "author": "India Today",
+        "date": "December 4, 2026",
+        "section": "Critic Reviews"
+      },
+      {
+        "headline": "CBFC repeals decision to modify Ambedkar name in Makkal Kaavalan; director thanks audience as Manikandan's cop is back to being called Ambethkar",
+        "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/cbfc-repeals-decision-to-modify-ambedkar-name-in-makkal-kaavalan-director-thanks-audience-as-manikandan-cop-back-to-being-called-ambethkar-101796823490181.html",
+        "author": "Hindustan Times",
+        "date": "December 10, 2026",
+        "section": "News"
+      },
+      {
+        "headline": "Makkal Kaavalan Uncut Version Under Review Amid CBFC Ambedkar Name Row Ultimatum",
+        "url": "https://www.indiatoday.in/movies/regional-cinema/story/makkal-kaavalan-uncut-version-under-review-cbfc-ambedkar-name-row-ultimatum-manikandan-divya-sripada-3058360-2026-12-10",
+        "author": "India Today",
+        "date": "December 10, 2026",
+        "section": "News"
+      }
+    ],
+    "similar": [
+      {
+        "title": "Kaala",
+        "link": "Kaala.html",
+        "poster": "pics/Films/Kaala/1.jpg"
+      },
+      {
+        "title": "Vada Chennai",
+        "link": "VadaChennai.html",
+        "poster": "pics/Films/VadaChennai/1.jpg"
+      },
+      {
+        "title": "Train (2026 Tamil Movie)",
+        "link": "Train2026Movie.html",
+        "poster": "pics/Films/Train2026Movie/1.jpg"
+      },
+      {
+        "title": "Kaithi",
+        "link": "Kaithi.html",
+        "poster": "pics/Films/Kaithi/2.jpg"
+      },
+      {
+        "title": "Super Deluxe",
+        "link": "SuperDeluxe.html",
+        "poster": "pics/Films/SuperDeluxe/2.jpg"
+      },
+      {
+        "title": "Scene",
+        "link": "Scene2026TamilMovie.html",
+        "poster": "pics/Films/Scene2026TamilMovie/1.jpeg"
+      }
+    ],
+    "wikipedia": "https://en.wikipedia.org/wiki/Makkal_Kaavalan",
+    "imdb": "https://www.imdb.com/title/tt43748976/",
+    "filePath": "E:/OakShow/MakkalKaavalan.html"
+  },
+  {
     "id": "TheManwiththeBag",
     "slug": "the-man-with-the-bag",
     "type": "movie",
