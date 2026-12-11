@@ -1,5 +1,243 @@
 [
   {
+    "id": "King2026Film",
+    "slug": "king-2026-film",
+    "type": "movie",
+    "category": "Indian",
+    "filename": "King2026Film.html",
+    "fileName": "King2026Film.html",
+    "aliases": [
+      "King2026Film",
+      "king-2026-film",
+      "King2026",
+      "SRKKing"
+    ],
+    "title": "King",
+    "metaTitle": "King (2026) Upcoming Movie — Release Date, Cast, Trailer, Songs, Bookings and News — OakShow",
+    "description": "Directed by Siddharth Anand and produced by Red Chillies Entertainment and Marflix Pictures, King is an upcoming Hindi-language action thriller starring Shah Rukh Khan alongside Suhana Khan in her theatrical debut, Abhishek Bachchan, Deepika Padukone, Anil Kapoor, Rani Mukerji, Jackie Shroff, and Jaideep Ahlawat.",
+    "plot": "Directed by Siddharth Anand and co-written by Siddharth Anand, Sujoy Ghosh, Sagar Pandya, and Suresh Nair, King is a high-octane Hindi action thriller produced by Gauri Khan and Mamta Anand under Red Chillies Entertainment and Marflix Pictures.\n\nHeadlined by Shah Rukh Khan in a grey-shaded, intense avatar alongside Suhana Khan (making her big-screen theatrical debut) and Abhishek Bachchan as the primary antagonist, the mega-budget ensemble thriller also features Deepika Padukone, Anil Kapoor, Rani Mukerji, Jackie Shroff, Jaideep Ahlawat, Arshad Warsi, Raghav Juyal, and Abhay Verma, with music composed by Sachin–Jigar. Scheduled for worldwide theatrical release on December 24, 2026.",
+    "language": "Hindi",
+    "releaseDate": "December 24, 2026",
+    "year": "2026",
+    "status": "upcoming",
+    "genre": "Action, Thriller, Crime, Drama",
+    "duration": "3hr 17min",
+    "director": "Siddharth Anand",
+    "writer": "Siddharth Anand, Sujoy Ghosh, Sagar Pandya, Suresh Nair",
+    "producers": "Gauri Khan, Mamta Anand",
+    "productionCompanies": "Red Chillies Entertainment, Marflix Pictures",
+    "musicDirector": "Sachin–Jigar",
+    "budget": "₹350–450 crore",
+    "poster": "pics/Films/King2026Film/1.jpg",
+    "banner": "pics/Films/King2026Film/2.jpg",
+    "gallery": [
+      {
+        "src": "pics/Films/King2026Film/1.jpg",
+        "alt": "King (2026) Official Theatrical Poster"
+      },
+      {
+        "src": "pics/Films/King2026Film/2.jpg",
+        "alt": "King (2026) Official Key Art Banner"
+      },
+      {
+        "src": "pics/Films/King2026Film/3.jpg",
+        "alt": "King (2026) First Look Still"
+      }
+    ],
+    "awards": [],
+    "ratings": [],
+    "cast": [
+      {
+        "actor": "Shah Rukh Khan",
+        "role": "Lead Role (\"King\")",
+        "description": "Protagonist in an intense, grey-shaded action thriller avatar"
+      },
+      {
+        "actor": "Suhana Khan",
+        "role": "Lead Role",
+        "description": "Big-screen theatrical debut alongside Shah Rukh Khan"
+      },
+      {
+        "actor": "Abhishek Bachchan",
+        "role": "Main Antagonist",
+        "description": "Formidable primary antagonist"
+      },
+      {
+        "actor": "Deepika Padukone",
+        "role": "Key Role",
+        "description": "Pivotal role in the action thriller"
+      },
+      {
+        "actor": "Anil Kapoor",
+        "role": "Key Role",
+        "description": "Key ensemble role"
+      },
+      {
+        "actor": "Rani Mukerji",
+        "role": "Key Role",
+        "description": "Key ensemble role"
+      },
+      {
+        "actor": "Jackie Shroff",
+        "role": "Supporting Role",
+        "description": "Supporting role"
+      },
+      {
+        "actor": "Jaideep Ahlawat",
+        "role": "Supporting Role",
+        "description": "Supporting role"
+      },
+      {
+        "actor": "Arshad Warsi",
+        "role": "Supporting Role",
+        "description": "Supporting role"
+      },
+      {
+        "actor": "Raghav Juyal",
+        "role": "Supporting Role",
+        "description": "Supporting role"
+      },
+      {
+        "actor": "Abhay Verma",
+        "role": "Supporting Role",
+        "description": "Supporting role"
+      }
+    ],
+    "videos": [
+      {
+        "title": "Title Reveal",
+        "url": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
+        "youtubeId": "Uu2QK9Z9X5E"
+      },
+      {
+        "title": "Date Announcement",
+        "url": "https://www.youtube.com/watch?v=M3mfut2RdHk",
+        "youtubeId": "M3mfut2RdHk"
+      },
+      {
+        "title": "Song — They Call Him King (King Theme)",
+        "url": "https://www.youtube.com/watch?v=BPZkZpGMpXA",
+        "youtubeId": "BPZkZpGMpXA"
+      }
+    ],
+    "music": [
+      {
+        "provider": "Spotify",
+        "url": "https://open.spotify.com/album/516SBH6EgHKtQmkcbcMZBX",
+        "icon": "pics/MusicWebsiteLogos/spotify.png",
+        "label": "Listen to King on Spotify"
+      },
+      {
+        "provider": "Apple Music",
+        "url": "https://music.apple.com/in/song/they-call-him-king-king-theme-from-king/1852988103",
+        "icon": "pics/MusicWebsiteLogos/itunes.png",
+        "label": "Listen to They Call Him King on Apple Music"
+      },
+      {
+        "provider": "JioSaavn",
+        "url": "https://www.jiosaavn.com/album/they-call-him-king-king-theme-from-king/6Kh1lKLCDns_",
+        "icon": "pics/MusicWebsiteLogos/saavn.png",
+        "label": "Listen to They Call Him King on JioSaavn"
+      }
+    ],
+    "watchOnline": [],
+    "bookings": [
+      {
+        "provider": "BookMyShow",
+        "url": "https://in.bookmyshow.com/movies/king/ET00455480",
+        "icon": "pics/BookngWebSiteLogos/book-my-show.png",
+        "label": "Book Tickets on BookMyShow",
+        "rank": 1
+      },
+      {
+        "provider": "District",
+        "url": "https://www.district.in/movies/king-movie-tickets-in-pen-MV208857?srsltid=AY6E960Tp5jx4qWGGhJUTGoLw-i5kiOwImHQRKUTEbyS0VUeAAdL0mk2",
+        "icon": "pics/BookngWebSiteLogos/district.png",
+        "label": "Book Tickets on District",
+        "rank": 2
+      },
+      {
+        "provider": "Fandango",
+        "url": "https://www.fandango.com/king-2026-248678/movie-overview",
+        "icon": "pics/BookngWebSiteLogos/fandango.png",
+        "label": "Book Tickets on Fandango",
+        "rank": 3
+      },
+      {
+        "provider": "ODEON",
+        "url": "https://www.odeon.co.uk/films/king/HO00009925/",
+        "icon": "pics/BookngWebSiteLogos/odeon.png",
+        "label": "Book Tickets on ODEON",
+        "rank": 4
+      },
+      {
+        "provider": "Cineworld",
+        "url": "https://www.cineworld.co.uk/films/1000039097-king/",
+        "icon": "pics/BookngWebSiteLogos/cineworld.png",
+        "label": "Book Tickets on Cineworld",
+        "rank": 5
+      }
+    ],
+    "articles": [
+      {
+        "headline": "The Rs. 1,000 Crore Question: Does King Need To Be Extraordinary Or Is Shah Rukh Khan's Stardom Enough?",
+        "url": "https://www.bollywoodhungama.com/news/features/the-rs-1000-crore-question-does-king-need-to-be-extraordinary-or-is-shah-rukh-khans-stardom-enough/",
+        "author": "Bollywood Hungama",
+        "date": "December 2026",
+        "section": "News"
+      },
+      {
+        "headline": "King Exclusive: Shah Rukh Khan & Suhana Khan's Film Trailer To Drop On December 14; Runtime To Be Nearly 4 Minutes",
+        "url": "https://www.pinkvilla.com/entertainment/exclusives/king-exclusive-shah-rukh-khan-suhana-khans-film-trailer-to-drop-on-december-14-runtime-to-be-nearly-4-minutes-1406882",
+        "author": "Pinkvilla",
+        "date": "December 2026",
+        "section": "News"
+      },
+      {
+        "headline": "Shah Rukh Khan's King Completes Censor Screening With 3 Hours 17 Minutes Runtime; Film Compared To Don And Baazigar",
+        "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shah-rukh-khans-king-completes-censor-screening-with-3-hours-17-minutes-runtime-film-compared-to-don-and-baazigar/articleshow/136611190.cms",
+        "author": "The Times of India",
+        "date": "December 2026",
+        "section": "News"
+      }
+    ],
+    "similar": [
+      {
+        "title": "War",
+        "link": "War.html",
+        "poster": "pics/Films/War/2.jpg"
+      },
+      {
+        "title": "Raees",
+        "link": "Raees.html",
+        "poster": "pics/Films/Raees/1.jpg"
+      },
+      {
+        "title": "Tiger Zinda Hai",
+        "link": "TigerZindaHai.html",
+        "poster": "pics/Films/TigerZindaHai/1.jpg"
+      },
+      {
+        "title": "Saaho",
+        "link": "Saaho.html",
+        "poster": "pics/Films/Saaho/2.jpg"
+      },
+      {
+        "title": "Baaghi 2",
+        "link": "Baaghi2.html",
+        "poster": "pics/Films/Baaghi2/1.jpg"
+      },
+      {
+        "title": "Uri: The Surgical Strike",
+        "link": "UriTheSurgicalStrike.html",
+        "poster": "pics/Films/UriTheSurgicalStrike/2.jpg"
+      }
+    ],
+    "wikipedia": "https://en.wikipedia.org/wiki/King_(2026_film)",
+    "imdb": "https://www.imdb.com/title/tt28228084/",
+    "filePath": "E:/OakShow/King2026Film.html"
+  },
+  {
     "id": "MakkalKaavalan",
     "slug": "makkal-kaavalan",
     "type": "movie",

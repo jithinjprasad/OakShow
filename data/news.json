@@ -1,5 +1,35 @@
 [
   {
+    "id": "king-2026-news-3",
+    "movieId": "King2026Film",
+    "movieTitle": "King",
+    "title": "Shah Rukh Khan's King Completes Censor Screening With 3 Hours 17 Minutes Runtime; Film Compared To Don And Baazigar",
+    "source": "The Times of India",
+    "date": "December 2026",
+    "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shah-rukh-khans-king-completes-censor-screening-with-3-hours-17-minutes-runtime-film-compared-to-don-and-baazigar/articleshow/136611190.cms",
+    "category": "Bollywood"
+  },
+  {
+    "id": "king-2026-news-2",
+    "movieId": "King2026Film",
+    "movieTitle": "King",
+    "title": "King Exclusive: Shah Rukh Khan & Suhana Khan's Film Trailer To Drop On December 14; Runtime To Be Nearly 4 Minutes",
+    "source": "Pinkvilla",
+    "date": "December 2026",
+    "url": "https://www.pinkvilla.com/entertainment/exclusives/king-exclusive-shah-rukh-khan-suhana-khans-film-trailer-to-drop-on-december-14-runtime-to-be-nearly-4-minutes-1406882",
+    "category": "Bollywood"
+  },
+  {
+    "id": "king-2026-news-1",
+    "movieId": "King2026Film",
+    "movieTitle": "King",
+    "title": "The Rs. 1,000 Crore Question: Does King Need To Be Extraordinary Or Is Shah Rukh Khan's Stardom Enough?",
+    "source": "Bollywood Hungama",
+    "date": "December 2026",
+    "url": "https://www.bollywoodhungama.com/news/features/the-rs-1000-crore-question-does-king-need-to-be-extraordinary-or-is-shah-rukh-khans-stardom-enough/",
+    "category": "Bollywood"
+  },
+  {
     "id": "makkal-kaavalan-news-2",
     "movieId": "MakkalKaavalan",
     "movieTitle": "Makkal Kaavalan",
