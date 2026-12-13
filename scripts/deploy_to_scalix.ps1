@@ -94,7 +94,7 @@ if ($Target) {
         "MatchboxTheMovie.html",
         "HollywoodReleases2026October.html", "Releases2026October.html",
         "Hope2026.html", "StreetFighter2026.html", "TheSocialReckoning.html", "Whalefall.html", "Animals2026.html", "TitansMalayalamMovie.html", "UdtaTeer.html", "Clayface2026.html", "LoveofYourLife.html",
-        "GodzillaMinusOne.html", "GodzillaMinusZero.html", "Scene2026TamilMovie.html", "BachelorPartyDEux.html", "OMOperationMole.html", "HailMaryMalayalam.html", "MaatrubhumiMayWarRestinPeace.html", "Eetha.html", "MayanChapter1BeyondtheShadows.html", "Train2026Movie.html", "TheManwiththeBag.html", "MakkalKaavalan.html", "King2026Film.html"
+        "GodzillaMinusOne.html", "GodzillaMinusZero.html", "Scene2026TamilMovie.html", "BachelorPartyDEux.html", "OMOperationMole.html", "HailMaryMalayalam.html", "MaatrubhumiMayWarRestinPeace.html", "Eetha.html", "MayanChapter1BeyondtheShadows.html", "Train2026Movie.html", "TheManwiththeBag.html", "MakkalKaavalan.html", "King2026Film.html", "Bouma.html", "Aaram2026Film.html", "DunePartOne.html", "DunePartTwo.html", "DunePartThree.html", "AvengersDoomsday.html"
     )
     foreach ($rf in $rootHtmls) {
         if (Test-Path "$srcDir\dist\$rf") {
@@ -212,7 +212,13 @@ if ($Target) {
         @{ Src = "$srcDir\pics\Films\Train2026Movie"; Dest = "$workDir\dist\pics\Films\Train2026Movie" },
         @{ Src = "$srcDir\pics\Films\TheManwiththeBag"; Dest = "$workDir\dist\pics\Films\TheManwiththeBag" },
         @{ Src = "$srcDir\pics\Films\MakkalKaavalan"; Dest = "$workDir\dist\pics\Films\MakkalKaavalan" },
-        @{ Src = "$srcDir\pics\Films\King2026Film"; Dest = "$workDir\dist\pics\Films\King2026Film" }
+        @{ Src = "$srcDir\pics\Films\King2026Film"; Dest = "$workDir\dist\pics\Films\King2026Film" },
+        @{ Src = "$srcDir\pics\Films\Bouma"; Dest = "$workDir\dist\pics\Films\Bouma" },
+        @{ Src = "$srcDir\pics\Films\Aaram2026Film"; Dest = "$workDir\dist\pics\Films\Aaram2026Film" },
+        @{ Src = "$srcDir\pics\Films\DunePartOne"; Dest = "$workDir\dist\pics\Films\DunePartOne" },
+        @{ Src = "$srcDir\pics\Films\DunePartTwo"; Dest = "$workDir\dist\pics\Films\DunePartTwo" },
+        @{ Src = "$srcDir\pics\Films\DunePartThree"; Dest = "$workDir\dist\pics\Films\DunePartThree" },
+        @{ Src = "$srcDir\pics\Films\AvengersDoomsday"; Dest = "$workDir\dist\pics\Films\AvengersDoomsday" }
     )
 
     foreach ($m in $mediaDirs) {

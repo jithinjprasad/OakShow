@@ -1,5 +1,105 @@
 [
   {
+    "id": "avengers-doomsday-news-8",
+    "movieId": "AvengersDoomsday",
+    "movieTitle": "Avengers: Doomsday",
+    "title": "Avengers: Doomsday Day 1 Advance Bookings Surge to Over Rs 80 Crore in Pre-Sales",
+    "source": "NDTV Profit",
+    "date": "December 13, 2026",
+    "url": "https://www.ndtvprofit.com/entertainment/avengers-doomsday-day-1-advance-bookings-marvel-tentpole-surges-to-over-rs-80-crore-in-pre-sales-12457519",
+    "category": "Hollywood"
+  },
+  {
+    "id": "avengers-doomsday-news-7",
+    "movieId": "AvengersDoomsday",
+    "movieTitle": "Avengers: Doomsday",
+    "title": "Avengers: Doomsday Advance Booking: Marvel Film Crosses Rs 190 Crore in India Pre-Sales",
+    "source": "The Indian Express",
+    "date": "December 13, 2026",
+    "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-advance-booking-marvel-film-crosses-rs-190-crore-in-india-pre-sales-11003966/",
+    "category": "Hollywood"
+  },
+  {
+    "id": "avengers-doomsday-news-6",
+    "movieId": "AvengersDoomsday",
+    "movieTitle": "Avengers: Doomsday",
+    "title": "Avengers: Doomsday China Box Office Beats F9 to Register 2nd Highest Pre-Sales for a Hollywood Film Post-COVID",
+    "source": "Koimoi",
+    "date": "December 13, 2026",
+    "url": "https://www.koimoi.com/box-office/avengers-doomsday-china-box-office-beats-f9-to-register-2nd-highest-pre-sales-for-a-hollywood-film-post-covid-2/",
+    "category": "Hollywood"
+  },
+  {
+    "id": "avengers-doomsday-news-5",
+    "movieId": "AvengersDoomsday",
+    "movieTitle": "Avengers: Doomsday",
+    "title": "Avengers: Doomsday Fever Rises as Robert Downey Jr.'s 100-Foot Doctor Doom Cutout Towers Over Hyderabad",
+    "source": "India Today",
+    "date": "December 13, 2026",
+    "url": "https://www.indiatoday.in/movies/hollywood/story/avengers-doomsday-fever-rises-as-robert-downey-jr-100-foot-doctor-doom-cutout-towers-over-hyderabad-3060368-2026-12-13",
+    "category": "Hollywood"
+  },
+  {
+    "id": "avengers-doomsday-news-4",
+    "movieId": "AvengersDoomsday",
+    "movieTitle": "Avengers: Doomsday",
+    "title": "Russo Brothers Urge Fans to Protect 'Avengers: Doomsday' Spoilers Ahead of Global Launch",
+    "source": "The Guardian",
+    "date": "December 11, 2026",
+    "url": "https://www.theguardian.com/film/2026/dec/11/avengers-doomsday-spoilers-russo-brothers",
+    "category": "Hollywood"
+  },
+  {
+    "id": "avengers-doomsday-news-3",
+    "movieId": "AvengersDoomsday",
+    "movieTitle": "Avengers: Doomsday",
+    "title": "Watch the Avengers: Doomsday World Premiere Live",
+    "source": "Marvel.com",
+    "date": "December 2026",
+    "url": "https://www.marvel.com/articles/movies/avengers-doomsday-world-premiere-live",
+    "category": "Hollywood"
+  },
+  {
+    "id": "avengers-doomsday-news-2",
+    "movieId": "AvengersDoomsday",
+    "movieTitle": "Avengers: Doomsday",
+    "title": "Xbox Unveils Special Edition 'Avengers: Doomsday' Doombox Controller",
+    "source": "Xbox Wire",
+    "date": "December 10, 2026",
+    "url": "https://news.xbox.com/en-us/2026/12/10/xbox-avengers-doomsday-doombox-controller/",
+    "category": "Hollywood"
+  },
+  {
+    "id": "avengers-doomsday-news-1",
+    "movieId": "AvengersDoomsday",
+    "movieTitle": "Avengers: Doomsday",
+    "title": "Ian McKellen & Channing Tatum Talk Returning for 'Avengers: Doomsday'",
+    "source": "Variety",
+    "date": "December 2026",
+    "url": "https://variety.com/2026/film/news/ian-mckellen-channing-tatum-avengers-doomsday-1236972435/",
+    "category": "Hollywood"
+  },
+  {
+    "id": "dune-part-three-news-2",
+    "movieId": "DunePartThree",
+    "movieTitle": "Dune: Part Three",
+    "title": "Denis Villeneuve Opens Up About Dune: Part Three Deleted Scenes",
+    "source": "Collider",
+    "date": "December 2026",
+    "url": "https://collider.com/denis-villeneuve-dune-part-3-deleted-scenes/",
+    "category": "Hollywood"
+  },
+  {
+    "id": "dune-part-three-news-1",
+    "movieId": "DunePartThree",
+    "movieTitle": "Dune: Part Three",
+    "title": "Dune: Part Three Reviews & First Reactions to Denis Villeneuve's Trilogy Finale",
+    "source": "The Independent",
+    "date": "December 2026",
+    "url": "https://www.independent.co.uk/arts-entertainment/films/news/dune-part-3-reviews-reactions-denis-villeneuve-b3100833.html",
+    "category": "Hollywood"
+  },
+  {
     "id": "king-2026-news-3",
     "movieId": "King2026Film",
     "movieTitle": "King",
