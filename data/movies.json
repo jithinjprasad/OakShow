@@ -332,7 +332,6 @@
     "slug": "dune-part-three",
     "type": "movie",
     "category": "Hollywood",
-    "score": 8.1,
     "filename": "DunePartThree.html",
     "fileName": "DunePartThree.html",
     "aliases": [
@@ -374,12 +373,6 @@
     ],
     "awards": [],
     "ratings": [
-      {
-        "source": "OakShow",
-        "score": "8.1/10",
-        "url": "https://oakshow.in/DunePartThree.html",
-        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png"
-      },
       {
         "source": "Rotten Tomatoes",
         "score": "78%",
