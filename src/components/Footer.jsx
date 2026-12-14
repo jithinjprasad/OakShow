@@ -177,6 +177,18 @@ export default function Footer({ onSelectCategory, stats }) {
                 <span>Jithin J Prasad</span>
                 <ExternalLink size={12} className="inline-icon ms-1" />
               </a>
+              <span className="footer-bullet">•</span>
+              <span>Hosted in</span>
+              <a 
+                href="https://scalix.world/" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="footer-creator-link"
+                title="Hosted in Scalix (scalix.world)"
+              >
+                <span>Scalix</span>
+                <ExternalLink size={12} className="inline-icon ms-1" />
+              </a>
             </p>
           </div>
           
@@ -377,7 +389,8 @@ export default function Footer({ onSelectCategory, stats }) {
           margin: 0;
           display: flex;
           align-items: center;
-          gap: 4px;
+          flex-wrap: wrap;
+          gap: 6px;
         }
         .footer-creator-link {
           color: var(--accent-primary);
