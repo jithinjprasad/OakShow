@@ -1,5 +1,302 @@
 [
   {
+    "id": "Aadu3",
+    "slug": "Aadu3",
+    "type": "movie",
+    "category": "Indian",
+    "score": 6,
+    "filename": "Aadu3.html",
+    "fileName": "Aadu3.html",
+    "title": "Aadu 3",
+    "metaTitle": "Aadu 3 (2026) All Ratings, Reviews, Songs, Videos, Watch Online, Bookings and News — OakShow",
+    "description": "Aadu 3 (Aadu 3: One Last Ride – Part 1) is a 2026 Malayalam fantasy comedy written and directed by Midhun Manuel Thomas, starring Jayasurya as Shaji Pappan alongside Saiju Kurup, Vinayakan, Vijay Babu, and Sunny Wayne.",
+    "plot": "In the third installment of the Aadu franchise, Shaji Pappan and his eccentric gang are drawn into a wild time-traveling fantasy adventure spanning three timelines — AD 1790, 2025, and 2370 — after a mysterious substance called \"Star Dust\" triggers a temporal rupture connecting the past, present, and future.",
+    "language": "Malayalam",
+    "releaseDate": "March 19, 2026",
+    "year": "2026",
+    "status": "released",
+    "genre": "Fantasy, Comedy, Adventure",
+    "duration": "2hr 50min",
+    "director": "Midhun Manuel Thomas",
+    "basedOn": "Aadu film franchise",
+    "poster": "pics/Films/Aadu3/1.jpg",
+    "banner": "pics/Films/Aadu3/2.jpg",
+    "gallery": [
+      {
+        "src": "pics/Films/Aadu3/1.jpg",
+        "alt": "Aadu 3 (2026) Official Poster"
+      },
+      {
+        "src": "pics/Films/Aadu3/2.jpg",
+        "alt": "Aadu 3 (2026) Wide Banner Poster"
+      },
+      {
+        "src": "pics/Films/Aadu3/MV5BYmRiY2QxN2UtNDhmZC00ZGE1LThkYWQtZGZjYWFjZjE2ZDdhXkEyXkFqcGc@._V1_.jpg",
+        "alt": "Aadu 3 (2026) Promotional Still"
+      }
+    ],
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "6/10",
+        "url": "https://oakshow.in/Aadu3.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-safe.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "6.1/10",
+        "url": "https://www.imdb.com/title/tt8142672/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Times of India",
+        "score": "2.5/5",
+        "url": "https://timesofindia.indiatimes.com/entertainment/malayalam/movie-reviews/aadu/movie-review/129685823.cms",
+        "icon": "pics/RatingSiteLogos/times-of-india.ico"
+      },
+      {
+        "source": "The Indian Express",
+        "score": "2/5",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/aadu-3-movie-review-jayasurya-snoozefest-comes-across-as-amateurish-fan-fiction-10589806/",
+        "icon": "pics/RatingSiteLogos/indian-express.png"
+      }
+    ],
+    "cast": [
+      {
+        "actor": "Jayasurya",
+        "role": "Shaji Pappan / Maharaja Padmanabhan Thampuran",
+        "description": ""
+      },
+      {
+        "actor": "Saiju Kurup",
+        "role": "Arakkal Abu",
+        "description": ""
+      },
+      {
+        "actor": "Vinayakan",
+        "role": "Damodaran Unnimakan Dilmon Edakkochi (Dude)",
+        "description": ""
+      },
+      {
+        "actor": "Vijay Babu",
+        "role": "SI Sarbath Shameer",
+        "description": ""
+      },
+      {
+        "actor": "Sunny Wayne",
+        "role": "Satan Xavier",
+        "description": ""
+      },
+      {
+        "actor": "Renji Panicker",
+        "role": "Thomas",
+        "description": ""
+      },
+      {
+        "actor": "Dharmajan Bolgatty",
+        "role": "Captain Sachin Cleetus",
+        "description": ""
+      },
+      {
+        "actor": "Bhagath Manuel",
+        "role": "Krishnan Mandaram",
+        "description": ""
+      },
+      {
+        "actor": "Indrans",
+        "role": "P. P. Sasi",
+        "description": ""
+      },
+      {
+        "actor": "Bijukuttan",
+        "role": "Battery Simon",
+        "description": ""
+      },
+      {
+        "actor": "Sudhi Koppa",
+        "role": "Kanjavu Soman",
+        "description": ""
+      },
+      {
+        "actor": "Harikrishnan",
+        "role": "Lalan P. K.",
+        "description": ""
+      },
+      {
+        "actor": "Alleya Bourne",
+        "role": "Cast",
+        "description": ""
+      },
+      {
+        "actor": "Krishna Jeev",
+        "role": "Cast",
+        "description": ""
+      },
+      {
+        "actor": "Srinda",
+        "role": "Cast",
+        "description": ""
+      }
+    ],
+    "bookings": [
+      {
+        "provider": "BookMyShow",
+        "url": "https://in.bookmyshow.com/movies/aadu-3/et00489871",
+        "icon": "pics/BookngWebSiteLogos/book-my-show.png",
+        "label": "Book Tickets on BookMyShow",
+        "rank": 1
+      },
+      {
+        "provider": "District",
+        "url": "https://www.district.in/movies/aadu-3-movie-tickets-MV207461?srsltid=AY6E963f5Khc3vjkl6-fkW677x2j3Enr3UVsnQuiYuaomuF67y9p05gR",
+        "icon": "pics/BookngWebSiteLogos/district.png",
+        "label": "Book Tickets on District",
+        "rank": 2
+      },
+      {
+        "provider": "Fandango",
+        "url": "https://www.fandango.com/aadu-3-2026-244734/movie-overview",
+        "icon": "pics/BookngWebSiteLogos/fandango.png",
+        "label": "Book Tickets on Fandango",
+        "rank": 3
+      }
+    ],
+    "watchOnline": [
+      {
+        "provider": "Zee5",
+        "platform": "Zee5",
+        "url": "https://www.zee5.com/movies/details/aadu-3/0-0-1z5950418",
+        "icon": "pics/WatchOnline/zee5.png",
+        "lang": "Malayalam",
+        "label": "Watch Aadu 3 on ZEE5"
+      }
+    ],
+    "music": [
+      {
+        "provider": "Spotify",
+        "url": "https://open.spotify.com/album/7khwBbndwSyrRvmi5HkvwA",
+        "icon": "pics/MusicWebsiteLogos/spotify.png",
+        "label": "Listen to Aadu 3 on Spotify"
+      },
+      {
+        "provider": "Apple Music",
+        "url": "https://music.apple.com/us/album/aadu-3-original-motion-picture-soundtrack/1887300945",
+        "icon": "pics/MusicWebsiteLogos/itunes.png",
+        "label": "Listen to Aadu 3 Soundtrack on Apple Music"
+      },
+      {
+        "provider": "JioSaavn",
+        "url": "https://www.jiosaavn.com/album/aadu-3-original-motion-picture-soundtrack/3cBYJbpvmug_",
+        "icon": "pics/MusicWebsiteLogos/saavn.png",
+        "label": "Listen to Aadu 3 Soundtrack on JioSaavn"
+      }
+    ],
+    "officialWebsite": null,
+    "socials": [],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=DQfmKXQqVD0",
+        "youtubeId": "DQfmKXQqVD0",
+        "title": "Aadu 3 — Official Trailer"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=mzuA8d72mXU",
+        "youtubeId": "mzuA8d72mXU",
+        "title": "Aadu 3 — Official Teaser"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=55KzMQB6b18&list=RD55KzMQB6b18&start_radio=1",
+        "youtubeId": "55KzMQB6b18",
+        "title": "Aadu 3 — Official Song"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=-Nm3Z2C_nkg",
+        "youtubeId": "-Nm3Z2C_nkg",
+        "title": "Scene 01 ഇന്നലെ സംഭിവിച്ചത് | Arakkal Abu"
+      }
+    ],
+    "boxOffice": {
+      "worldwideGross": "₹120 crore",
+      "indiaNet": "₹51 crore",
+      "overseas": "₹61 crore",
+      "budget": "₹60 crore",
+      "verdict": "Commercial Success",
+      "lastUpdated": "December 14, 2026",
+      "source": "Wikipedia / Sacnilk"
+    },
+    "awards": [],
+    "articles": [
+      {
+        "headline": "Aadu 3 movie review: Jayasurya, Midhun Manuel Thomas, Vinayakan return on a larger canvas",
+        "url": "https://www.thehindu.com/entertainment/movies/aadu-3-movie-review-jayasurya-midhun-manuel-thomas-vinayakan/article70765322.ece",
+        "author": "The Hindu",
+        "date": "March 19, 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Aadu 3 review: A three-hour teaser for the fourth installment",
+        "url": "https://talkingfilms.net/aadu-3-review-a-three-hour-teaser-for-the-fourth-installment/",
+        "author": "Talking Films",
+        "date": "March 20, 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Aadu 3 Malayalam blockbuster comedy movie OTT release on ZEE5",
+        "url": "https://www.hindustantimes.com/telugu/entertainment/aadu-3-malayalam-blockbuster-comedy-movie-ott-release-date-zee-5-ott-streaming-261776864959464.html",
+        "author": "Hindustan Times",
+        "date": "April 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Aadu 3 movie review: Jayasurya snoozefest comes across as amateurish fan-fiction",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/aadu-3-movie-review-jayasurya-snoozefest-comes-across-as-amateurish-fan-fiction-10589806/",
+        "author": "The Indian Express",
+        "date": "March 19, 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Aadu 3 Movie Review: Times of India",
+        "url": "https://timesofindia.indiatimes.com/entertainment/malayalam/movie-reviews/aadu/movie-review/129685823.cms",
+        "author": "Times of India",
+        "date": "March 19, 2026",
+        "section": "Reviews"
+      }
+    ],
+    "similar": [
+      {
+        "title": "Aadu Oru Bheegara Jeevi Aanu",
+        "link": "Aadu.html",
+        "poster": "pics/Films/Aadu/1.jpg"
+      },
+      {
+        "title": "Aadu 2",
+        "link": "Aadu2.html",
+        "poster": "pics/Films/Aadu2/1.jpg"
+      },
+      {
+        "title": "Mayan: Chapter 1 – Beyond the Shadows",
+        "link": "MayanChapter1BeyondtheShadows.html",
+        "poster": "pics/Films/MayanChapter1BeyondtheShadows/1.jpg"
+      },
+      {
+        "title": "Bachelor Party D'Eux",
+        "link": "BachelorPartyDEux.html",
+        "poster": "pics/Films/BachelorPartyDEux/1.jpg"
+      },
+      {
+        "title": "Hail Mary",
+        "link": "HailMaryMalayalam.html",
+        "poster": "pics/Films/HailMaryMalayalam/1.jpg"
+      },
+      {
+        "title": "Titans",
+        "link": "TitansMalayalamMovie.html",
+        "poster": "pics/Films/TitansMalayalamMovie/1.jpg"
+      }
+    ],
+    "filePath": "E:/OakShow/Aadu3.html"
+  },
+  {
     "id": "AvengersDoomsday",
     "slug": "avengers-doomsday",
     "type": "movie",
@@ -119790,6 +120087,16 @@
     ],
     "similar": [
       {
+        "title": "Aadu Oru Bheegara Jeevi Aanu",
+        "link": "Aadu.html",
+        "poster": "pics/Films/Aadu/1.jpg"
+      },
+      {
+        "title": "Aadu 3",
+        "link": "Aadu3.html",
+        "poster": "pics/Films/Aadu3/1.jpg"
+      },
+      {
         "title": "Titans",
         "link": "TitansMalayalamMovie.html",
         "poster": "pics/Films/TitansMalayalamMovie/1.jpg"
@@ -194604,5 +194911,291 @@
     ],
     "articles": [],
     "filePath": "E:/OakShow/X-MenApocalypse.html"
+  },
+  {
+    "id": "Aadu",
+    "slug": "Aadu",
+    "type": "movie",
+    "category": "Indian",
+    "score": 8,
+    "filename": "Aadu.html",
+    "fileName": "Aadu.html",
+    "title": "Aadu Oru Bheegara Jeevi Aanu",
+    "metaTitle": "Aadu Oru Bheegara Jeevi Aanu (2015) All Ratings, Reviews, Songs, Videos, Watch Online and News — OakShow",
+    "description": "Aadu Oru Bheegara Jeevi Aanu is a 2015 Malayalam slapstick comedy film written and directed by Midhun Manuel Thomas in his directorial debut, starring Jayasurya as Shaji Pappan alongside Saiju Kurup, Sunny Wayne, Vinayakan, and Vijay Babu.",
+    "plot": "Shaji Pappan (Jayasurya) and his eccentric tug-of-war team from the Idukki hills win a goat named Pinky as a prize in a local tournament. Chaos ensues when Pinky inadvertently drags Shaji Pappan and his gang into a hilarious collision course with quirky gangsters, smugglers, and police officers.",
+    "language": "Malayalam",
+    "releaseDate": "February 6, 2015",
+    "year": "2015",
+    "status": "released",
+    "genre": "Comedy, Action, Slapstick",
+    "duration": "2hr 21min",
+    "director": "Midhun Manuel Thomas",
+    "basedOn": "",
+    "poster": "pics/Films/Aadu/1.jpg",
+    "banner": "pics/Films/Aadu/2.jpg",
+    "gallery": [
+      {
+        "src": "pics/Films/Aadu/1.jpg",
+        "alt": "Aadu Oru Bheegara Jeevi Aanu (2015) Official Poster"
+      },
+      {
+        "src": "pics/Films/Aadu/2.jpg",
+        "alt": "Aadu Oru Bheegara Jeevi Aanu (2015) Wide Banner Poster"
+      }
+    ],
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "8/10",
+        "url": "https://oakshow.in/Aadu.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "7.1/10",
+        "url": "https://www.imdb.com/title/tt4511460/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Times of India",
+        "score": "2.5/5",
+        "url": "https://timesofindia.indiatimes.com/entertainment/malayalam/movie-reviews/aadu-oru-bheekarajeeviyanu/movie-review/46162057.cms",
+        "icon": "pics/RatingSiteLogos/times-of-india.ico"
+      },
+      {
+        "source": "Rediff",
+        "score": "1.5/5",
+        "url": "https://www.rediff.com/movies/review/review-aadu-oru-bheekara-jeeviyanu-is-anything-but-entertaining/20150209.htm",
+        "icon": "pics/RatingSiteLogos/rediff.png"
+      }
+    ],
+    "cast": [
+      {
+        "actor": "Jayasurya",
+        "role": "Shaji Pappan",
+        "description": ""
+      },
+      {
+        "actor": "Saiju Kurup",
+        "role": "Arakkal Abu",
+        "description": ""
+      },
+      {
+        "actor": "Sunny Wayne",
+        "role": "Satan Xavier",
+        "description": ""
+      },
+      {
+        "actor": "Vinayakan",
+        "role": "Damodaran Unnimakan Delmen Edakochi (Dude)",
+        "description": ""
+      },
+      {
+        "actor": "Vijay Babu",
+        "role": "SI Sarbath Shameer",
+        "description": ""
+      },
+      {
+        "actor": "Dharmajan Bolgatty",
+        "role": "Captain Sachin Cleetus",
+        "description": ""
+      },
+      {
+        "actor": "Renji Panicker",
+        "role": "Thomas Pappan",
+        "description": ""
+      },
+      {
+        "actor": "Indrans",
+        "role": "P. P. Sasi Aashan",
+        "description": ""
+      },
+      {
+        "actor": "Chemban Vinod Jose",
+        "role": "High Range Hakkim",
+        "description": ""
+      },
+      {
+        "actor": "Bhagath Manuel",
+        "role": "Krishnan Mandaram",
+        "description": ""
+      },
+      {
+        "actor": "Bijukuttan",
+        "role": "Battery Simon",
+        "description": ""
+      },
+      {
+        "actor": "Sudhi Koppa",
+        "role": "Kanjavu Soman",
+        "description": ""
+      },
+      {
+        "actor": "Harikrishnan",
+        "role": "Lalan P. K.",
+        "description": ""
+      },
+      {
+        "actor": "Srinda",
+        "role": "Mary",
+        "description": ""
+      },
+      {
+        "actor": "Sandra Thomas",
+        "role": "Menaka Kanthan",
+        "description": ""
+      }
+    ],
+    "bookings": [
+      {
+        "provider": "BookMyShow",
+        "url": "https://in.bookmyshow.com/movies/aadu-oru-bheegara-jeevi-aanu/ET00025982",
+        "icon": "pics/BookngWebSiteLogos/book-my-show.png",
+        "label": "View on BookMyShow",
+        "rank": 1
+      }
+    ],
+    "watchOnline": [
+      {
+        "provider": "JioHotstar",
+        "platform": "JioHotstar",
+        "url": "https://www.hotstar.com/in/movies/aadu/1000089691?utm_source=gwa",
+        "icon": "pics/WatchOnline/JioHotstar.png",
+        "lang": "Malayalam",
+        "label": "Watch Aadu on JioHotstar"
+      }
+    ],
+    "music": [
+      {
+        "provider": "Spotify",
+        "url": "https://open.spotify.com/album/0bIKTnj5YYSh6HcfMwCZsI",
+        "icon": "pics/MusicWebsiteLogos/spotify.png",
+        "label": "Listen to Aadu on Spotify"
+      },
+      {
+        "provider": "Apple Music",
+        "url": "https://music.apple.com/in/album/aadu-original-motion-picture-soundtrack/1827494869",
+        "icon": "pics/MusicWebsiteLogos/itunes.png",
+        "label": "Listen to Aadu Soundtrack on Apple Music"
+      },
+      {
+        "provider": "JioSaavn",
+        "url": "https://www.jiosaavn.com/album/aadu-original-motion-picture-soundtrack/K5ey0MxY4JU_",
+        "icon": "pics/MusicWebsiteLogos/saavn.png",
+        "label": "Listen to Aadu Soundtrack on JioSaavn"
+      }
+    ],
+    "officialWebsite": null,
+    "socials": [],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=4fiZ52yj4b4",
+        "youtubeId": "4fiZ52yj4b4",
+        "title": "Aadu Official Trailer \"കൊടികയറണ പൂരമായ്... പൊടിപറത്തിയൊരോളമായ്...\""
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=oWFSjLJut98",
+        "youtubeId": "oWFSjLJut98",
+        "title": "Chingari Aadu | Aadu Title Song HD - Jayasurya, Vijay Babu, Sandra Thomas"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=xOEFMEOvgCc",
+        "youtubeId": "xOEFMEOvgCc",
+        "title": "\"Kodikayarana Pooramai\" song from \"AADU\" - Jayasurya | Vijay Babu | Sandra Thomas"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=xdAJc8aEnjg",
+        "youtubeId": "xdAJc8aEnjg",
+        "title": "Shaji Pappan Intro song from \"Aadu\" - Jayasurya, Vijay Babu, Sandra Thomas"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=NQZ0B-z-zJY",
+        "youtubeId": "NQZ0B-z-zJY",
+        "title": "Arakkal Abu Intro song from Aadu - Jayasurya | Vijay Babu | Sandra Thomas | Saiju Kurupp"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=Co1_O4cVBM8",
+        "youtubeId": "Co1_O4cVBM8",
+        "title": "Dude Intro song from Aadu - Vinayakan | Jayasurya | Vijay Babu | Sandra Thomas"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=zIlqxS1UFXk",
+        "youtubeId": "zIlqxS1UFXk",
+        "title": "Satan Xavier Intro from Aadu - Jayasurya | Sunny Wayne | Vijay Babu | Vinayakan"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=I9u1pcFonYk",
+        "youtubeId": "I9u1pcFonYk",
+        "title": "Sarbath Shameer Intro from Aadu - Vijay Babu | Jayasurya | Sandra Thomas"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=PpGVPgOH_O4",
+        "youtubeId": "PpGVPgOH_O4",
+        "title": "PP Sasi Intro from Aadu Oru Bheekarajeeviyanu - Jayasurya | Sunny Wayne | Vijay Babu"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=etzxQa-Ljxo",
+        "youtubeId": "etzxQa-Ljxo",
+        "title": "Making Video AADU - Jayasurya, Vijay Babu, Sandra Thomas"
+      }
+    ],
+    "boxOffice": {
+      "verdict": "Box-Office Failure (Cult Classic)",
+      "lastUpdated": "December 14, 2026",
+      "source": "Wikipedia"
+    },
+    "awards": [],
+    "articles": [
+      {
+        "headline": "A riot of quirky characters — Aadu Oru Bheegara Jeevi Aanu Review",
+        "url": "https://www.thehindu.com/news/national/kerala/a-riot-of-quirky-characters/article6870509.ece",
+        "author": "The Hindu",
+        "date": "February 8, 2015",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Aadu Oru Bheekarajeeviyanu Movie Review",
+        "url": "https://timesofindia.indiatimes.com/entertainment/malayalam/movie-reviews/aadu-oru-bheekarajeeviyanu/movie-review/46162057.cms",
+        "author": "Times of India",
+        "date": "February 6, 2015",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Review: Aadu Oru Bheekara Jeeviyanu is anything but entertaining",
+        "url": "https://www.rediff.com/movies/review/review-aadu-oru-bheekara-jeeviyanu-is-anything-but-entertaining/20150209.htm",
+        "author": "Rediff",
+        "date": "February 9, 2015",
+        "section": "Reviews"
+      }
+    ],
+    "similar": [
+      {
+        "title": "Aadu 2",
+        "link": "Aadu2.html",
+        "poster": "pics/Films/Aadu2/1.jpg"
+      },
+      {
+        "title": "Aadu 3",
+        "link": "Aadu3.html",
+        "poster": "pics/Films/Aadu3/1.jpg"
+      },
+      {
+        "title": "Mayan: Chapter 1 – Beyond the Shadows",
+        "link": "MayanChapter1BeyondtheShadows.html",
+        "poster": "pics/Films/MayanChapter1BeyondtheShadows/1.jpg"
+      },
+      {
+        "title": "Bachelor Party D'Eux",
+        "link": "BachelorPartyDEux.html",
+        "poster": "pics/Films/BachelorPartyDEux/1.jpg"
+      },
+      {
+        "title": "Jallikkattu",
+        "link": "Jallikkattu.html",
+        "poster": "pics/Films/Jallikkattu/2.jpg"
+      }
+    ],
+    "filePath": "E:/OakShow/Aadu.html"
   }
 ]

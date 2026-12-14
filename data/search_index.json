@@ -1,5 +1,29 @@
 [
   {
+    "id": "Aadu",
+    "title": "Aadu Oru Bheegara Jeevi Aanu",
+    "type": "movie",
+    "category": "Indian",
+    "genre": "Comedy, Action, Slapstick",
+    "language": "Malayalam",
+    "year": "2015",
+    "poster": "pics/Films/Aadu/1.jpg",
+    "filename": "Aadu.html",
+    "keywords": "Aadu Oru Bheegara Jeevi Aanu Aadu 1 Shaji Pappan Jayasurya Midhun Manuel Thomas Saiju Kurup Vinayakan Vijay Babu Sunny Wayne Pinky Malayalam comedy JioHotstar 2015"
+  },
+  {
+    "id": "Aadu3",
+    "title": "Aadu 3",
+    "type": "movie",
+    "category": "Indian",
+    "genre": "Fantasy, Comedy, Adventure",
+    "language": "Malayalam",
+    "year": "2026",
+    "poster": "pics/Films/Aadu3/1.jpg",
+    "filename": "Aadu3.html",
+    "keywords": "Aadu 3 One Last Ride Shaji Pappan Jayasurya Midhun Manuel Thomas Saiju Kurup Vinayakan Vijay Babu Sunny Wayne Malayalam comedy fantasy Zee5 2026"
+  },
+  {
     "id": "AvengersDoomsday",
     "slug": "avengers-doomsday",
     "title": "Avengers: Doomsday",

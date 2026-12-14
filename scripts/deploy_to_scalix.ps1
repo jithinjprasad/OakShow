@@ -55,7 +55,8 @@ if ($Target) {
         Copy-Item -Path $h.FullName -Destination "$workDir\dist\$($h.Name)" -Force
     }
     Write-Host "Synced $($htmlFiles.Count) targeted HTML page(s) to dist for '$Target'."
-} else {
+}
+else {
     $htmlFiles = Get-ChildItem -Path "$srcDir\dist" -Filter "*.html" -File
     foreach ($h in $htmlFiles) {
         Copy-Item -Path $h.FullName -Destination "$workDir\dist\$($h.Name)" -Force
@@ -72,7 +73,8 @@ if ($Target) {
         Copy-Item -Path $rf.FullName -Destination "$workDir\dist\$($rf.Name)" -Force
         Write-Host "Synced targeted root HTML: $($rf.Name)"
     }
-} else {
+}
+else {
     $rootHtmls = @(
         "Digger.html", "GDN.html", "Upcoming.html", "upcoming.html", "Upcoming2.html", "Upcoming3.html", 
         "OakShowReviews.html", "OakShowRevirews.html", "reviews.html", "reciews.html",
@@ -94,14 +96,15 @@ if ($Target) {
         "MatchboxTheMovie.html",
         "HollywoodReleases2026October.html", "Releases2026October.html",
         "Hope2026.html", "StreetFighter2026.html", "TheSocialReckoning.html", "Whalefall.html", "Animals2026.html", "TitansMalayalamMovie.html", "UdtaTeer.html", "Clayface2026.html", "LoveofYourLife.html",
-        "GodzillaMinusOne.html", "GodzillaMinusZero.html", "Scene2026TamilMovie.html", "BachelorPartyDEux.html", "OMOperationMole.html", "HailMaryMalayalam.html", "MaatrubhumiMayWarRestinPeace.html", "Eetha.html", "MayanChapter1BeyondtheShadows.html", "Train2026Movie.html", "TheManwiththeBag.html", "MakkalKaavalan.html", "King2026Film.html", "Bouma.html", "Aaram2026Film.html", "DunePartOne.html", "DunePartTwo.html", "DunePartThree.html", "AvengersDoomsday.html"
+        "GodzillaMinusOne.html", "GodzillaMinusZero.html", "Scene2026TamilMovie.html", "BachelorPartyDEux.html", "OMOperationMole.html", "HailMaryMalayalam.html", "MaatrubhumiMayWarRestinPeace.html", "Eetha.html", "MayanChapter1BeyondtheShadows.html", "Train2026Movie.html", "TheManwiththeBag.html", "MakkalKaavalan.html", "King2026Film.html", "Bouma.html", "Aaram2026Film.html", "DunePartOne.html", "DunePartTwo.html", "DunePartThree.html", "AvengersDoomsday.html", "Aadu3.html", "Aadu.html"
     )
     foreach ($rf in $rootHtmls) {
         if (Test-Path "$srcDir\dist\$rf") {
             Copy-Item -Path "$srcDir\dist\$rf" -Destination "$workDir\$rf" -Force
             Copy-Item -Path "$srcDir\dist\$rf" -Destination "$workDir\dist\$rf" -Force
             Copy-Item -Path "$srcDir\dist\$rf" -Destination "$srcDir\$rf" -Force
-        } elseif (Test-Path "$srcDir\$rf") {
+        }
+        elseif (Test-Path "$srcDir\$rf") {
             Copy-Item -Path "$srcDir\$rf" -Destination "$workDir\$rf" -Force
             Copy-Item -Path "$srcDir\$rf" -Destination "$workDir\dist\$rf" -Force
         }
@@ -161,7 +164,8 @@ if ($Target) {
         Copy-Item -Path "$targetDirectMedia\*" -Destination "$destRootDirectMedia\" -Recurse -Force
         Write-Host "Copied targeted direct media: $targetDirectMedia -> $destDirectMedia and $destRootDirectMedia"
     }
-} else {
+}
+else {
     # Clean up heavy media in dist so build context stays < 25 MB (all other films transparently proxy via CDN)
     if (Test-Path "$workDir\dist\pics\Films") {
         Remove-Item -Recurse -Force "$workDir\dist\pics\Films"
@@ -218,7 +222,9 @@ if ($Target) {
         @{ Src = "$srcDir\pics\Films\DunePartOne"; Dest = "$workDir\dist\pics\Films\DunePartOne" },
         @{ Src = "$srcDir\pics\Films\DunePartTwo"; Dest = "$workDir\dist\pics\Films\DunePartTwo" },
         @{ Src = "$srcDir\pics\Films\DunePartThree"; Dest = "$workDir\dist\pics\Films\DunePartThree" },
-        @{ Src = "$srcDir\pics\Films\AvengersDoomsday"; Dest = "$workDir\dist\pics\Films\AvengersDoomsday" }
+        @{ Src = "$srcDir\pics\Films\AvengersDoomsday"; Dest = "$workDir\dist\pics\Films\AvengersDoomsday" },
+        @{ Src = "$srcDir\pics\Films\Aadu3"; Dest = "$workDir\dist\pics\Films\Aadu3" },
+        @{ Src = "$srcDir\pics\Films\Aadu"; Dest = "$workDir\dist\pics\Films\Aadu" }
     )
 
     foreach ($m in $mediaDirs) {
@@ -235,7 +241,8 @@ if (Test-Path "$srcDir\server.cjs") {
     Copy-Item -Path "$srcDir\server.cjs" -Destination "$workDir\index.js" -Force
     Copy-Item -Path "$srcDir\server.cjs" -Destination "$workDir\index.cjs" -Force
     Copy-Item -Path "$srcDir\server.cjs" -Destination "$workDir\handler.js" -Force
-} elseif (Test-Path "$srcDir\server.js") {
+}
+elseif (Test-Path "$srcDir\server.js") {
     Copy-Item -Path "$srcDir\server.js" -Destination "$workDir\index.js" -Force
     Copy-Item -Path "$srcDir\server.js" -Destination "$workDir\handler.js" -Force
 }
@@ -299,10 +306,12 @@ if ($Target) {
     if ($staged) {
         & $git -C $workDir commit -m "Deploy targeted update for $targetClean" -q
         Write-Host "Committed $($staged.Count) targeted file(s)."
-    } else {
+    }
+    else {
         Write-Host "No targeted changes to commit in oakshow-prod."
     }
-} else {
+}
+else {
     $prevEA = $ErrorActionPreference
     $ErrorActionPreference = "Continue"
     & $git -C $workDir add -A
@@ -323,7 +332,8 @@ Write-Host "Pushing source repo (OakShow) to GitHub..."
 try {
     & $git -C $srcDir push "https://$token@github.com/jithinjprasad/OakShow.git" main
     Write-Host "Source repo push succeeded!"
-} catch {
+}
+catch {
     Write-Host "Notice pushing source repo: $_"
 }
 
@@ -371,12 +381,15 @@ $builtImageRef = if ($check.build.image_ref) {
     if ($check.build.logs -match 'pushing manifest for ([^ ]+@sha256:[a-f0-9]+)') {
         $rawRef = $matches[1]
         $rawRef -replace ':[^/@]+(?=@sha256:)', ''
-    } elseif ($check.build.image_ref -match ':[^/]+$') {
+    }
+    elseif ($check.build.image_ref -match ':[^/]+$') {
         $check.build.image_ref
-    } else {
+    }
+    else {
         "$($check.build.image_ref):latest"
     }
-} else {
+}
+else {
     "172.18.0.253:5000/408d193f-88ad-4b4c-bcea-587580f4f877/oakshow:latest"
 }
 
@@ -390,7 +403,8 @@ Write-Host "Deploying new revision ($builtImageRef) to Scalix function '$fnId'..
 try {
     $fnRes = Invoke-RestMethod -Uri "https://api.scalix.world/v1/functions/$fnId" -Method Put -Headers $headers -Body $fnPayload
     Write-Host "Function updated! Name: $($fnRes.name), Revision: $($fnRes.current_revision), Status: $($fnRes.status)"
-} catch {
+}
+catch {
     Write-Host "Notice deploying function revision: $_"
 }
 
@@ -404,7 +418,8 @@ try {
             Write-Host "Domain '$($d.domain)' verified -> routed to function '$($d.function_name)' (Status: $($d.status), SSL: $($d.ssl_status))"
         }
     }
-} catch {
+}
+catch {
     Write-Host "Notice listing domains: $_"
 }
 
@@ -413,7 +428,8 @@ Start-Sleep -Seconds 2
 try {
     $checkWeb = Invoke-WebRequest -Uri "https://oakshow.in/" -UseBasicParsing -TimeoutSec 15
     Write-Host "Production health probe: $($checkWeb.StatusCode) OK (Length: $($checkWeb.Content.Length))"
-} catch {
+}
+catch {
     Write-Host "Production health probe initial note: $_"
 }
 
