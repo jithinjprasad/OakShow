@@ -1,5 +1,388 @@
 [
   {
+    "id": "King100",
+    "slug": "King100",
+    "type": "movie",
+    "category": "Indian",
+    "score": null,
+    "filename": "King100.html",
+    "fileName": "King100.html",
+    "title": "King 100",
+    "metaTitle": "King 100 (2026) Telugu Upcoming Movie — Release Date, Cast, Teasers, Music, Bookings and News — OakShow",
+    "description": "King 100 is an upcoming 2026 Telugu action drama marking Nagarjuna Akkineni's landmark 100th film, directed by Ra. Karthik, produced by Annapurna Studios, with music by Devi Sri Prasad and starring Tabu, Ashok Selvan, and Aishwarya Rajesh.",
+    "plot": "Nagarjuna Akkineni's milestone 100th feature film, King 100 is a high-octane commercial action-drama with political thriller undertones. Spanning multiple phases of its protagonist's rags-to-riches journey amid power struggles and a massive financial scam, the film reunites Nagarjuna with Tabu (as fierce political leader Mahanthi Jhansi Rani) after 28 years.",
+    "language": "Telugu",
+    "releaseDate": "December 24, 2026",
+    "year": "2026",
+    "status": "upcoming",
+    "genre": "Action, Drama, Political Thriller",
+    "duration": "",
+    "director": "Ra. Karthik",
+    "basedOn": "",
+    "poster": "pics/Films/King100/1.jpg",
+    "banner": "pics/Films/King100/2.jpg",
+    "gallery": [
+      {
+        "src": "pics/Films/King100/1.jpg",
+        "alt": "King 100 (2026) Official Poster"
+      },
+      {
+        "src": "pics/Films/King100/2.jpg",
+        "alt": "King 100 (2026) Wide Banner Poster"
+      }
+    ],
+    "ratings": [],
+    "cast": [
+      {
+        "actor": "Nagarjuna Akkineni",
+        "role": "Lead",
+        "description": ""
+      },
+      {
+        "actor": "Tabu",
+        "role": "Mahanthi Jhansi Rani",
+        "description": ""
+      },
+      {
+        "actor": "Ashok Selvan",
+        "role": "Karna",
+        "description": ""
+      },
+      {
+        "actor": "Aishwarya Rajesh",
+        "role": "Cast",
+        "description": ""
+      },
+      {
+        "actor": "Sushmitha Bhat",
+        "role": "Cast",
+        "description": ""
+      }
+    ],
+    "bookings": [
+      {
+        "provider": "BookMyShow",
+        "url": "https://in.bookmyshow.com/movies/king-100/ET00515445",
+        "icon": "pics/BookngWebSiteLogos/book-my-show.png",
+        "label": "Book Tickets on BookMyShow",
+        "rank": 1
+      },
+      {
+        "provider": "District",
+        "url": "https://www.district.in/movies/king-100-movie-tickets-MV232327?srsltid=AY6E961P_0dZKSvhOkIh5vjyb0nDT167ddAq0HgE9IM8q1lqXFpXNvfj",
+        "icon": "pics/BookngWebSiteLogos/district.png",
+        "label": "Book Tickets on District",
+        "rank": 2
+      }
+    ],
+    "watchOnline": [],
+    "music": [
+      {
+        "provider": "Spotify",
+        "url": "https://open.spotify.com/track/6oKsiFNi74yBMgRAWkLDHF",
+        "icon": "pics/MusicWebsiteLogos/spotify.png",
+        "label": "Listen to King 100 Glimpse OST on Spotify"
+      },
+      {
+        "provider": "Apple Music",
+        "url": "https://music.apple.com/in/song/king-100-glimpse-ost-original-motion-picture-soundtrack/6809799280",
+        "icon": "pics/MusicWebsiteLogos/itunes.png",
+        "label": "Listen to King 100 Glimpse OST on Apple Music"
+      },
+      {
+        "provider": "JioSaavn",
+        "url": "https://www.jiosaavn.com/album/king-100-glimpse-ost/a4ZlLTy,cWM_",
+        "icon": "pics/MusicWebsiteLogos/saavn.png",
+        "label": "Listen to King 100 Glimpse OST on JioSaavn"
+      }
+    ],
+    "officialWebsite": null,
+    "socials": [],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=ZTZJl5lT2Rk",
+        "youtubeId": "ZTZJl5lT2Rk",
+        "title": "King 100 — Official Teaser 1"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=yrhr1rkl6mA",
+        "youtubeId": "yrhr1rkl6mA",
+        "title": "King 100 — Official Teaser 2"
+      }
+    ],
+    "boxOffice": null,
+    "awards": [],
+    "articles": [
+      {
+        "headline": "Nagarjuna promises a blockbuster with King 100",
+        "url": "https://www.deccanchronicle.com/entertainment/tollywood/nagarjuna-promises-a-blockbuster-with-king-100-2012331",
+        "author": "Deccan Chronicle",
+        "date": "December 2026",
+        "section": "News"
+      },
+      {
+        "headline": "King 100: Tabu is a political leader in Nagarjuna's milestone 100th film",
+        "url": "https://www.thehindu.com/entertainment/movies/king-100-tabu-is-a-political-leader-in-nagarjunas-film/article71664953.ece",
+        "author": "The Hindu",
+        "date": "November 2026",
+        "section": "News"
+      },
+      {
+        "headline": "Nagarjuna's King 100 makers end speculation on delay in film's release with special countdown poster",
+        "url": "https://www.ap7am.com/en/140082/nagarjunas-king100-makers-end-speculation-on-delay-in-films-release-with-special-countdown-poster",
+        "author": "AP7AM",
+        "date": "November 2026",
+        "section": "News"
+      },
+      {
+        "headline": "King 100 confirms December 24 release: 30-day countdown poster looks stylish with vintage flavour",
+        "url": "https://www.telugutimes.net/en/cinemas/cinema-news/king-100-confirms-december-24-release-30-day-countdown-poster-looks-stylish-with-vintage-flavour-366851.html",
+        "author": "Telugu Times",
+        "date": "November 2026",
+        "section": "News"
+      }
+    ],
+    "similar": [
+      {
+        "title": "Jailer 2",
+        "link": "Jailer2.html",
+        "poster": "pics/Films/Jailer2/1.jpg"
+      },
+      {
+        "title": "King",
+        "link": "King2026Film.html",
+        "poster": "pics/Films/King2026Film/1.jpg"
+      },
+      {
+        "title": "Athimanoharam",
+        "link": "Athimanoharam.html",
+        "poster": "pics/Films/Athimanoharam/1.jpg"
+      },
+      {
+        "title": "The Paradise",
+        "link": "TheParadise.html",
+        "poster": "pics/Films/TheParadise/1.jpg"
+      },
+      {
+        "title": "Viswanath & Sons",
+        "link": "ViswanathandSons.html",
+        "poster": "pics/Films/ViswanathandSons/1.jpg"
+      }
+    ],
+    "filePath": "E:/OakShow/King100.html"
+  },
+  {
+    "id": "Athimanoharam",
+    "slug": "Athimanoharam",
+    "type": "movie",
+    "category": "Indian",
+    "score": null,
+    "filename": "Athimanoharam.html",
+    "fileName": "Athimanoharam.html",
+    "title": "Athimanoharam",
+    "metaTitle": "Athimanoharam (2026) Upcoming Movie — Release Date, Cast, Teaser, Music, Bookings and News — OakShow",
+    "description": "Athimanoharam is an upcoming 2026 Malayalam family drama and police procedural directed by Tharun Moorthy and written by Ratheesh Ravi, starring Mohanlal as Sub-Inspector T. S. Lovelajan alongside Meera Jasmine.",
+    "plot": "Set to release worldwide on December 24, 2026, Athimanoharam follows Sub-Inspector T. S. Lovelajan (Mohanlal), an ordinary and duty-bound police officer at Petta Police Station whose personal and family life is thrown into turmoil after a special Sabarimala duty entangles him in a chain of chaotic events.",
+    "language": "Malayalam",
+    "releaseDate": "December 24, 2026",
+    "year": "2026",
+    "status": "upcoming",
+    "genre": "Family Drama, Police Procedural, Thriller",
+    "duration": "",
+    "director": "Tharun Moorthy",
+    "basedOn": "",
+    "poster": "pics/Films/Athimanoharam/1.jpg",
+    "banner": "pics/Films/Athimanoharam/2.jpg",
+    "gallery": [
+      {
+        "src": "pics/Films/Athimanoharam/1.jpg",
+        "alt": "Athimanoharam (2026) Official Poster"
+      },
+      {
+        "src": "pics/Films/Athimanoharam/2.jpg",
+        "alt": "Athimanoharam (2026) Wide Banner Poster"
+      }
+    ],
+    "ratings": [],
+    "cast": [
+      {
+        "actor": "Mohanlal",
+        "role": "Sub-Inspector T. S. Lovelajan",
+        "description": ""
+      },
+      {
+        "actor": "Meera Jasmine",
+        "role": "Naicy",
+        "description": ""
+      },
+      {
+        "actor": "Namitha Pramod",
+        "role": "Cast",
+        "description": ""
+      },
+      {
+        "actor": "Jagadish",
+        "role": "Cast",
+        "description": ""
+      },
+      {
+        "actor": "Siddique",
+        "role": "Cast",
+        "description": ""
+      },
+      {
+        "actor": "Manoj K. Jayan",
+        "role": "Cast",
+        "description": ""
+      },
+      {
+        "actor": "Lalu Alex",
+        "role": "Cast",
+        "description": ""
+      },
+      {
+        "actor": "Binu Pappu",
+        "role": "Cast",
+        "description": ""
+      },
+      {
+        "actor": "Mukesh",
+        "role": "Cast",
+        "description": ""
+      },
+      {
+        "actor": "Bhama Arun",
+        "role": "Cast",
+        "description": ""
+      },
+      {
+        "actor": "Sudheesh",
+        "role": "Cast",
+        "description": ""
+      }
+    ],
+    "bookings": [
+      {
+        "provider": "BookMyShow",
+        "url": "https://in.bookmyshow.com/movies/athimanoharam/ET00524933",
+        "icon": "pics/BookngWebSiteLogos/book-my-show.png",
+        "label": "Book Tickets on BookMyShow",
+        "rank": 1
+      },
+      {
+        "provider": "District",
+        "url": "https://www.district.in/movies/athimanoharam-movie-tickets-MV228541?srsltid=AY6E963l6iaOCeCBVsXUdn87T80kFiXV5UPnNWyvfIhFLVNc3NHYtIAd",
+        "icon": "pics/BookngWebSiteLogos/district.png",
+        "label": "Book Tickets on District",
+        "rank": 2
+      },
+      {
+        "provider": "Fandango",
+        "url": "https://www.fandango.com/athimanoharam-248789/movie-overview",
+        "icon": "pics/BookngWebSiteLogos/fandango.png",
+        "label": "Book Tickets on Fandango",
+        "rank": 3
+      },
+      {
+        "provider": "Cineworld",
+        "url": "https://www.cineworld.co.uk/films/1000054547-athi-manoharam/",
+        "icon": "pics/BookngWebSiteLogos/cineworld.png",
+        "label": "Book Tickets on Cineworld",
+        "rank": 4
+      }
+    ],
+    "watchOnline": [],
+    "music": [
+      {
+        "provider": "Spotify",
+        "url": "https://open.spotify.com/track/41TRVSREvHgKOT2lNtg6cB",
+        "icon": "pics/MusicWebsiteLogos/spotify.png",
+        "label": "Listen on Spotify"
+      },
+      {
+        "provider": "Apple Music",
+        "url": "https://music.apple.com/in/song/athimanoharam-from-vaazha/1758392207",
+        "icon": "pics/MusicWebsiteLogos/itunes.png",
+        "label": "Listen on Apple Music"
+      },
+      {
+        "provider": "JioSaavn",
+        "url": "https://www.jiosaavn.com/song/athimanoharam/Gz4CXSNJc2w",
+        "icon": "pics/MusicWebsiteLogos/saavn.png",
+        "label": "Listen on JioSaavn"
+      }
+    ],
+    "officialWebsite": null,
+    "socials": [],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=EDn8Xlyp-0A",
+        "youtubeId": "EDn8Xlyp-0A",
+        "title": "Athimanoharam — Official Teaser"
+      }
+    ],
+    "boxOffice": null,
+    "awards": [],
+    "articles": [
+      {
+        "headline": "Director Tharun Moorthy opens up on Mohanlal's character-driven role in Athimanoharam",
+        "url": "https://www.theweek.in/news/entertainment/2026/12/14/director-tharun-moorthy-on-mohanlal-athimanoharam-role.html",
+        "author": "The Week",
+        "date": "December 14, 2026",
+        "section": "News"
+      },
+      {
+        "headline": "Tharun Moorthy speaks on Athimanoharam and Malayalam cinema ahead of release",
+        "url": "https://www.cinemaexpress.com/malayalam/news/2026/Dec/14/tharun-moorthy-says-nivin-pauly-is-still-bankable-praises-actors-growing-star-value",
+        "author": "Cinema Express",
+        "date": "December 14, 2026",
+        "section": "News"
+      },
+      {
+        "headline": "Athimanoharam Latest News & Updates",
+        "url": "https://www.imdb.com/news/ni66151585/?ref_=tt_nwr_1",
+        "author": "IMDb News",
+        "date": "December 2026",
+        "section": "News"
+      },
+      {
+        "headline": "Why Tharun Moorthy turned down Manjummel Boys: Athimanoharam director opens up",
+        "url": "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/why-tharun-moorthy-turned-down-manjummel-boys-athimanoharam-director-feared-comparisons-with-bharathans-malootty/articleshow/136494164.cms",
+        "author": "Times of India",
+        "date": "December 2026",
+        "section": "News"
+      }
+    ],
+    "similar": [
+      {
+        "title": "Lucifer",
+        "link": "Lucifer.html",
+        "poster": "pics/Films/Lucifer/1.jpg"
+      },
+      {
+        "title": "Unda",
+        "link": "Unda.html",
+        "poster": "pics/Films/Unda/1.jpg"
+      },
+      {
+        "title": "Hail Mary",
+        "link": "HailMaryMalayalam.html",
+        "poster": "pics/Films/HailMaryMalayalam/1.jpg"
+      },
+      {
+        "title": "Aaram",
+        "link": "Aaram2026Film.html",
+        "poster": "pics/Films/Aaram2026Film/1.jpg"
+      },
+      {
+        "title": "Bouma",
+        "link": "Bouma.html",
+        "poster": "pics/Films/Bouma/1.jpg"
+      }
+    ],
+    "filePath": "E:/OakShow/Athimanoharam.html"
+  },
+  {
     "id": "Aadu3",
     "slug": "Aadu3",
     "type": "movie",

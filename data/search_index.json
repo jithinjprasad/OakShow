@@ -1,5 +1,29 @@
 [
   {
+    "id": "King100",
+    "title": "King 100",
+    "type": "movie",
+    "category": "Indian",
+    "genre": "Action, Drama, Political Thriller",
+    "language": "Telugu",
+    "year": "2026",
+    "poster": "pics/Films/King100/1.jpg",
+    "filename": "King100.html",
+    "keywords": "King 100 King100 Nagarjuna Akkineni Tabu Ra Karthik Devi Sri Prasad DSP Annapurna Studios Ashok Selvan Aishwarya Rajesh Telugu upcoming 2026 Christmas"
+  },
+  {
+    "id": "Athimanoharam",
+    "title": "Athimanoharam",
+    "type": "movie",
+    "category": "Indian",
+    "genre": "Family Drama, Police Procedural, Thriller",
+    "language": "Malayalam",
+    "year": "2026",
+    "poster": "pics/Films/Athimanoharam/1.jpg",
+    "filename": "Athimanoharam.html",
+    "keywords": "Athimanoharam Mohanlal Tharun Moorthy Meera Jasmine Ratheesh Ravi Ashiq Usman Jakes Bejoy Lovelajan Malayalam upcoming 2026 Christmas"
+  },
+  {
     "id": "Aadu",
     "title": "Aadu Oru Bheegara Jeevi Aanu",
     "type": "movie",
