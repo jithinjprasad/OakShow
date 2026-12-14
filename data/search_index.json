@@ -1,5 +1,535 @@
 [
   {
+    "id": "AvengersDoomsday",
+    "slug": "avengers-doomsday",
+    "title": "Avengers: Doomsday",
+    "type": "movie",
+    "category": "Hollywood",
+    "year": "2026",
+    "genre": "Superhero, Action, Sci-Fi, Adventure",
+    "language": "English",
+    "poster": "pics/Films/AvengersDoomsday/1.jpg",
+    "filename": "AvengersDoomsday.html",
+    "fileName": "AvengersDoomsday.html",
+    "releaseDate": "December 18, 2026",
+    "status": "upcoming",
+    "director": "Anthony Russo, Joe Russo",
+    "url": "AvengersDoomsday.html",
+    "keywords": "Avengers: Doomsday, AvengersDoomsday, avengers-doomsday, Avengers5, Doomsday, Anthony Russo, Joe Russo, English, Superhero, Action, Sci-Fi, Adventure, 2026, Robert Downey Jr., Chris Evans, Chris Hemsworth, Anthony Mackie, Pedro Pascal, Vanessa Kirby, Joseph Quinn, Ebon Moss-Bachrach, Florence Pugh, Sebastian Stan, Paul Rudd, Tom Hiddleston",
+    "ratings": []
+  },
+  {
+    "id": "DunePartThree",
+    "slug": "dune-part-three",
+    "title": "Dune: Part Three",
+    "type": "movie",
+    "category": "Hollywood",
+    "year": "2026",
+    "genre": "Sci-Fi, Drama, Adventure, Epic",
+    "language": "English",
+    "poster": "pics/Films/DunePartThree/1.jpg",
+    "filename": "DunePartThree.html",
+    "fileName": "DunePartThree.html",
+    "releaseDate": "December 18, 2026",
+    "status": "upcoming",
+    "director": "Denis Villeneuve",
+    "url": "DunePartThree.html",
+    "keywords": "Dune: Part Three, DunePartThree, dune-part-three, Dune3, DuneMessiah, DunePart3, Denis Villeneuve, English, Sci-Fi, Drama, Adventure, Epic, 2026, Timothée Chalamet, Zendaya, Florence Pugh, Rebecca Ferguson, Anya Taylor-Joy, Robert Pattinson, Jason Momoa, Javier Bardem, Charlotte Rampling, Isaach de Bankolé",
+    "ratings": [
+      {
+        "source": "Rotten Tomatoes",
+        "score": "78%",
+        "url": "https://www.rottentomatoes.com/m/dune_part_three",
+        "icon": "pics/RatingSiteLogos/rotten-tomatoes-fresh.png"
+      },
+      {
+        "source": "Metacritic",
+        "score": "68/100",
+        "url": "https://www.metacritic.com/movie/dune-part-three/",
+        "icon": "pics/RatingSiteLogos/metacritic.png"
+      },
+      {
+        "source": "Common Sense Media",
+        "score": "5/5",
+        "url": "https://www.commonsensemedia.org/movie-reviews/dune-part-three",
+        "icon": "pics/RatingSiteLogos/common-sense-media.png"
+      }
+    ]
+  },
+  {
+    "id": "DunePartTwo",
+    "slug": "dune-part-two",
+    "title": "Dune: Part Two",
+    "type": "movie",
+    "category": "Hollywood",
+    "year": "2024",
+    "genre": "Sci-Fi, Adventure, Action, Drama, Epic",
+    "language": "English",
+    "poster": "pics/Films/DunePartTwo/1.jpg",
+    "filename": "DunePartTwo.html",
+    "fileName": "DunePartTwo.html",
+    "releaseDate": "March 1, 2024",
+    "status": "released",
+    "director": "Denis Villeneuve",
+    "url": "DunePartTwo.html",
+    "keywords": "Dune: Part Two, DunePartTwo, dune-part-two, Dune2, DunePart2, Denis Villeneuve, English, Sci-Fi, Adventure, Action, Drama, Epic, 2024, Timothée Chalamet, Zendaya, Rebecca Ferguson, Javier Bardem, Josh Brolin, Austin Butler, Florence Pugh, Dave Bautista, Christopher Walken, Léa Seydoux, Stellan Skarsgård, Charlotte Rampling",
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "8.5/10",
+        "url": "https://oakshow.in/DunePartTwo.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "8.4/10",
+        "url": "https://www.imdb.com/title/tt15239678/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Rotten Tomatoes",
+        "score": "92%",
+        "url": "https://www.rottentomatoes.com/m/dune_part_two",
+        "icon": "pics/RatingSiteLogos/rotten-tomatoes-certified-fresh.png"
+      }
+    ],
+    "score": 8.5
+  },
+  {
+    "id": "DunePartOne",
+    "slug": "dune-part-one",
+    "title": "Dune: Part One",
+    "type": "movie",
+    "category": "Hollywood",
+    "year": "2021",
+    "genre": "Sci-Fi, Adventure, Drama, Epic",
+    "language": "English",
+    "poster": "pics/Films/DunePartOne/1.jpg",
+    "filename": "DunePartOne.html",
+    "fileName": "DunePartOne.html",
+    "releaseDate": "October 22, 2021",
+    "status": "released",
+    "director": "Denis Villeneuve",
+    "url": "DunePartOne.html",
+    "keywords": "Dune: Part One, DunePartOne, dune-part-one, Dune2021, Dune, Denis Villeneuve, English, Sci-Fi, Adventure, Drama, Epic, 2021, Timothée Chalamet, Rebecca Ferguson, Oscar Isaac, Josh Brolin, Stellan Skarsgård, Dave Bautista, Zendaya, Jason Momoa, Javier Bardem, Charlotte Rampling",
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "8/10",
+        "url": "https://oakshow.in/DunePartOne.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "8/10",
+        "url": "https://www.imdb.com/title/tt1160419/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Rotten Tomatoes",
+        "score": "83%",
+        "url": "https://www.rottentomatoes.com/m/dune_2021",
+        "icon": "pics/RatingSiteLogos/rotten-tomatoes-certified-fresh.png"
+      }
+    ],
+    "score": 8
+  },
+  {
+    "id": "Aaram2026Film",
+    "slug": "aaram-2026-film",
+    "title": "Aaram",
+    "type": "movie",
+    "category": "Indian",
+    "year": "2026",
+    "genre": "Crime, Psychological Thriller, Mystery, Drama",
+    "language": "Malayalam",
+    "poster": "pics/Films/Aaram2026Film/1.jpg",
+    "filename": "Aaram2026Film.html",
+    "fileName": "Aaram2026Film.html",
+    "releaseDate": "September 25, 2026",
+    "status": "released",
+    "director": "Rajeesh Parameswaran",
+    "url": "Aaram2026Film.html",
+    "keywords": "Aaram, Aaram2026Film, aaram-2026-film, Aaram2026, AaramMalayalam, Rajeesh Parameswaran, Malayalam, Crime, Psychological Thriller, Mystery, Drama, 2026, Saiju Kurup, Anju Kurian, Siddique, Askar Ali, Sudheesh, Shaheen Siddique, Meera Vasudevan, Surabhi Santhosh, Manoj K. U., Gokulan",
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "5.6/10",
+        "url": "https://oakshow.in/Aaram2026Film.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-this-one-is-above-average.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "6.2/10",
+        "url": "https://www.imdb.com/title/tt39460608/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Times of India",
+        "score": "2.5/5",
+        "url": "https://timesofindia.indiatimes.com/entertainment/malayalam/movie-reviews/aaram/movie-review/134501360.cms",
+        "icon": "pics/RatingSiteLogos/times-of-india.ico"
+      }
+    ],
+    "score": 5.6
+  },
+  {
+    "id": "Bouma",
+    "slug": "bouma",
+    "title": "Bouma",
+    "type": "movie",
+    "category": "Indian",
+    "year": "2026",
+    "genre": "Gothic Horror, Mystery, Thriller",
+    "language": "Malayalam",
+    "poster": "pics/Films/Bouma/1.jpg",
+    "filename": "Bouma.html",
+    "fileName": "Bouma.html",
+    "releaseDate": "November 12, 2026",
+    "status": "released",
+    "director": "Rejin S. Babu",
+    "url": "Bouma.html",
+    "keywords": "Bouma, bouma, Bouma2026, Rejin S. Babu, Malayalam, Gothic Horror, Mystery, Thriller, 2026, Dileesh Pothan, Revathy Sharma, Sagar Surya, Vineeth, Madhupal, Aditi Balan, Lenaa, Mokksha",
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "6.1/10",
+        "url": "https://oakshow.in/Bouma.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-safe.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "7.4/10",
+        "url": "https://en.wikipedia.org/wiki/Bouma_(film)",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "The Indian Express",
+        "score": "3/5",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/bouma-review-dileesh-pothans-technically-dazzling-gothic-thriller-is-marred-by-weak-writing-10961068/",
+        "icon": "pics/RatingSiteLogos/indian-express.png"
+      }
+    ],
+    "score": 6.1
+  },
+  {
+    "id": "King2026Film",
+    "slug": "king-2026-film",
+    "title": "King",
+    "type": "movie",
+    "category": "Indian",
+    "year": "2026",
+    "genre": "Action, Thriller, Crime, Drama",
+    "language": "Hindi",
+    "poster": "pics/Films/King2026Film/1.jpg",
+    "filename": "King2026Film.html",
+    "fileName": "King2026Film.html",
+    "releaseDate": "December 24, 2026",
+    "status": "upcoming",
+    "director": "Siddharth Anand",
+    "url": "King2026Film.html",
+    "keywords": "King, King2026Film, king-2026-film, King2026, SRKKing, Siddharth Anand, Hindi, Action, Thriller, Crime, Drama, 2026, Shah Rukh Khan, Suhana Khan, Abhishek Bachchan, Deepika Padukone, Anil Kapoor, Rani Mukerji, Jackie Shroff, Jaideep Ahlawat, Arshad Warsi, Raghav Juyal, Abhay Verma",
+    "ratings": []
+  },
+  {
+    "id": "MakkalKaavalan",
+    "slug": "makkal-kaavalan",
+    "title": "Makkal Kaavalan",
+    "type": "movie",
+    "category": "Indian",
+    "year": "2026",
+    "genre": "Social Drama, Crime, Action",
+    "language": "Tamil",
+    "poster": "pics/Films/MakkalKaavalan/1.jpg",
+    "filename": "MakkalKaavalan.html",
+    "fileName": "MakkalKaavalan.html",
+    "releaseDate": "December 4, 2026",
+    "status": "released",
+    "director": "Santhosh Kumar",
+    "url": "MakkalKaavalan.html",
+    "keywords": "Makkal Kaavalan, MakkalKaavalan, makkal-kaavalan, MakkalKaavalan2026, Santhosh Kumar, Tamil, Social Drama, Crime, Action, 2026, K. Manikandan, Divya Sripada, Vagai Chandrasekar, Sabumon Abdusamad, Unnimaya Prasad, Jensan Diwakar, A. Venkatesh, R. K. Vijaimurugan, Shanmugam Muthusamy, Lallu",
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "8/10",
+        "url": "https://oakshow.in/MakkalKaavalan.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "9/10",
+        "url": "https://www.imdb.com/title/tt43748976/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "NDTV",
+        "score": "3.5/5",
+        "url": "https://www.ndtv.com/entertainment/makkal-kaavalan-review-manikandans-film-makes-its-point-without-naming-its-protagonist-ambedkar-3-5-stars-12428040/amp/1",
+        "icon": "pics/RatingSiteLogos/ndtv.ico"
+      }
+    ],
+    "score": 8
+  },
+  {
+    "id": "TheManwiththeBag",
+    "slug": "the-man-with-the-bag",
+    "title": "The Man with the Bag",
+    "type": "movie",
+    "category": "Hollywood",
+    "year": "2026",
+    "genre": "Action, Comedy, Family, Holiday",
+    "language": "English",
+    "poster": "pics/Films/TheManwiththeBag/1.jpg",
+    "filename": "TheManwiththeBag.html",
+    "fileName": "TheManwiththeBag.html",
+    "releaseDate": "December 2, 2026",
+    "status": "released",
+    "director": "Adam Shankman",
+    "url": "TheManwiththeBag.html",
+    "keywords": "The Man with the Bag, TheManwiththeBag, the-man-with-the-bag, ManWithTheBag, Adam Shankman, English, Action, Comedy, Family, Holiday, 2026, Arnold Schwarzenegger, Alan Ritchson, Awkwafina, Berkeley James, Liza Koshy, Kyle Mooney, Jane Krakowski, Ken Jeong",
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "4.3/10",
+        "url": "https://oakshow.in/TheManwiththeBag.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-to-watch-it-at-your-own-risk.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "5.7/10",
+        "url": "https://www.imdb.com/title/tt16995302/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Rotten Tomatoes",
+        "score": "17%",
+        "url": "https://www.rottentomatoes.com/m/the_man_with_the_bag",
+        "icon": "pics/RatingSiteLogos/rotten-tomatoes-rotten.png"
+      }
+    ],
+    "score": 4.3
+  },
+  {
+    "id": "Train2026Movie",
+    "slug": "train-2026-movie",
+    "title": "Train (2026 Tamil Movie)",
+    "type": "movie",
+    "category": "Indian",
+    "year": "2026",
+    "genre": "Action, Crime, Mystery, Thriller",
+    "language": "Tamil",
+    "poster": "pics/Films/Train2026Movie/1.jpg",
+    "filename": "Train2026Movie.html",
+    "fileName": "Train2026Movie.html",
+    "releaseDate": "December 4, 2026",
+    "status": "released",
+    "director": "Mysskin",
+    "url": "Train2026Movie.html",
+    "keywords": "Train (2026 Tamil Movie), Train2026Movie, train-2026-movie, Train2026, TrainTamilMovie, Mysskin, Tamil, Action, Crime, Mystery, Thriller, 2026, Vijay Sethupathi, Shruti Haasan, Nassar, Yugi Sethu, Narain, K. S. Ravikumar, Sampath Raj, Kalaiyarasan, Ira Dayanand, Vincent Ashokan",
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "6/10",
+        "url": "https://oakshow.in/Train2026Movie.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-safe.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "6.4/10",
+        "url": "https://www.imdb.com/title/tt27192640/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "India Today",
+        "score": "2.5/5",
+        "url": "https://www.indiatoday.in/movies/reviews/story/train-movie-review-vijay-sethupathi-mysskin-investigative-thriller-3053924-2026-12-04",
+        "icon": "pics/RatingSiteLogos/india-today.ico"
+      }
+    ],
+    "score": 6
+  },
+  {
+    "id": "MayanChapter1BeyondtheShadows",
+    "slug": "mayan-chapter-1-beyond-the-shadows",
+    "title": "Mayan: Chapter 1 – Beyond the Shadows",
+    "type": "movie",
+    "category": "Indian",
+    "year": "2026",
+    "genre": "Supernatural, Dark Fantasy, Mystery, Thriller",
+    "language": "Malayalam",
+    "poster": "pics/Films/MayanChapter1BeyondtheShadows/1.jpg",
+    "filename": "MayanChapter1BeyondtheShadows.html",
+    "fileName": "MayanChapter1BeyondtheShadows.html",
+    "releaseDate": "December 3, 2026",
+    "status": "released",
+    "director": "Jithin K. Jose",
+    "url": "MayanChapter1BeyondtheShadows.html",
+    "keywords": "Mayan: Chapter 1 – Beyond the Shadows, MayanChapter1BeyondtheShadows, mayan-chapter-1-beyond-the-shadows, MayanChapter1, Mayan2026, Jithin K. Jose, Malayalam, Supernatural, Dark Fantasy, Mystery, Thriller, 2026, Jayasurya, Nyla Usha, Vijay Babu, Vishnu Agasthya, Aiswarya Raj, Niranjana Anoop, Aarsha Chandini Baiju, Gibin Gopinath",
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "7.5/10",
+        "url": "https://oakshow.in/MayanChapter1BeyondtheShadows.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-safe.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "7.4/10",
+        "url": "https://www.imdb.com/title/tt40919730/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Times of India",
+        "score": "2.5/5",
+        "url": "https://timesofindia.indiatimes.com/entertainment/malayalam/movie-reviews/mayan/movie-review/136454460.cms",
+        "icon": "pics/RatingSiteLogos/times-of-india.ico"
+      }
+    ],
+    "score": 7.5
+  },
+  {
+    "id": "Eetha",
+    "slug": "eetha",
+    "title": "Eetha",
+    "type": "movie",
+    "category": "Indian",
+    "year": "2026",
+    "genre": "Biography, Musical, Drama",
+    "language": "Hindi",
+    "poster": "pics/Films/Eetha/1.jpg",
+    "filename": "Eetha.html",
+    "fileName": "Eetha.html",
+    "releaseDate": "December 4, 2026",
+    "status": "released",
+    "director": "Laxman Utekar",
+    "url": "Eetha.html",
+    "keywords": "Eetha, eetha, Eetha2026, Laxman Utekar, Hindi, Biography, Musical, Drama, 2026, Shraddha Kapoor, Randeep Hooda, Mohammed Zeeshan Ayyub, Siddharth Jadhav, Ishtiyak Khan, Anant Joshi, Nana Patekar, Akshara Singh, Ulka Gupta",
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "6.5/10",
+        "url": "https://oakshow.in/Eetha.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-safe.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "9.3/10",
+        "url": "https://www.imdb.com/title/tt38840418/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Times of India",
+        "score": "3.5/5",
+        "url": "https://timesofindia.indiatimes.com/entertainment/hindi/eetha/movie-review/136439702.cms",
+        "icon": "pics/RatingSiteLogos/times-of-india.ico"
+      }
+    ],
+    "score": 6.5
+  },
+  {
+    "id": "MaatrubhumiMayWarRestinPeace",
+    "slug": "maatrubhumi-may-war-rest-in-peace",
+    "title": "Maatrubhumi: May War Rest in Peace",
+    "type": "movie",
+    "category": "Indian",
+    "year": "2026",
+    "genre": "War, Drama, Action",
+    "language": "Hindi",
+    "poster": "pics/Films/MaatrubhumiMayWarRestinPeace/1.jpg",
+    "filename": "MaatrubhumiMayWarRestinPeace.html",
+    "fileName": "MaatrubhumiMayWarRestinPeace.html",
+    "releaseDate": "December 4, 2026",
+    "status": "released",
+    "director": "Apoorva Lakhia",
+    "url": "MaatrubhumiMayWarRestinPeace.html",
+    "keywords": "Maatrubhumi: May War Rest in Peace, MaatrubhumiMayWarRestinPeace, maatrubhumi-may-war-rest-in-peace, Maatrubhumi, BattleOfGalwan, Apoorva Lakhia, Hindi, War, Drama, Action, 2026, Salman Khan, Chitrangda Singh, Anoop Bikram Shahi, Zeyn Shaw, Prashant Tamang, Ankur Bhatia, Dayashankar Pandey, Jason Tham, Abhilash Chaudhary",
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "4/10",
+        "url": "https://oakshow.in/MaatrubhumiMayWarRestinPeace.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-to-watch-it-at-your-own-risk.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "7.5/10",
+        "url": "https://www.imdb.com/title/tt27610832/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Hindustan Times",
+        "score": "2.5/5",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/maatrubhumi-review-salman-khans-war-drama-has-a-moving-climax-but-getting-there-is-an-exhausting-battle-101796373200906.html",
+        "icon": "pics/RatingSiteLogos/hindustan-times.png"
+      }
+    ],
+    "score": 4
+  },
+  {
+    "id": "LustStories3",
+    "slug": "luststories3",
+    "title": "Lust Stories 3",
+    "type": "movie",
+    "category": "Indian",
+    "year": "2026",
+    "genre": "Drama, Romance",
+    "language": "Hindi",
+    "poster": "pics/Films/LustStories3/1.jpg",
+    "filename": "LustStories3.html",
+    "fileName": "LustStories3.html",
+    "releaseDate": "September 18, 2026",
+    "status": "released",
+    "director": "Vikramaditya Motwane, Kiran Rao, Shakun Batra, Vishal Bhardwaj",
+    "url": "LustStories3.html",
+    "keywords": "Lust Stories 3, LustStories3, Lust Stories Part 3, Lust Stories 3 Netflix, Vikramaditya Motwane, Kiran Rao, Shakun Batra, Vishal Bhardwaj, Hindi, Drama, Romance, 2026, Radhika Apte, Konkona Sen Sharma, Vijay Varma, Ali Fazal, Radhika Madan, Aditi Rao Hydari, Siddharth, Abhishek Banerjee, Gurfateh Pirzada, Sana Thampi",
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "5/10",
+        "url": "",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-an-average.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "5.2/10",
+        "url": "https://www.imdb.com/title/tt39667834/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "India Today",
+        "score": "4.1/5",
+        "url": "https://www.indiatoday.in/entertainment/ott/story/lust-stories-3-review-four-bedrooms-four-desires-but-only-one-story-really-seduces-2997509-2026-09-18",
+        "icon": "pics/RatingSiteLogos/india-today.ico"
+      }
+    ],
+    "score": 5
+  },
+  {
+    "id": "FatherFigures",
+    "slug": "father-figures",
+    "title": "Father Figures",
+    "type": "movie",
+    "category": "Hollywood",
+    "year": "2016",
+    "genre": "Road Trip Comedy",
+    "language": "English",
+    "poster": "pics/Films/Bastards/4.jpg",
+    "filename": "FatherFigures.html",
+    "fileName": "FatherFigures.html",
+    "releaseDate": "Jan 27 2016 (United States)",
+    "status": "released",
+    "director": "",
+    "url": "FatherFigures.html",
+    "keywords": "Father Figures, FatherFigures, English, Road Trip Comedy, 2016",
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "5/10"
+      }
+    ],
+    "score": 5
+  },
+  {
     "id": "HailMaryMalayalam",
     "slug": "hail-mary-malayalam",
     "title": "Hail Mary",
