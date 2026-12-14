@@ -2037,14 +2037,24 @@
         "poster": "pics/Films/MayanChapter1BeyondtheShadows/1.jpg"
       },
       {
-        "title": "Hail Mary",
-        "link": "HailMaryMalayalam.html",
-        "poster": "pics/Films/HailMaryMalayalam/1.jpg"
+        "title": "Adam Joan (film)",
+        "link": "AdamJohn.html",
+        "poster": "pics/Films/Adam%20John/1.jpg"
       },
       {
         "title": "9 Malayalam Movie",
         "link": "9.html",
-        "poster": "pics/Films/9/2.jpg"
+        "poster": "pics/Films/9/1.jpg"
+      },
+      {
+        "title": "The Priest",
+        "link": "ThePriest.html",
+        "poster": "pics/Films/ThePriest/1.jpg"
+      },
+      {
+        "title": "Hail Mary",
+        "link": "HailMaryMalayalam.html",
+        "poster": "pics/Films/HailMaryMalayalam/1.jpg"
       },
       {
         "title": "Forensic : The Science of a Crime",
@@ -3334,14 +3344,29 @@
     ],
     "similar": [
       {
-        "title": "Hail Mary",
-        "link": "HailMaryMalayalam.html",
-        "poster": "pics/Films/HailMaryMalayalam/1.jpg"
+        "title": "Bouma",
+        "link": "Bouma.html",
+        "poster": "pics/Films/Bouma/1.jpg"
+      },
+      {
+        "title": "Adam Joan (film)",
+        "link": "AdamJohn.html",
+        "poster": "pics/Films/Adam%20John/1.jpg"
       },
       {
         "title": "9 Malayalam Movie",
         "link": "9.html",
-        "poster": "pics/Films/9/2.jpg"
+        "poster": "pics/Films/9/1.jpg"
+      },
+      {
+        "title": "The Priest",
+        "link": "ThePriest.html",
+        "poster": "pics/Films/ThePriest/1.jpg"
+      },
+      {
+        "title": "Hail Mary",
+        "link": "HailMaryMalayalam.html",
+        "poster": "pics/Films/HailMaryMalayalam/1.jpg"
       },
       {
         "title": "Forensic : The Science of a Crime",
@@ -23906,6 +23931,26 @@
       }
     ],
     "similar": [
+      {
+        "title": "Mayan: Chapter 1 – Beyond the Shadows",
+        "link": "MayanChapter1BeyondtheShadows.html",
+        "poster": "pics/Films/MayanChapter1BeyondtheShadows/1.jpg"
+      },
+      {
+        "title": "Bouma",
+        "link": "Bouma.html",
+        "poster": "pics/Films/Bouma/1.jpg"
+      },
+      {
+        "title": "Adam Joan (film)",
+        "link": "AdamJohn.html",
+        "poster": "pics/Films/Adam%20John/1.jpg"
+      },
+      {
+        "title": "9 Malayalam Movie",
+        "link": "9.html",
+        "poster": "pics/Films/9/1.jpg"
+      },
       {
         "title": "Ezra",
         "link": "Ezra.html",
@@ -47094,6 +47139,26 @@
       }
     ],
     "similar": [
+      {
+        "title": "Mayan: Chapter 1 – Beyond the Shadows",
+        "link": "MayanChapter1BeyondtheShadows.html",
+        "poster": "pics/Films/MayanChapter1BeyondtheShadows/1.jpg"
+      },
+      {
+        "title": "Bouma",
+        "link": "Bouma.html",
+        "poster": "pics/Films/Bouma/1.jpg"
+      },
+      {
+        "title": "Adam Joan (film)",
+        "link": "AdamJohn.html",
+        "poster": "pics/Films/Adam%20John/1.jpg"
+      },
+      {
+        "title": "The Priest",
+        "link": "ThePriest.html",
+        "poster": "pics/Films/ThePriest/1.jpg"
+      },
       {
         "title": "Ezra",
         "link": "Ezra.html",
@@ -136110,7 +136175,28 @@
         "label": "Connect on Twitter / X"
       }
     ],
-    "similar": [],
+    "similar": [
+      {
+        "title": "Mayan: Chapter 1 – Beyond the Shadows",
+        "link": "MayanChapter1BeyondtheShadows.html",
+        "poster": "pics/Films/MayanChapter1BeyondtheShadows/1.jpg"
+      },
+      {
+        "title": "Bouma",
+        "link": "Bouma.html",
+        "poster": "pics/Films/Bouma/1.jpg"
+      },
+      {
+        "title": "9 Malayalam Movie",
+        "link": "9.html",
+        "poster": "pics/Films/9/1.jpg"
+      },
+      {
+        "title": "The Priest",
+        "link": "ThePriest.html",
+        "poster": "pics/Films/ThePriest/1.jpg"
+      }
+    ],
     "videos": [
       {
         "url": "https://www.youtube.com/watch?v=EYO9uZg3AKw",

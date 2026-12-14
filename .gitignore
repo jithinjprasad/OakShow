@@ -13,3 +13,4 @@ oakshow-prod-clean/
 *.backup*
 screenshot*.png
 .kilo/
+src/generated/

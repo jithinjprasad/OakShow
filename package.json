@@ -4,8 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "predev": "node scripts/build-data-chunks.js",
     "dev": "vite",
-    "build": "vite build && node scripts/generate-static-pages.js",
+    "build": "node scripts/build-data-chunks.js && vite build && node scripts/generate-static-pages.js",
     "preview": "vite preview",
     "start": "node server.js",
     "extract": "node scripts/extract_data.cjs"

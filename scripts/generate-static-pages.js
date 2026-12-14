@@ -29,6 +29,236 @@ function escapeHtml(str) {
     .replace(/'/g, '&#039;');
 }
 
+function escapeXml(str) {
+  if (!str) return '';
+  return String(str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&apos;');
+}
+
+function formatDateIso(dateObj) {
+  const y = dateObj.getUTCFullYear();
+  const m = String(dateObj.getUTCMonth() + 1).padStart(2, '0');
+  const d = String(dateObj.getUTCDate()).padStart(2, '0');
+  return `${y}-${m}-${d}`;
+}
+
+function parseToIsoDate(rawStr, maxIsoDate) {
+  if (!rawStr) return null;
+  const cleaned = String(rawStr)
+    .replace(/\(.*?\)/g, '')
+    .replace(/,/g, ', ')
+    .replace(/\s+/g, ' ')
+    .trim();
+  if (!cleaned) return null;
+
+  // Handle DD-MM-YYYY format (common in OakShow blogs/reviews)
+  const dmyMatch = cleaned.match(/^(\d{1,2})-(\d{1,2})-(\d{4})$/);
+  if (dmyMatch) {
+    const dt = new Date(Date.UTC(parseInt(dmyMatch[3], 10), parseInt(dmyMatch[2], 10) - 1, parseInt(dmyMatch[1], 10)));
+    if (!isNaN(dt.getTime())) {
+      const iso = formatDateIso(dt);
+      return iso > maxIsoDate ? maxIsoDate : iso;
+    }
+  }
+
+  const ts = Date.parse(cleaned);
+  if (!isNaN(ts)) {
+    const dt = new Date(ts);
+    const yr = dt.getUTCFullYear();
+    if (yr >= 1950 && yr <= 2100) {
+      const iso = formatDateIso(dt);
+      return iso > maxIsoDate ? maxIsoDate : iso;
+    }
+  }
+
+  const yrMatch = cleaned.match(/\b((?:19|20)\d{2})\b/);
+  if (yrMatch) {
+    const iso = `${yrMatch[1]}-01-01`;
+    return iso > maxIsoDate ? maxIsoDate : iso;
+  }
+
+  return null;
+}
+
+function buildSitemapXml({ allMovies, allSeries, allReviews, allCritics, allBlogs }) {
+  const todayIso = formatDateIso(new Date());
+  const seenUrls = new Set();
+  const entries = [];
+
+  const addUrl = (locPath, lastmod, changefreq = 'monthly', priority = '0.7') => {
+    const normalizedPath = locPath === '/' ? '/' : `/${String(locPath).replace(/^\/+/, '')}`;
+    const fullUrl = normalizedPath === '/' ? `${DOMAIN}/` : `${DOMAIN}${encodeURI(normalizedPath)}`;
+    const dedupeKey = fullUrl.toLowerCase();
+    if (seenUrls.has(dedupeKey)) return;
+    seenUrls.add(dedupeKey);
+    entries.push({
+      loc: fullUrl,
+      lastmod: lastmod || todayIso,
+      changefreq,
+      priority
+    });
+  };
+
+  // 1. Homepage
+  addUrl('/', todayIso, 'daily', '1.0');
+
+  // 2. Canonical Category Hubs & Specialty Portals (skip duplicate alias pages)
+  const canonicalHubs = [
+    { path: 'indian.html', freq: 'daily', prio: '0.9' },
+    { path: 'hollywood.html', freq: 'daily', prio: '0.9' },
+    { path: 'international.html', freq: 'daily', prio: '0.9' },
+    { path: 'ott.html', freq: 'daily', prio: '0.9' },
+    { path: 'upcoming.html', freq: 'daily', prio: '0.9' },
+    { path: 'releases.html', freq: 'daily', prio: '0.9' },
+    { path: 'series-hub.html', freq: 'weekly', prio: '0.9' },
+    { path: 'OakShowReviews.html', freq: 'weekly', prio: '0.9' },
+    { path: 'OakShowBlog.html', freq: 'weekly', prio: '0.85' },
+    { path: 'OakShowNews.html', freq: 'daily', prio: '0.85' },
+    { path: 'OakShowGalleries.html', freq: 'weekly', prio: '0.8' },
+    { path: 'remarks.html', freq: 'monthly', prio: '0.8' },
+    { path: 'music.html', freq: 'weekly', prio: '0.75' },
+    { path: 'trailers.html', freq: 'weekly', prio: '0.8' },
+    { path: 'events.html', freq: 'monthly', prio: '0.7' },
+    { path: 'sports-hub.html', freq: 'monthly', prio: '0.7' },
+    { path: 'games-books.html', freq: 'monthly', prio: '0.7' },
+    { path: 'Careers.html', freq: 'monthly', prio: '0.7' },
+    { path: 'emergencies.html', freq: 'monthly', prio: '0.7' },
+    { path: 'copyright-policy.html', freq: 'yearly', prio: '0.4' },
+    { path: 'Releases2026October.html', freq: 'weekly', prio: '0.8' },
+    { path: 'HollywoodReleases2026October.html', freq: 'weekly', prio: '0.8' },
+    { path: 'Releases2026April.html', freq: 'monthly', prio: '0.75' },
+    { path: 'HollywoodReleases2026April.html', freq: 'monthly', prio: '0.75' },
+    { path: 'Releases2026March.html', freq: 'monthly', prio: '0.75' },
+    { path: 'HollywoodReleases2026March.html', freq: 'monthly', prio: '0.75' },
+    { path: 'Releases2022May.html', freq: 'yearly', prio: '0.6' },
+    { path: 'HollywoodReleases2022May.html', freq: 'yearly', prio: '0.6' },
+    { path: 'keralafloods.html', freq: 'yearly', prio: '0.5' },
+    { path: 'keralafloods2019.html', freq: 'yearly', prio: '0.5' },
+    { path: 'coronavirusoutbreak.html', freq: 'yearly', prio: '0.5' }
+  ];
+  for (const h of canonicalHubs) {
+    addUrl(h.path, todayIso, h.freq, h.prio);
+  }
+
+  // 3. Valid Movies (deduplicated, sorted newest/upcoming first for optimal crawl priority)
+  const validMovies = [];
+  const seenMovieIds = new Set();
+  for (const m of allMovies || []) {
+    if (!m) continue;
+    const idLower = (m.id || '').toLowerCase();
+    const typeLower = (m.type || '').toLowerCase();
+    if (typeLower === 'series' || typeLower === 'episode' || m.isEpisode) continue;
+    if (idLower === 'lanterns' || idLower.startsWith('lanterns')) continue;
+    if (/[sS]\d+[eE]\d+/.test(idLower) || /dbsepisode/i.test(idLower) || /\bepisode\s*\d+/i.test(idLower)) continue;
+    if (seenMovieIds.has(idLower)) continue;
+
+    const fileProp = m.fileName || m.filename;
+    const filename = fileProp ? fileProp.replace(/^\/+/, '') : (m.id ? `${m.id}.html` : null);
+    if (!filename) continue;
+    const fnameLower = filename.toLowerCase();
+    if (fnameLower === '30-feel-good-films-to-watch-during-lockdown.html') continue;
+    if (fnameLower === 'tags.html' || fnameLower.startsWith('tags/')) continue;
+
+    seenMovieIds.add(idLower);
+    const yr = parseInt(m.year, 10) || 0;
+    const isUpcoming = (m.status || '').toLowerCase().trim() === 'upcoming';
+    validMovies.push({ m, filename, yr, isUpcoming });
+  }
+
+  validMovies.sort((a, b) => {
+    if (b.yr !== a.yr) return b.yr - a.yr;
+    return (b.isUpcoming ? 1 : 0) - (a.isUpcoming ? 1 : 0);
+  });
+
+  for (const { m, filename, yr, isUpcoming } of validMovies) {
+    const boxOfficeDate = parseToIsoDate(m.boxOffice?.lastUpdated, todayIso);
+    const relDate = parseToIsoDate(m.releaseDate, todayIso);
+    const yrDate = yr >= 1950 ? (yr >= 2026 ? todayIso : `${yr}-01-01`) : null;
+
+    let lastmod = todayIso;
+    if (boxOfficeDate) {
+      lastmod = boxOfficeDate;
+    } else if (yr >= 2026 || isUpcoming) {
+      lastmod = todayIso;
+    } else if (relDate) {
+      lastmod = relDate;
+    } else if (yrDate) {
+      lastmod = yrDate > todayIso ? todayIso : yrDate;
+    }
+
+    const priority = (yr >= 2026 || isUpcoming) ? '0.9' : (yr >= 2024 ? '0.8' : '0.7');
+    const changefreq = (yr >= 2026 || isUpcoming) ? 'weekly' : 'monthly';
+    addUrl(filename, lastmod, changefreq, priority);
+  }
+
+  // 4. Web Series, Seasons & Episodes
+  for (const s of allSeries || []) {
+    if (!s) continue;
+    const filename = s.filename ? s.filename.replace(/^\/+/, '') : (s.id ? `${s.id}.html` : null);
+    if (!filename) continue;
+    const yr = parseInt(s.year, 10) || 0;
+    const lastmod = (yr >= 2025) ? todayIso : (parseToIsoDate(s.releaseDate || s.year, todayIso) || todayIso);
+    addUrl(filename, lastmod, yr >= 2025 ? 'weekly' : 'monthly', yr >= 2025 ? '0.85' : '0.8');
+
+    if (Array.isArray(s.seasonsData)) {
+      for (const sd of s.seasonsData) {
+        if (!sd?.filename) continue;
+        addUrl(sd.filename, lastmod, 'monthly', '0.7');
+      }
+    }
+    if (Array.isArray(s.episodes)) {
+      for (const ep of s.episodes) {
+        if (!ep?.filename) continue;
+        const epDate = parseToIsoDate(ep.airDate, todayIso) || lastmod;
+        addUrl(ep.filename, epDate, 'yearly', '0.6');
+      }
+    }
+  }
+
+  // 5. Editorial Blog Articles
+  for (const b of allBlogs || []) {
+    if (!b?.link) continue;
+    const cleanFilename = b.link.replace(/^\/+/, '');
+    const blogDate = parseToIsoDate(b.updatedDate || b.date, todayIso) || todayIso;
+    addUrl(cleanFilename, blogDate, 'monthly', '0.85');
+  }
+
+  // 6. Critic Reviews (canonical root URLs)
+  for (const rev of allReviews || []) {
+    if (!rev || (!rev.id && !rev.link)) continue;
+    const rawName = rev.link ? rev.link.replace(/^\/+/, '') : `${rev.id}.html`;
+    const cleanFilename = rawName.endsWith('.html') ? rawName : `${rawName}.html`;
+    const revDate = parseToIsoDate(rev.date, todayIso) || todayIso;
+    addUrl(cleanFilename, revDate, 'monthly', '0.75');
+  }
+
+  // 7. Critic Profiles
+  for (const c of allCritics || []) {
+    addUrl(`Profiles/CriticProfiles/${c.folder}/index.html`, todayIso, 'monthly', '0.7');
+  }
+
+  const lines = [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+  ];
+  for (const e of entries) {
+    lines.push('  <url>');
+    lines.push(`    <loc>${escapeXml(e.loc)}</loc>`);
+    lines.push(`    <lastmod>${e.lastmod}</lastmod>`);
+    lines.push(`    <changefreq>${e.changefreq}</changefreq>`);
+    lines.push(`    <priority>${e.priority}</priority>`);
+    lines.push('  </url>');
+  }
+  lines.push('</urlset>');
+  lines.push('');
+
+  return { xml: lines.join('\n'), totalUrls: entries.length };
+}
+
 function getShareImage(item, folderPrefix = 'Films') {
   if (!item) return `${DOMAIN}/favicon.png`;
   
@@ -697,6 +927,22 @@ async function run() {
       count++;
     }
   }
+
+  // 8. Auto-generate fresh sitemap.xml in both dist/sitemap.xml and public/sitemap.xml
+  const { xml: sitemapXml, totalUrls: sitemapCount } = buildSitemapXml({
+    allMovies,
+    allSeries,
+    allReviews,
+    allCritics,
+    allBlogs: fullBlogs
+  });
+  const distSitemapPath = path.join(distDir, 'sitemap.xml');
+  const publicSitemapPath = path.join(rootDir, 'public', 'sitemap.xml');
+  fs.writeFileSync(distSitemapPath, sitemapXml, 'utf8');
+  if (fs.existsSync(path.join(rootDir, 'public'))) {
+    fs.writeFileSync(publicSitemapPath, sitemapXml, 'utf8');
+  }
+  console.log(`🗺️  Auto-generated sitemap.xml with ${sitemapCount} canonical URLs -> dist/sitemap.xml & public/sitemap.xml`);
 
   console.log(`✅ Successfully generated ${count} static prerendered HTML pages in dist/!`);
 }

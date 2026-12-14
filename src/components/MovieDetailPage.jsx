@@ -182,8 +182,9 @@ export default function MovieDetailPage({
       const gSlug = (g.movieSlug || '').toLowerCase().replace(/[^a-z0-9]/g, '');
       const gTitle = (g.movieTitle || '').toLowerCase().replace(/[^a-z0-9]/g, '');
       if (cleanId === 'michael' && gSlug === 'munnamichael') return false;
-      return (gSlug && (gSlug === cleanId || cleanId.includes(gSlug) || gSlug.includes(cleanId))) ||
-             (gTitle && (gTitle === cleanTitle || cleanTitle.includes(gTitle) || gTitle.includes(cleanTitle)));
+      const slugMatch = gSlug && (gSlug === cleanId || (cleanId.length >= 4 && gSlug.length >= 4 && (cleanId.includes(gSlug) || gSlug.includes(cleanId))));
+      const titleMatch = gTitle && (gTitle === cleanTitle || (cleanTitle.length >= 4 && gTitle.length >= 4 && (cleanTitle.includes(gTitle) || gTitle.includes(cleanTitle))));
+      return slugMatch || titleMatch;
     });
   }, [movie]);
 

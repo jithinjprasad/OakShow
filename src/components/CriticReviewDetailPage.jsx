@@ -18,7 +18,7 @@ import {
   Bookmark
 } from 'lucide-react';
 import criticsData from '../../data/critics.json';
-import moviesData from '../../data/movies.json';
+import { loadMoviesLite, getCachedData } from '../utils/dataLoader';
 import { getOakShowRemark } from '../utils/remarks';
 
 
@@ -30,6 +30,15 @@ export default function CriticReviewDetailPage({
   onToggleBookmark
 }) {
   const [copied, setCopied] = useState(false);
+  const [moviesList, setMoviesList] = useState(() => getCachedData('moviesLite') || []);
+
+  useEffect(() => {
+    let active = true;
+    if (moviesList.length === 0) {
+      loadMoviesLite().then((d) => { if (active) setMoviesList(d || []); }).catch(() => {});
+    }
+    return () => { active = false; };
+  }, [moviesList.length]);
 
   // Scroll to top on mount or when review changes
   useEffect(() => {
@@ -53,13 +62,13 @@ export default function CriticReviewDetailPage({
 
   // Find linked movie if available
   const linkedMovie = useMemo(() => {
-    if (!review) return null;
+    if (!review || !moviesList.length) return null;
     if (review.movieId) {
-      const found = moviesData.find(m => m.id?.toLowerCase() === review.movieId.toLowerCase());
+      const found = moviesList.find(m => m.id?.toLowerCase() === review.movieId.toLowerCase());
       if (found) return found;
     }
     if (review.targetId) {
-      const found = moviesData.find(m => m.id?.toLowerCase() === review.targetId.toLowerCase());
+      const found = moviesList.find(m => m.id?.toLowerCase() === review.targetId.toLowerCase());
       if (found) return found;
     }
     // Attempt match by slug or title
@@ -70,7 +79,7 @@ export default function CriticReviewDetailPage({
       .toLowerCase();
 
     if (cleanSlug) {
-      const found = moviesData.find(m => {
+      const found = moviesList.find(m => {
         const mSlug = (m.id || m.title || '').replace(/[^a-z0-9]/gi, '').toLowerCase();
         return mSlug === cleanSlug || cleanSlug.startsWith(mSlug) || mSlug.startsWith(cleanSlug);
       });
@@ -78,7 +87,7 @@ export default function CriticReviewDetailPage({
     }
 
     return null;
-  }, [review]);
+  }, [review, moviesList]);
 
   // Calculate OakShow Remark info
   const oakRemark = useMemo(() => {

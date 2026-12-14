@@ -1,9 +1,8 @@
-import React, { useState, useMemo, useRef } from 'react';
+import React, { useState, useMemo, useRef, useEffect } from 'react';
 import { Film, Tv, Sparkles, ChevronLeft, ChevronRight, ArrowRight, Calendar, Star, Ticket, MonitorPlay } from 'lucide-react';
 import { getProfileImage, handlePosterError } from '../utils/mediaUtils';
 import { getOakShowRemark } from '../utils/remarks';
-import rawMoviesData from '../../data/movies.json';
-import rawSeriesData from '../../data/series.json';
+import { loadMoviesLite, loadSeriesLite, getCachedData } from '../utils/dataLoader';
 
 // Helper to parse dates reliably from various release date formats
 function parseItemReleaseDate(item) {
@@ -50,9 +49,27 @@ export default function RecentReleasesSection({
   const [activeFilter, setActiveFilter] = useState(currentType === 'series' ? 'tv' : 'theatres'); // 'theatres', 'ott', 'tv', 'all'
   const scrollRef = useRef(null);
 
-  // Pool of movies and series (fall back to imported JSON data if props are empty)
-  const moviesPool = allMovies && allMovies.length > 0 ? allMovies : rawMoviesData;
-  const seriesPool = allSeries && allSeries.length > 0 ? allSeries : rawSeriesData;
+  // Lazy-loaded fallback pools if parent hasn't passed them yet
+  const [lazyMovies, setLazyMovies] = useState(() => getCachedData('moviesLite') || []);
+  const [lazySeries, setLazySeries] = useState(() => getCachedData('seriesLite') || []);
+
+  useEffect(() => {
+    let active = true;
+    if (!allMovies || allMovies.length === 0) {
+      if (lazyMovies.length === 0) {
+        loadMoviesLite().then((d) => { if (active) setLazyMovies(d || []); }).catch(() => {});
+      }
+    }
+    if (!allSeries || allSeries.length === 0) {
+      if (lazySeries.length === 0) {
+        loadSeriesLite().then((d) => { if (active) setLazySeries(d || []); }).catch(() => {});
+      }
+    }
+    return () => { active = false; };
+  }, [allMovies, allSeries, lazyMovies.length, lazySeries.length]);
+
+  const moviesPool = allMovies && allMovies.length > 0 ? allMovies : lazyMovies;
+  const seriesPool = allSeries && allSeries.length > 0 ? allSeries : lazySeries;
 
   const currentNormalized = (currentId || '').toLowerCase().replace(/[^a-z0-9]/g, '');
 
