@@ -5996,7 +5996,16 @@
         "label": "Listen to Scene Soundtrack on JioSaavn"
       }
     ],
-    "watchOnline": [],
+    "watchOnline": [
+      {
+        "provider": "Netflix",
+        "platform": "Netflix",
+        "url": "https://www.netflix.com/in/title/82685003",
+        "icon": "pics/WatchOnline/netflix.png",
+        "label": "Watch on Netflix",
+        "lang": "Tamil"
+      }
+    ],
     "bookings": [
       {
         "provider": "BookMyShow",
