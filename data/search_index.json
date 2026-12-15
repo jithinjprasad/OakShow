@@ -1,5 +1,17 @@
 [
   {
+    "id": "Maanaadu",
+    "title": "Maanaadu",
+    "type": "movie",
+    "category": "Indian",
+    "genre": "Sci-Fi, Political Action, Thriller, Time Loop",
+    "language": "Tamil",
+    "year": "2021",
+    "poster": "pics/Films/Maanaadu/1.jpg",
+    "filename": "Maanaadu.html",
+    "keywords": "Maanadu Maanaadu Simbu Silambarasan TR SJ Suryah Venkat Prabhu Yuvan Shankar Raja Kalyani Priyadarshan Tamil time loop sci-fi political thriller SonyLIV 2021"
+  },
+  {
     "id": "King100",
     "title": "King 100",
     "type": "movie",
@@ -40,7 +52,7 @@
     "title": "Aadu 3",
     "type": "movie",
     "category": "Indian",
-    "genre": "Fantasy, Comedy, Adventure",
+    "genre": "Fantasy, Comedy, Adventure, Time Travel",
     "language": "Malayalam",
     "year": "2026",
     "poster": "pics/Films/Aadu3/1.jpg",
@@ -1509,7 +1521,7 @@
     "type": "movie",
     "category": "Indian",
     "year": "2026",
-    "genre": "Comedy, Thriller, Fantasy, Sci-Fi",
+    "genre": "Comedy, Thriller, Fantasy, Sci-Fi, Time Loop",
     "language": "Malayalam",
     "score": 6,
     "poster": "pics/Films/Dhoomakethu/1.jpeg",
@@ -1979,7 +1991,7 @@
     "title": "Palm Springs (2020 film)",
     "type": "movie",
     "category": "Hollywood",
-    "genre": "Super Heroin/Hero",
+    "genre": "Super Heroin/Hero, Time Loop",
     "language": "English",
     "year": "2020",
     "poster": "pics/Films/PalmSprings/2.jpg"
@@ -2119,7 +2131,7 @@
     "title": "TENET (film)",
     "type": "movie",
     "category": "Hollywood",
-    "genre": "Spy,Thriller",
+    "genre": "Spy,Thriller, Time Travel",
     "language": "English",
     "year": "2020",
     "poster": "pics/Films/Tenet/2.jpg"
@@ -2309,7 +2321,7 @@
     "title": "Oh My Kadavule",
     "type": "movie",
     "category": "Indian",
-    "genre": "Comedy,Romance",
+    "genre": "Comedy,Romance, Time Travel",
     "language": "Tamil",
     "year": "2020",
     "poster": "pics/Films/OhMyKadavule/2.jpg"
@@ -3989,7 +4001,7 @@
     "title": "Avengers: Endgame",
     "type": "movie",
     "category": "Hollywood",
-    "genre": "Superhero",
+    "genre": "Superhero, Time Travel",
     "language": "English",
     "year": "2019",
     "poster": "pics/Films/AvengersEndgame/2.jpg"
@@ -4729,7 +4741,7 @@
     "title": "Deadpool 2",
     "type": "movie",
     "category": "Hollywood",
-    "genre": "Superhero(No)",
+    "genre": "Superhero(No), Time Travel",
     "language": "English",
     "year": "2018",
     "poster": "pics/Films/Deadpool%202/5.jpg"
@@ -8029,7 +8041,7 @@
     "title": "Before I Fall",
     "type": "movie",
     "category": "Hollywood",
-    "genre": "Drama",
+    "genre": "Drama, Time Loop",
     "language": "English",
     "year": "2017",
     "poster": "pics/Films/Before%20I%20Fall/1.jpg"
@@ -9039,7 +9051,7 @@
     "title": "2:22 (2017 film)",
     "type": "movie",
     "category": "Hollywood",
-    "genre": "Thriller",
+    "genre": "Thriller, Time Loop",
     "language": "English",
     "year": "2017",
     "poster": "pics/Films/222/1.jpg"
@@ -9609,7 +9621,7 @@
     "title": "Arrival",
     "type": "movie",
     "category": "Hollywood",
-    "genre": "Sci-Fi Drama",
+    "genre": "Sci-Fi Drama, Time Travel",
     "language": "English",
     "year": "2016",
     "poster": "pics/Films/Arrival/4.JPG"
@@ -9749,7 +9761,7 @@
     "title": "Doctor Strange",
     "type": "movie",
     "category": "Hollywood",
-    "genre": "Superhero",
+    "genre": "Superhero, Time Travel, Time Loop",
     "language": "English",
     "year": "2016",
     "poster": "pics/Films/Doctor Strange/4.jpg"
@@ -10129,7 +10141,7 @@
     "title": "24",
     "type": "movie",
     "category": "Indian",
-    "genre": "Sci-Fi",
+    "genre": "Sci-Fi, Time Travel",
     "language": "Tamil",
     "year": "2016",
     "poster": "pics/Films/24/1.jpg"
@@ -10139,7 +10151,7 @@
     "title": "Alice Through the Looking Glass",
     "type": "movie",
     "category": "Hollywood",
-    "genre": "Fantasy",
+    "genre": "Fantasy, Time Travel",
     "language": "English",
     "year": "2016",
     "poster": "pics/Films/Alice Through the Looking Glass/4.jpg"
@@ -10688,9 +10700,9 @@
     "id": "MissPeregrine'sHomeforPeculiarChildren",
     "title": "Miss Peregrine's Home for Peculiar Children",
     "type": "movie",
-    "category": "Indian",
-    "genre": "Mystery Thriller",
-    "language": "Hindi",
+    "category": "Hollywood",
+    "genre": "Mystery Thriller, Time Loop",
+    "language": "English",
     "year": "2016",
     "poster": "pics/Films/Miss Peregrines Home for Peculiar Children/4.jpg"
   },
@@ -11809,7 +11821,7 @@
     "title": "Baar Baar Dekho",
     "type": "movie",
     "category": "Indian",
-    "genre": "Drama Romance",
+    "genre": "Drama Romance, Time Travel",
     "language": "Hindi",
     "year": "2016",
     "poster": "pics/Films/Baar Baar Dekho/4.jpg"

@@ -398,7 +398,7 @@
     "releaseDate": "March 19, 2026",
     "year": "2026",
     "status": "released",
-    "genre": "Fantasy, Comedy, Adventure",
+    "genre": "Fantasy, Comedy, Adventure, Time Travel",
     "duration": "2hr 50min",
     "director": "Midhun Manuel Thomas",
     "basedOn": "Aadu film franchise",
@@ -14503,7 +14503,7 @@
     "language": "Malayalam",
     "releaseDate": "September 25, 2026",
     "year": "2026",
-    "genre": "Comedy, Thriller, Fantasy, Sci-Fi",
+    "genre": "Comedy, Thriller, Fantasy, Sci-Fi, Time Loop",
     "duration": "2hr 02min",
     "certificate": "UA 16+",
     "director": "Sudhi Maddison",
@@ -14743,6 +14743,11 @@
       }
     ],
     "similar": [
+      {
+        "title": "Maanaadu",
+        "link": "Maanaadu.html",
+        "poster": "pics/Films/Maanaadu/1.jpg"
+      },
       {
         "title": "Maniyarayile Ashokan",
         "link": "ManiyarayileAshokan.html",
@@ -26312,7 +26317,7 @@
     "language": "English",
     "releaseDate": "July 10,2020",
     "year": "2020",
-    "genre": "Super Heroin/Hero",
+    "genre": "Super Heroin/Hero, Time Loop",
     "duration": "2hr 5 minutes",
     "director": "Max Barbakow",
     "basedOn": "",
@@ -30010,7 +30015,7 @@
     "language": "English",
     "releaseDate": "Aug 26,2020(UK)",
     "year": "2020",
-    "genre": "Spy,Thriller",
+    "genre": "Spy,Thriller, Time Travel",
     "duration": "2hr 30 minutes",
     "director": "Christopher Nolan",
     "basedOn": "",
@@ -30174,7 +30179,16 @@
         "rank": 9
       }
     ],
-    "watchOnline": [],
+    "watchOnline": [
+      {
+        "provider": "Amazon Prime Video",
+        "platform": "Amazon Prime Video",
+        "url": "https://www.primevideo.com/detail/Tenet/0H94R29849EHP3C0QUY1X18N1W",
+        "icon": "pics/WatchOnline/amazon-prime.png",
+        "lang": "English, Hindi, Tamil, Telugu",
+        "label": "Watch TENET on Amazon Prime Video"
+      }
+    ],
     "music": [],
     "officialWebsite": {
       "url": "https://www.starwars.com/",
@@ -33455,7 +33469,7 @@
     "language": "Tamil",
     "releaseDate": "Feb 14,2020",
     "year": "2020",
-    "genre": "Comedy,Romance",
+    "genre": "Comedy,Romance, Time Travel",
     "duration": "2hr 31 minutes",
     "director": "Ashwath Marimuthu",
     "basedOn": "",
@@ -71877,7 +71891,7 @@
     "language": "English",
     "releaseDate": "April 22,2019",
     "year": "2019",
-    "genre": "Superhero",
+    "genre": "Superhero, Time Travel",
     "duration": "3hr 1Min",
     "director": "Anthony Russo,Joe Russo",
     "basedOn": "The Avengers by Stan Lee & Jack Kirby",
@@ -72122,7 +72136,16 @@
         "rank": 9
       }
     ],
-    "watchOnline": [],
+    "watchOnline": [
+      {
+        "provider": "JioHotstar",
+        "platform": "JioHotstar",
+        "url": "https://www.hotstar.com/in/movies/avengers-endgame/1260013556",
+        "icon": "pics/WatchOnline/JioHotstar.png",
+        "lang": "English, Hindi, Tamil, Telugu",
+        "label": "Watch Avengers: Endgame on JioHotstar"
+      }
+    ],
     "music": [
       {
         "provider": "Apple Music / iTunes",
@@ -89553,7 +89576,7 @@
     "language": "English",
     "releaseDate": "May 18 2018",
     "year": "2018",
-    "genre": "Superhero(No)",
+    "genre": "Superhero(No), Time Travel",
     "duration": "N/A",
     "director": "",
     "basedOn": "Deadpool by Rob Liefeld and Fabian Nicieza",
@@ -89658,7 +89681,16 @@
         "rank": 5
       }
     ],
-    "watchOnline": [],
+    "watchOnline": [
+      {
+        "provider": "JioHotstar",
+        "platform": "JioHotstar",
+        "url": "https://www.hotstar.com/in/movies/deadpool-2/1770020234",
+        "icon": "pics/WatchOnline/JioHotstar.png",
+        "lang": "English, Hindi, Tamil, Telugu",
+        "label": "Watch Deadpool 2 on JioHotstar"
+      }
+    ],
     "music": [],
     "officialWebsite": {
       "url": "https://www.foxmovies.com/movies/deadpool-2",
@@ -143312,7 +143344,7 @@
     "language": "English",
     "releaseDate": "Jan 21 2017 (Sundance)",
     "year": "2017",
-    "genre": "Drama",
+    "genre": "Drama, Time Loop",
     "duration": "N/A",
     "director": "",
     "basedOn": "",
@@ -143370,7 +143402,16 @@
         "rank": 4
       }
     ],
-    "watchOnline": [],
+    "watchOnline": [
+      {
+        "provider": "Amazon Prime Video",
+        "platform": "Amazon Prime Video",
+        "url": "https://www.primevideo.com/detail/Before-I-Fall/0NXW6G7L7857CW69U6LVO83Y71",
+        "icon": "pics/WatchOnline/amazon-prime.png",
+        "lang": "English",
+        "label": "Watch Before I Fall on Amazon Prime Video"
+      }
+    ],
     "music": [],
     "officialWebsite": null,
     "socials": [
@@ -158605,7 +158646,7 @@
     "language": "English",
     "releaseDate": "June 30, 2017",
     "year": "2017",
-    "genre": "Thriller",
+    "genre": "Thriller, Time Loop",
     "duration": "N/A",
     "director": "Paul Currie",
     "basedOn": "",
@@ -166948,7 +166989,7 @@
     "language": "English",
     "releaseDate": "Sep 1 2016 (Venice)",
     "year": "2016",
-    "genre": "Sci-Fi Drama",
+    "genre": "Sci-Fi Drama, Time Travel",
     "duration": "N/A",
     "director": "",
     "basedOn": "\"Story of Your Life\" by Ted Chiang",
@@ -168781,7 +168822,7 @@
     "language": "English",
     "releaseDate": "Oct 13 2016 (Hong Kong)",
     "year": "2016",
-    "genre": "Superhero",
+    "genre": "Superhero, Time Travel, Time Loop",
     "duration": "N/A",
     "director": "",
     "basedOn": "Doctor Strange by Steve Ditko",
@@ -168893,7 +168934,16 @@
         "rank": 4
       }
     ],
-    "watchOnline": [],
+    "watchOnline": [
+      {
+        "provider": "JioHotstar",
+        "platform": "JioHotstar",
+        "url": "https://www.hotstar.com/in/movies/doctor-strange/1260018179",
+        "icon": "pics/WatchOnline/JioHotstar.png",
+        "lang": "English, Hindi, Tamil, Telugu",
+        "label": "Watch Doctor Strange on JioHotstar"
+      }
+    ],
     "music": [],
     "officialWebsite": null,
     "socials": [
@@ -174036,7 +174086,7 @@
     "language": "Tamil",
     "releaseDate": "May 6 2016",
     "year": "2016",
-    "genre": "Sci-Fi",
+    "genre": "Sci-Fi, Time Travel",
     "duration": "N/A",
     "director": "",
     "basedOn": "",
@@ -174110,7 +174160,7 @@
     "language": "English",
     "releaseDate": "May 27 2016",
     "year": "2016",
-    "genre": "Fantasy",
+    "genre": "Fantasy, Time Travel",
     "duration": "N/A",
     "director": "",
     "basedOn": "Lewis Carroll's characters",
@@ -178619,16 +178669,16 @@
     "id": "MissPeregrine'sHomeforPeculiarChildren",
     "slug": "missperegrine'shomeforpeculiarchildren",
     "type": "movie",
-    "category": "Indian",
+    "category": "Hollywood",
     "score": 7.5,
     "filename": "MissPeregrine'sHomeforPeculiarChildren.html",
     "title": "Miss Peregrine's Home for Peculiar Children",
     "description": "",
     "plot": "",
-    "language": "Hindi",
+    "language": "English",
     "releaseDate": "Sep 25 2016 (Fantastic Fest)",
     "year": "2016",
-    "genre": "Mystery Thriller",
+    "genre": "Mystery Thriller, Time Loop",
     "duration": "N/A",
     "director": "",
     "basedOn": "Miss Peregrine's Home for Peculiar Children by Ransom Riggs",
@@ -190639,7 +190689,7 @@
     "language": "Hindi",
     "releaseDate": "Sep 09 2016",
     "year": "2016",
-    "genre": "Drama Romance",
+    "genre": "Drama Romance, Time Travel",
     "duration": "N/A",
     "director": "",
     "basedOn": "",
@@ -190708,7 +190758,16 @@
         "rank": 2
       }
     ],
-    "watchOnline": [],
+    "watchOnline": [
+      {
+        "provider": "Amazon Prime Video",
+        "platform": "Amazon Prime Video",
+        "url": "https://www.primevideo.com/detail/Baar-Baar-Dekho/0KZ1Z061R0E5C99KY0O7F5B6VN",
+        "icon": "pics/WatchOnline/amazon-prime.png",
+        "lang": "Hindi",
+        "label": "Watch Baar Baar Dekho on Amazon Prime Video"
+      }
+    ],
     "music": [],
     "officialWebsite": null,
     "socials": [
@@ -195580,5 +195639,344 @@
       }
     ],
     "filePath": "E:/OakShow/Aadu.html"
+  },
+  {
+    "id": "Maanaadu",
+    "slug": "Maanaadu",
+    "type": "movie",
+    "category": "Indian",
+    "score": 8.5,
+    "filename": "Maanaadu.html",
+    "fileName": "Maanaadu.html",
+    "title": "Maanaadu",
+    "metaTitle": "Maanaadu (2021) All Ratings, Reviews, Songs, Videos, Watch Online, Awards and Box Office — OakShow",
+    "description": "Maanaadu is a 2021 Tamil science-fiction political action thriller written and directed by Venkat Prabhu, starring Silambarasan TR as Abdul Khaliq and S. J. Suryah as DCP Dhanushkodi trapped in a high-stakes time loop.",
+    "plot": "On the day of a public political conference where the Chief Minister of Tamil Nadu is targeted for assassination, NRI Abdul Khaliq (Silambarasan TR) and ruthless police officer DCP Dhanushkodi (S. J. Suryah) become trapped in a repeating time loop. Reliving the exact same day over and over, Khaliq must outwit Dhanushkodi to stop the assassination, prevent communal riots, and break the loop.",
+    "language": "Tamil",
+    "releaseDate": "November 25, 2021",
+    "year": "2021",
+    "status": "released",
+    "genre": "Sci-Fi, Political Action, Thriller, Time Loop",
+    "duration": "2hr 27min",
+    "director": "Venkat Prabhu",
+    "basedOn": "",
+    "poster": "pics/Films/Maanaadu/1.jpg",
+    "banner": "pics/Films/Maanaadu/2.jpg",
+    "gallery": [
+      {
+        "src": "pics/Films/Maanaadu/1.jpg",
+        "alt": "Maanaadu (2021) Official Poster"
+      },
+      {
+        "src": "pics/Films/Maanaadu/2.jpg",
+        "alt": "Maanaadu (2021) Wide Banner Poster"
+      },
+      {
+        "src": "pics/Films/Maanaadu/MV5BZGM5MjMxNzgtNGEwNy00ZTZmLTljNTktYzZkZDYyNjYzYTdkXkEyXkFqcGc@._V1_.jpg",
+        "alt": "Maanaadu (2021) Promotional Poster"
+      }
+    ],
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "8.5/10",
+        "url": "https://oakshow.in/Maanaadu.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "8.1/10",
+        "url": "https://www.imdb.com/title/tt4983780/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Rotten Tomatoes",
+        "score": "96%",
+        "url": "https://www.rottentomatoes.com/m/maanaadu",
+        "icon": "pics/RatingSiteLogos/rotten-tomatoes-fresh.png"
+      },
+      {
+        "source": "Times of India",
+        "score": "4/5",
+        "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movie-reviews/maanaadu/movie-review/87907040.cms",
+        "icon": "pics/RatingSiteLogos/times-of-india.ico"
+      },
+      {
+        "source": "The Indian Express",
+        "score": "3.5/5",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/maanaadu-review-simbu-time-loop-movie-is-thoroughly-entertaining-7640912/",
+        "icon": "pics/RatingSiteLogos/indian-express.png"
+      }
+    ],
+    "cast": [
+      {
+        "actor": "Silambarasan TR",
+        "role": "Abdul Khaliq",
+        "description": ""
+      },
+      {
+        "actor": "S. J. Suryah",
+        "role": "DCP V. Dhanushkodi IPS",
+        "description": ""
+      },
+      {
+        "actor": "Kalyani Priyadarshan",
+        "role": "Seetha Lakshmi",
+        "description": ""
+      },
+      {
+        "actor": "S. A. Chandrasekhar",
+        "role": "Chief Minister Arivazhagan",
+        "description": ""
+      },
+      {
+        "actor": "Y. G. Mahendran",
+        "role": "Paranthaman",
+        "description": ""
+      },
+      {
+        "actor": "Manoj Bharathiraja",
+        "role": "John",
+        "description": ""
+      },
+      {
+        "actor": "Karunakaran",
+        "role": "Syed Basha",
+        "description": ""
+      },
+      {
+        "actor": "Premgi Amaren",
+        "role": "Eeshwara Moorthy",
+        "description": ""
+      },
+      {
+        "actor": "Udhayaa",
+        "role": "Mansoor",
+        "description": ""
+      },
+      {
+        "actor": "Aravind Akash",
+        "role": "Hitman",
+        "description": ""
+      }
+    ],
+    "bookings": [
+      {
+        "provider": "BookMyShow",
+        "url": "https://in.bookmyshow.com/movies/maanaadu/ET00132474",
+        "icon": "pics/BookngWebSiteLogos/book-my-show.png",
+        "label": "View on BookMyShow",
+        "rank": 1
+      },
+      {
+        "provider": "Fandango",
+        "url": "https://www.fandango.com/maanaadu-2021-226332/movie-overview",
+        "icon": "pics/BookngWebSiteLogos/fandango.png",
+        "label": "View on Fandango",
+        "rank": 2
+      }
+    ],
+    "watchOnline": [
+      {
+        "provider": "SonyLIV",
+        "platform": "SonyLIV",
+        "url": "https://www.sonyliv.com/movies/maanaadu-1000151166",
+        "icon": "pics/WatchOnline/sony-liv.png",
+        "lang": "Tamil, Telugu, Malayalam, Kannada, Hindi",
+        "label": "Watch Maanaadu on SonyLIV"
+      }
+    ],
+    "music": [
+      {
+        "provider": "Spotify",
+        "url": "https://open.spotify.com/album/4V7aye4YWto4yT0i6l5Vuq",
+        "icon": "pics/MusicWebsiteLogos/spotify.png",
+        "label": "Listen to Maanaadu on Spotify"
+      },
+      {
+        "provider": "Apple Music",
+        "url": "https://music.apple.com/my/album/maanaadu-original-motion-picture-soundtrack/1597101953",
+        "icon": "pics/MusicWebsiteLogos/itunes.png",
+        "label": "Listen to Maanaadu Soundtrack on Apple Music"
+      },
+      {
+        "provider": "JioSaavn",
+        "url": "https://www.jiosaavn.com/album/maanaadu/LWmSDn5J8zs_",
+        "icon": "pics/MusicWebsiteLogos/saavn.png",
+        "label": "Listen to Maanaadu on JioSaavn"
+      }
+    ],
+    "officialWebsite": null,
+    "socials": [],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=3FuuZU21S80&pp=ygUITWFhbmFhZHU%3D",
+        "youtubeId": "3FuuZU21S80",
+        "title": "Maanaadu — Official Trailer"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=7gOS9Ktc21o&pp=ygUITWFhbmFhZHU%3D",
+        "youtubeId": "7gOS9Ktc21o",
+        "title": "Maanaadu — Trailer 2"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=sRRuOfgz10U&pp=ygUITWFhbmFhZHU%3D",
+        "youtubeId": "sRRuOfgz10U",
+        "title": "Maanaadu — Official Teaser"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=puly7E2-OU4&list=RDpuly7E2-OU4&start_radio=1&pp=ygUITWFhbmFhZHWgBwE%3D",
+        "youtubeId": "puly7E2-OU4",
+        "title": "Maanaadu — Official Motion Poster"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=TpU7V98AE_Y&list=RDTpU7V98AE_Y&start_radio=1&pp=ygUITWFhbmFhZHWgBwE%3D",
+        "youtubeId": "TpU7V98AE_Y",
+        "title": "Maanaadu — Official Song"
+      }
+    ],
+    "boxOffice": {
+      "worldwideGross": "₹117 crore",
+      "verdict": "Commercial Success",
+      "lastUpdated": "December 15, 2026",
+      "source": "Wikipedia"
+    },
+    "awards": [
+      {
+        "organization": "South Indian International Movie Awards (SIIMA)",
+        "year": "2022",
+        "wins": [
+          {
+            "category": "Best Actor – Tamil",
+            "recipient": "Silambarasan TR"
+          }
+        ],
+        "nominations": [
+          {
+            "category": "Best Film – Tamil",
+            "recipient": "Suresh Kamatchi (V House Productions)"
+          },
+          {
+            "category": "Best Director – Tamil",
+            "recipient": "Venkat Prabhu"
+          }
+        ]
+      },
+      {
+        "organization": "Ananda Vikatan Cinema Awards",
+        "year": "2020–2021",
+        "wins": [
+          {
+            "category": "Best Screenplay",
+            "recipient": "Venkat Prabhu"
+          },
+          {
+            "category": "Best Villain – Male",
+            "recipient": "S. J. Suryah"
+          }
+        ],
+        "nominations": []
+      },
+      {
+        "organization": "Edison Awards",
+        "year": "2022",
+        "wins": [
+          {
+            "category": "Best Actor",
+            "recipient": "Silambarasan TR"
+          },
+          {
+            "category": "Best Director",
+            "recipient": "Venkat Prabhu"
+          },
+          {
+            "category": "Best Cinematographer",
+            "recipient": "Richard M. Nathan"
+          },
+          {
+            "category": "Best Editor",
+            "recipient": "Praveen K. L."
+          },
+          {
+            "category": "Antagonist & Protagonist of the Year",
+            "recipient": "S. J. Suryah"
+          }
+        ],
+        "nominations": []
+      },
+      {
+        "organization": "Filmfare Awards South",
+        "year": "2022",
+        "wins": [],
+        "nominations": [
+          {
+            "category": "Best Supporting Actor – Tamil",
+            "recipient": "S. J. Suryah"
+          }
+        ]
+      }
+    ],
+    "articles": [
+      {
+        "headline": "Maanaadu movie review: Silambarasan TR's film is a highly enjoyable, accessible time-loop thriller",
+        "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/maanaadu-movie-review-silambarasan-tr-s-film-is-highly-enjoyable-accessible-time-loop-thriller-101637840096414.html",
+        "author": "Hindustan Times",
+        "date": "November 25, 2021",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Maanaadu review: Simbu time-loop movie is thoroughly entertaining",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/maanaadu-review-simbu-time-loop-movie-is-thoroughly-entertaining-7640912/",
+        "author": "The Indian Express",
+        "date": "November 25, 2021",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Maanaadu movie review: A smart, crowd-pleasing political time-loop thriller",
+        "url": "https://www.thehindu.com/entertainment/reviews/maanaadu-movie-review/article37679444.ece",
+        "author": "The Hindu",
+        "date": "November 25, 2021",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Maanaadu Movie Review: Times of India",
+        "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movie-reviews/maanaadu/movie-review/87907040.cms",
+        "author": "Times of India",
+        "date": "November 25, 2021",
+        "section": "Reviews"
+      }
+    ],
+    "similar": [
+      {
+        "title": "Dhoomakethu",
+        "link": "Dhoomakethu.html",
+        "poster": "pics/Films/Dhoomakethu/1.jpg"
+      },
+      {
+        "title": "24",
+        "link": "24.html",
+        "poster": "pics/Films/24/1.jpg"
+      },
+      {
+        "title": "Palm Springs (2020 film)",
+        "link": "PalmSprings.html",
+        "poster": "pics/Films/PalmSprings/1.jpg"
+      },
+      {
+        "title": "Before I Fall",
+        "link": "BeforeIFall.html",
+        "poster": "pics/Films/BeforeIFall/1.jpg"
+      },
+      {
+        "title": "TENET (film)",
+        "link": "Tenet.html",
+        "poster": "pics/Films/Tenet/1.jpg"
+      }
+    ],
+    "filePath": "E:/OakShow/Maanaadu.html",
+    "aliases": [
+      "Maanadu",
+      "Maanadu.html"
+    ]
   }
 ]

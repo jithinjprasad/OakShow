@@ -926,10 +926,17 @@ export default function App() {
       );
 
     pool.forEach((m) => {
-      if (m.genre)
-        m.genre.split(/[\/, ]+/).forEach((g) => {
-          if (g.trim() && g.length > 2) genreSet.add(g.trim());
-        });
+      if (m.genre) {
+        if (/time\s*loop/i.test(m.genre)) genreSet.add('Time Loop');
+        if (/time\s*travel/i.test(m.genre)) genreSet.add('Time Travel');
+        m.genre
+          .replace(/time\s*loop/gi, '')
+          .replace(/time\s*travel/gi, '')
+          .split(/[\/, ]+/)
+          .forEach((g) => {
+            if (g.trim() && g.length > 2) genreSet.add(g.trim());
+          });
+      }
       if (m.language)
         m.language.split(/[\/, ]+/).forEach((l) => {
           if (l.trim() && l.length > 2) langSet.add(l.trim());
