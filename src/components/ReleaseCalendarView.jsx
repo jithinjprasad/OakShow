@@ -22,6 +22,7 @@ export default function ReleaseCalendarView({
 }) {
   const [selectedYear, setSelectedYear] = useState('All');
   const [selectedCategory, setSelectedCategory] = useState('All'); // All, Indian, Hollywood, International
+  const [selectedGenre, setSelectedGenre] = useState('All');
   const [selectedMonth, setSelectedMonth] = useState('All');
   const [searchQuery, setSearchQuery] = useState('');
   const [sortBy, setSortBy] = useState('latest-high');
@@ -261,10 +262,31 @@ export default function ReleaseCalendarView({
     return ['All', ...Array.from(set).sort((a, b) => b.localeCompare(a))];
   }, [masterReleaseItems]);
 
+  // Extract all available genres sorted alphabetically (preserving multi-word genres like Time Loop & Time Travel)
+  const genres = useMemo(() => {
+    const set = new Set();
+    for (let i = 0; i < masterReleaseItems.length; i++) {
+      const raw = masterReleaseItems[i].genre;
+      if (raw) {
+        if (/time\s*loop/i.test(raw)) set.add('Time Loop');
+        if (/time\s*travel/i.test(raw)) set.add('Time Travel');
+        raw
+          .replace(/time\s*loop/gi, '')
+          .replace(/time\s*travel/gi, '')
+          .split(/[\/, ]+/)
+          .forEach(g => {
+            const trimmed = g.trim();
+            if (trimmed && trimmed.length > 2) set.add(trimmed);
+          });
+      }
+    }
+    return ['All', ...Array.from(set).sort()];
+  }, [masterReleaseItems]);
+
   // Reset pagination when any filter changes
   useEffect(() => {
     setVisibleCount(24);
-  }, [selectedYear, selectedCategory, selectedMonth, searchQuery, sortBy]);
+  }, [selectedYear, selectedCategory, selectedGenre, selectedMonth, searchQuery, sortBy]);
 
   // Lightning-fast O(N) Filtering & Sorting (<1ms execution)
   const filteredItems = useMemo(() => {
@@ -273,6 +295,12 @@ export default function ReleaseCalendarView({
     // 1. Cinema Industry Filter
     if (selectedCategory !== 'All') {
       list = list.filter(it => it.category === selectedCategory);
+    }
+
+    // 1b. Genre Filter
+    if (selectedGenre !== 'All') {
+      const lowerGenre = selectedGenre.toLowerCase();
+      list = list.filter(it => it.genre && it.genre.toLowerCase().includes(lowerGenre));
     }
 
     // 2. Year Filter
@@ -323,7 +351,7 @@ export default function ReleaseCalendarView({
         return a.title.localeCompare(b.title);
       }
     });
-  }, [masterReleaseItems, selectedCategory, selectedYear, selectedMonth, searchQuery, sortBy]);
+  }, [masterReleaseItems, selectedCategory, selectedGenre, selectedYear, selectedMonth, searchQuery, sortBy]);
 
   const displayedItems = useMemo(() => {
     return filteredItems.slice(0, visibleCount);
@@ -382,6 +410,18 @@ export default function ReleaseCalendarView({
             <option value="Indian">🇮🇳 Indian Cinema</option>
             <option value="Hollywood">🎬 Hollywood</option>
             <option value="International">🌍 International</option>
+          </select>
+        </div>
+
+        {/* Genre */}
+        <div className="filter-item">
+          <label>Genre</label>
+          <select value={selectedGenre} onChange={e => setSelectedGenre(e.target.value)}>
+            {genres.map(g => (
+              <option key={g} value={g}>
+                {g === 'All' ? 'All Genres' : g}
+              </option>
+            ))}
           </select>
         </div>
 
@@ -453,7 +493,7 @@ export default function ReleaseCalendarView({
       <div className="calendar-results-meta">
         <div className="meta-left">
           <span className="results-count-text">
-            Showing <strong className="text-gold">{filteredItems.length}</strong> releases {selectedMonth !== 'All' ? `for ${selectedMonth} ` : ''}{selectedYear !== 'All' ? `${selectedYear} ` : ''}{selectedCategory !== 'All' ? `(${selectedCategory})` : ''}
+            Showing <strong className="text-gold">{filteredItems.length}</strong> releases {selectedGenre !== 'All' ? `in ${selectedGenre} ` : ''}{selectedMonth !== 'All' ? `for ${selectedMonth} ` : ''}{selectedYear !== 'All' ? `${selectedYear} ` : ''}{selectedCategory !== 'All' ? `(${selectedCategory})` : ''}
           </span>
         </div>
 
@@ -522,6 +562,7 @@ export default function ReleaseCalendarView({
             onClick={() => {
               setSelectedYear('All');
               setSelectedCategory('All');
+              setSelectedGenre('All');
               setSelectedMonth('All');
               setSearchQuery('');
             }}

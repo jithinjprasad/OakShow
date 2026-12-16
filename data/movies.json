@@ -1,5 +1,542 @@
 [
   {
+    "id": "Awarapan2",
+    "slug": "Awarapan2",
+    "type": "movie",
+    "category": "Indian",
+    "filename": "Awarapan2.html",
+    "fileName": "Awarapan2.html",
+    "title": "Awarapan 2",
+    "metaTitle": "Awarapan 2 (2026) All Ratings, Reviews, Songs, Videos, Watch Online, Awards and Box Office — OakShow",
+    "description": "Awarapan 2 is a 2026 Hindi action thriller directed by Nitin Kakkar and produced by Vishesh Bhatt under Vishesh Films, starring Emraan Hashmi, Disha Patani, Shabana Azmi, and Suvinder Vicky.",
+    "plot": "Two decades after the events of Awarapan, former gangster Shivam Pandit (Emraan Hashmi) is drawn out of his quiet exile when a young girl he rescued and named Aaliyah goes missing after being adopted by child traffickers. Recruited by Interpol officer Samarth Singh, Shivam travels to Bangkok to infiltrate a ruthless crime syndicate led by Zorawar Singh and joins forces with Zara (Disha Patani) to dismantle the trafficking racket and rescue the missing children.",
+    "language": "Hindi",
+    "releaseDate": "August 14, 2026",
+    "year": "2026",
+    "status": "released",
+    "genre": "Action, Thriller, Crime, Drama",
+    "duration": "2hr 20min",
+    "director": "Nitin Kakkar",
+    "basedOn": "Sequel to Awarapan (2007)",
+    "poster": "pics/Films/Awarapan2/1.jpg",
+    "banner": "pics/Films/Awarapan2/2.jpg",
+    "gallery": [
+      {
+        "src": "pics/Films/Awarapan2/1.jpg",
+        "alt": "Awarapan 2 (2026) Official Poster"
+      },
+      {
+        "src": "pics/Films/Awarapan2/2.jpg",
+        "alt": "Awarapan 2 (2026) Wide Banner Poster"
+      },
+      {
+        "src": "pics/Films/Awarapan2/MV5BN2FhNWVlM2EtZjRhYS00MTU2LTllNGUtN2I3Y2U5MGEwOTc3XkEyXkFqcGc@._V1_.jpg",
+        "alt": "Awarapan 2 (2026) Promotional Still"
+      }
+    ],
+    "ratings": [
+      {
+        "source": "IMDb",
+        "score": "5.8/10",
+        "url": "https://www.imdb.com/title/tt36300841/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Rotten Tomatoes",
+        "score": "47%",
+        "url": "https://www.rottentomatoes.com/m/awarapan_2",
+        "icon": "pics/RatingSiteLogos/rotten-tomatoes-rotten.png"
+      },
+      {
+        "source": "Bollywood Hungama",
+        "score": "4.5/5",
+        "url": "https://www.bollywoodhungama.com/movie/awarapan-2/",
+        "icon": "pics/RatingSiteLogos/bollywood-hungama.png"
+      },
+      {
+        "source": "Hindustan Times",
+        "score": "3.5/5",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/awarapan-2-review-brooding-emraan-hashmi-brings-back-the-2000s-with-a-nostalgic-sequel-101786692252099.html",
+        "icon": "pics/RatingSiteLogos/hindustan-times.png"
+      },
+      {
+        "source": "India Today",
+        "score": "3/5",
+        "url": "https://www.indiatoday.in/movies/reviews/story/awarapan-2-review-emraan-hashmi-is-still-the-king-of-beautiful-heartbreak-2971089-2026-08-14",
+        "icon": "pics/RatingSiteLogos/india-today.ico"
+      },
+      {
+        "source": "Times of India",
+        "score": "3/5",
+        "url": "https://timesofindia.indiatimes.com/entertainment/hindi/movie-reviews/awarapan-2/movie-review/133232902.cms",
+        "icon": "pics/RatingSiteLogos/times-of-india.ico"
+      },
+      {
+        "source": "The Indian Express",
+        "score": "2.5/5",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/awarapan-2-movie-review-emraan-hashmi-returns-as-wounded-hero-keeps-it-humming-10832891/",
+        "icon": "pics/RatingSiteLogos/indian-express.png"
+      },
+      {
+        "source": "NDTV",
+        "score": "2.5/5",
+        "url": "https://www.ndtv.com/entertainment/awarapan-2-review-an-out-an-out-emraan-hashmi-show-driven-by-nostalgia-but-thats-all-2-5-stars-11909225",
+        "icon": "pics/RatingSiteLogos/ndtv.ico"
+      },
+      {
+        "source": "Rediff",
+        "score": "2/5",
+        "url": "https://www.rediff.com/movies/review/awarapan-2-review-emraan-hashmi-shines-but-script-holds-him-back/20260814.htm",
+        "icon": "pics/RatingSiteLogos/rediff.png"
+      }
+    ],
+    "cast": [
+      {
+        "actor": "Emraan Hashmi",
+        "role": "Shivam Pandit",
+        "description": ""
+      },
+      {
+        "actor": "Disha Patani",
+        "role": "Zara Singh",
+        "description": ""
+      },
+      {
+        "actor": "Shabana Azmi",
+        "role": "Nafisa Nawaz",
+        "description": ""
+      },
+      {
+        "actor": "Puran Gabbi",
+        "role": "Zorawar Singh",
+        "description": ""
+      },
+      {
+        "actor": "Suvinder Vicky",
+        "role": "Jaideep",
+        "description": ""
+      },
+      {
+        "actor": "Atul Kumar",
+        "role": "Samarth Singh",
+        "description": ""
+      },
+      {
+        "actor": "Myrah Shivan",
+        "role": "Aaliyah Pandit",
+        "description": ""
+      },
+      {
+        "actor": "Barun Chanda",
+        "role": "Amrit Singh",
+        "description": ""
+      },
+      {
+        "actor": "Rukhsar Rehman",
+        "role": "Namrata",
+        "description": ""
+      },
+      {
+        "actor": "Shriya Saran",
+        "role": "Aaliyah Hamid (Cameo)",
+        "description": ""
+      },
+      {
+        "actor": "Shaad Randhawa",
+        "role": "Kabir (Cameo)",
+        "description": ""
+      }
+    ],
+    "bookings": [
+      {
+        "provider": "BookMyShow",
+        "url": "https://in.bookmyshow.com/movies/awarapan-2/et00439318",
+        "icon": "pics/BookngWebSiteLogos/book-my-show.png",
+        "label": "Book on BookMyShow",
+        "rank": 1
+      },
+      {
+        "provider": "District",
+        "url": "https://www.district.in/movies/awarapan-2-movie-tickets-MV194046?srsltid=AY6E9622jEiVBF03PlQYhJ4YnN0mhEO6taCsWpxmd5iNEYXfRM0LwAW-",
+        "icon": "pics/BookngWebSiteLogos/district.png",
+        "label": "Book on District",
+        "rank": 2
+      },
+      {
+        "provider": "Fandango",
+        "url": "https://www.fandango.com/awarapan-2-2026-246601/movie-overview",
+        "icon": "pics/BookngWebSiteLogos/fandango.png",
+        "label": "Book on Fandango",
+        "rank": 3
+      }
+    ],
+    "watchOnline": [
+      {
+        "provider": "Amazon Prime Video",
+        "platform": "Amazon Prime Video",
+        "url": "https://www.primevideo.com/detail/0HBE4W5I7RRPPPB63C8GBBZ5I8?ref_=atv_dp_share_cu_r",
+        "icon": "pics/WatchOnline/amazon-prime.png",
+        "lang": "Hindi",
+        "label": "Watch Awarapan 2 on Prime Video"
+      }
+    ],
+    "music": [
+      {
+        "provider": "Spotify",
+        "url": "https://open.spotify.com/album/2NbND4ShruXX3xK7KOj7UL",
+        "icon": "pics/MusicWebsiteLogos/spotify.png",
+        "label": "Listen to Awarapan 2 on Spotify"
+      },
+      {
+        "provider": "Apple Music",
+        "url": "https://music.apple.com/in/album/awarapan-2-original-motion-picture-soundtrack/6800224968",
+        "icon": "pics/MusicWebsiteLogos/itunes.png",
+        "label": "Listen to Awarapan 2 Soundtrack on Apple Music"
+      },
+      {
+        "provider": "JioSaavn",
+        "url": "https://www.jiosaavn.com/album/awarapan-2/e9NTAB1tQ9M_",
+        "icon": "pics/MusicWebsiteLogos/saavn.png",
+        "label": "Listen to Awarapan 2 on JioSaavn"
+      }
+    ],
+    "officialWebsite": null,
+    "socials": [],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=1ya87ENCRj0&pp=ygUSYXdhcmFwYW4gMiB0cmFpbGVy",
+        "youtubeId": "1ya87ENCRj0",
+        "title": "Awarapan 2 — Official Trailer: Shivam's Rage"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=IQ7HkZ-Gun8&pp=ygUKYXdhcmFwYW4gMg%3D%3D",
+        "youtubeId": "IQ7HkZ-Gun8",
+        "title": "Awarapan 2 — Official Teaser"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=6rvUyBiBtik&list=RD6rvUyBiBtik&start_radio=1",
+        "youtubeId": "6rvUyBiBtik",
+        "title": "Tera Mera Rishta (New Version) — Awarapan 2"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=I9tX-lFUTrw&list=RDI9tX-lFUTrw&start_radio=1",
+        "youtubeId": "I9tX-lFUTrw",
+        "title": "Yeh Awarapan — Arijit Singh, Amaal Mallik | Awarapan 2"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=HX1EXb5kWwY&list=RDHX1EXb5kWwY&start_radio=1",
+        "youtubeId": "HX1EXb5kWwY",
+        "title": "Ve Junoon — Mithoon, Subodhh Sharma | Awarapan 2"
+      }
+    ],
+    "boxOffice": {
+      "worldwideGross": "₹213.89 crore",
+      "budget": "₹50 crore",
+      "verdict": "Commercial Success",
+      "lastUpdated": "December 16, 2026",
+      "source": "Wikipedia"
+    },
+    "awards": [],
+    "articles": [
+      {
+        "headline": "Awarapan 2 movie review: Emraan Hashmi's faded sequel doesn't rise from the riches of its past",
+        "url": "https://www.thehindu.com/entertainment/movies/awarapan-2-movie-review-emraan-hashmis-faded-sequel-doesnt-rise-from-the-riches-of-its-past/article71344732.ece",
+        "author": "The Hindu",
+        "date": "August 14, 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Awarapan 2 review: Brooding Emraan Hashmi brings back the 2000s with a nostalgic sequel",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/awarapan-2-review-brooding-emraan-hashmi-brings-back-the-2000s-with-a-nostalgic-sequel-101786692252099.html",
+        "author": "Hindustan Times",
+        "date": "August 14, 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Awarapan 2 movie review: Emraan Hashmi returns as wounded hero, keeps it humming",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/awarapan-2-movie-review-emraan-hashmi-returns-as-wounded-hero-keeps-it-humming-10832891/",
+        "author": "The Indian Express",
+        "date": "August 14, 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Awarapan 2 review: Emraan Hashmi is still the king of beautiful heartbreak",
+        "url": "https://www.indiatoday.in/movies/reviews/story/awarapan-2-review-emraan-hashmi-is-still-the-king-of-beautiful-heartbreak-2971089-2026-08-14",
+        "author": "India Today",
+        "date": "August 14, 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Awarapan 2 review: An out-and-out Emraan Hashmi show driven by nostalgia, but that's all",
+        "url": "https://www.ndtv.com/entertainment/awarapan-2-review-an-out-an-out-emraan-hashmi-show-driven-by-nostalgia-but-thats-all-2-5-stars-11909225",
+        "author": "NDTV",
+        "date": "August 14, 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Awarapan 2 review: Emraan Hashmi shines, but script holds him back",
+        "url": "https://www.rediff.com/movies/review/awarapan-2-review-emraan-hashmi-shines-but-script-holds-him-back/20260814.htm",
+        "author": "Rediff",
+        "date": "August 14, 2026",
+        "section": "Reviews"
+      }
+    ],
+    "similar": [
+      {
+        "title": "Awarapan",
+        "link": "Awarapan.html",
+        "poster": "pics/Films/Awarapan/1.jpg"
+      },
+      {
+        "title": "Malang (film)",
+        "link": "Malang.html",
+        "poster": "pics/Films/Malang/2.jpg"
+      },
+      {
+        "title": "Khuda Haafiz",
+        "link": "KhudaHaafiz.html",
+        "poster": "pics/Films/KhudaHaafiz/2.jpg"
+      },
+      {
+        "title": "Kabir Singh",
+        "link": "KabirSingh.html",
+        "poster": "pics/Films/KabirSingh/2.jpg"
+      }
+    ],
+    "filePath": "E:/OakShow/Awarapan2.html"
+  },
+  {
+    "id": "Awarapan",
+    "slug": "Awarapan",
+    "type": "movie",
+    "category": "Indian",
+    "score": 7,
+    "filename": "Awarapan.html",
+    "fileName": "Awarapan.html",
+    "title": "Awarapan",
+    "metaTitle": "Awarapan (2007) All Ratings, Reviews, Songs, Videos, Watch Online, Awards and Box Office — OakShow",
+    "description": "Awarapan is a 2007 Hindi romantic crime action drama directed by Mohit Suri and produced by Mukesh Bhatt, starring Emraan Hashmi, Shriya Saran, Mrinalini Sharma, and Ashutosh Rana.",
+    "plot": "Haunted by the tragic death of his lost love Aaliyah (Shriya Saran), disillusioned gangster Shivam Pandit (Emraan Hashmi) serves Hong Kong crime lord Bharat Malik (Ashutosh Rana) with cold detachment. When Malik orders Shivam to keep watch over his secret Pakistani mistress Reema (Mrinalini Sharma) and later eliminate her, Shivam is forced to confront his past guilt and choose between ruthless loyalty and redemption.",
+    "language": "Hindi",
+    "releaseDate": "June 29, 2007",
+    "year": "2007",
+    "status": "released",
+    "genre": "Action, Crime, Romance, Drama",
+    "duration": "2hr 13min",
+    "director": "Mohit Suri",
+    "basedOn": "",
+    "poster": "pics/Films/Awarapan/1.jpg",
+    "banner": "pics/Films/Awarapan/2.jpg",
+    "gallery": [
+      {
+        "src": "pics/Films/Awarapan/1.jpg",
+        "alt": "Awarapan (2007) Official Poster"
+      },
+      {
+        "src": "pics/Films/Awarapan/2.jpg",
+        "alt": "Awarapan (2007) Wide Banner Poster"
+      }
+    ],
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "7/10",
+        "url": "https://oakshow.in/Awarapan.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-safe.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "7.3/10",
+        "url": "https://www.imdb.com/title/tt1020937/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Rotten Tomatoes",
+        "score": "84%",
+        "url": "https://www.rottentomatoes.com/m/awarapan",
+        "icon": "pics/RatingSiteLogos/rotten-tomatoes-fresh.png"
+      },
+      {
+        "source": "Times of India",
+        "score": "4.5/5",
+        "url": "https://timesofindia.indiatimes.com/entertainment/hindi/movie-details/awarapan/movieshow/61294595.cms",
+        "icon": "pics/RatingSiteLogos/times-of-india.ico"
+      },
+      {
+        "source": "Bollywood Hungama",
+        "score": "3.5/5",
+        "url": "https://www.bollywoodhungama.com/movie/awarapan/critic-review/awarapan-movie-review/",
+        "icon": "pics/RatingSiteLogos/bollywood-hungama.png"
+      },
+      {
+        "source": "Rediff",
+        "score": "1.5/5",
+        "url": "https://www.rediff.com/movies/review/awara/20070629.htm",
+        "icon": "pics/RatingSiteLogos/rediff.png"
+      }
+    ],
+    "cast": [
+      {
+        "actor": "Emraan Hashmi",
+        "role": "Shivam Pandit",
+        "description": ""
+      },
+      {
+        "actor": "Shriya Saran",
+        "role": "Aaliyah Hamid",
+        "description": ""
+      },
+      {
+        "actor": "Mrinalini Sharma",
+        "role": "Reema Zaidi",
+        "description": ""
+      },
+      {
+        "actor": "Ashutosh Rana",
+        "role": "Bharat Malik",
+        "description": ""
+      },
+      {
+        "actor": "Ashish Vidyarthi",
+        "role": "Rajan Malik",
+        "description": ""
+      },
+      {
+        "actor": "Shaad Randhawa",
+        "role": "Kabir Bahl",
+        "description": ""
+      },
+      {
+        "actor": "Salil Acharya",
+        "role": "Ronnie Malik",
+        "description": ""
+      },
+      {
+        "actor": "Purab Kohli",
+        "role": "Manoj \"Munna\" Malik",
+        "description": ""
+      },
+      {
+        "actor": "Atul Parchure",
+        "role": "Siddharth Sood",
+        "description": ""
+      },
+      {
+        "actor": "Rehan Khan",
+        "role": "Bilal",
+        "description": ""
+      }
+    ],
+    "bookings": [
+      {
+        "provider": "BookMyShow",
+        "url": "https://in.bookmyshow.com/movies/leh/awarapan/IEMV006483",
+        "icon": "pics/BookngWebSiteLogos/book-my-show.png",
+        "label": "View on BookMyShow",
+        "rank": 1
+      }
+    ],
+    "watchOnline": [
+      {
+        "provider": "Amazon Prime Video",
+        "platform": "Amazon Prime Video",
+        "url": "https://www.primevideo.com/dp/amzn1.dv.gti.10ac32d9-06da-2f55-ee3b-2028410132b1?autoplay=0&ref_=atv_cf_strg_wb",
+        "icon": "pics/WatchOnline/amazon-prime.png",
+        "lang": "Hindi",
+        "label": "Watch Awarapan on Prime Video"
+      }
+    ],
+    "music": [
+      {
+        "provider": "Spotify",
+        "url": "https://open.spotify.com/album/7a7eM4QH71vqwvga5NrgiD",
+        "icon": "pics/MusicWebsiteLogos/spotify.png",
+        "label": "Listen to Awarapan on Spotify"
+      },
+      {
+        "provider": "Apple Music",
+        "url": "https://music.apple.com/in/album/awarapan-original-motion-picture-soundtrack/1842083804",
+        "icon": "pics/MusicWebsiteLogos/itunes.png",
+        "label": "Listen to Awarapan Soundtrack on Apple Music"
+      },
+      {
+        "provider": "JioSaavn",
+        "url": "https://www.jiosaavn.com/album/awarapan-the-complete-soundtrack/sYwfSMa,o0E_",
+        "icon": "pics/MusicWebsiteLogos/saavn.png",
+        "label": "Listen to Awarapan on JioSaavn"
+      }
+    ],
+    "officialWebsite": null,
+    "socials": [],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=A3z567rXlH8&pp=ygUSYXdhcmFwYW4gMSB0cmFpbGVy",
+        "youtubeId": "A3z567rXlH8",
+        "title": "Awarapan (2007) — Official Trailer"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=LaccYROHZHM&pp=ygUSYXdhcmFwYW4gMSB0cmFpbGVy",
+        "youtubeId": "LaccYROHZHM",
+        "title": "Awarapan — Theatrical Trailer 2"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=h5-Kq9k3zeo&list=RDh5-Kq9k3zeo&start_radio=1",
+        "youtubeId": "h5-Kq9k3zeo",
+        "title": "Toh Phir Aao — Video Song | Awarapan"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=0J0HZrDvbjY&list=RD0J0HZrDvbjY&start_radio=1",
+        "youtubeId": "0J0HZrDvbjY",
+        "title": "Tera Mera Rishta Purana — Video Song | Awarapan"
+      }
+    ],
+    "boxOffice": {
+      "worldwideGross": "₹12–12.25 crore",
+      "budget": "₹18 crore",
+      "verdict": "Box-Office Failure (Cult Classic)",
+      "lastUpdated": "December 16, 2026",
+      "source": "Wikipedia"
+    },
+    "awards": [],
+    "articles": [
+      {
+        "headline": "Awarapan: Stay off the cinema hall",
+        "url": "https://www.rediff.com/movies/review/awara/20070629.htm",
+        "author": "Rediff",
+        "date": "June 29, 2007",
+        "section": "Reviews"
+      }
+    ],
+    "similar": [
+      {
+        "title": "Awarapan 2",
+        "link": "Awarapan2.html",
+        "poster": "pics/Films/Awarapan2/1.jpg"
+      },
+      {
+        "title": "Malang (film)",
+        "link": "Malang.html",
+        "poster": "pics/Films/Malang/2.jpg"
+      },
+      {
+        "title": "Khuda Haafiz",
+        "link": "KhudaHaafiz.html",
+        "poster": "pics/Films/KhudaHaafiz/2.jpg"
+      },
+      {
+        "title": "Kabir Singh",
+        "link": "KabirSingh.html",
+        "poster": "pics/Films/KabirSingh/2.jpg"
+      },
+      {
+        "title": "Sadak 2",
+        "link": "Sadak2.html",
+        "poster": "pics/Films/Sadak2/2.jpg"
+      }
+    ],
+    "filePath": "E:/OakShow/Awarapan.html"
+  },
+  {
     "id": "King100",
     "slug": "King100",
     "type": "movie",
@@ -14653,7 +15190,16 @@
         "label": "Listen on JioSaavn"
       }
     ],
-    "watchOnline": [],
+    "watchOnline": [
+      {
+        "provider": "Netflix",
+        "platform": "Netflix",
+        "url": "https://www.netflix.com/watch/83206696?source=35",
+        "icon": "pics/WatchOnline/netflix.png",
+        "lang": "Malayalam",
+        "label": "Watch Dhoomakethu on Netflix"
+      }
+    ],
     "bookings": [
       {
         "provider": "BookMyShow",
@@ -14801,7 +15347,13 @@
     "director": "David Ayer",
     "writer": "Cameron Alexander",
     "basedOn": "",
-    "boxOffice": "$15–25 million (Projected Opening Weekend)",
+    "boxOffice": {
+      "worldwideGross": "$195.6 million",
+      "budget": "$82 million",
+      "verdict": "Commercial Success",
+      "lastUpdated": "December 16, 2026",
+      "source": "Wikipedia"
+    },
     "budget": "$82 million",
     "poster": "pics/Films/HeartoftheBeast/1.jpeg",
     "banner": "pics/Films/HeartoftheBeast/2.jpeg",
@@ -14828,19 +15380,19 @@
       },
       {
         "source": "Rotten Tomatoes",
-        "score": "88%",
+        "score": "84%",
         "url": "https://www.rottentomatoes.com/m/heart_of_the_beast",
         "icon": "pics/RatingSiteLogos/rotten-tomatoes-certified-fresh.png"
       },
       {
         "source": "IMDb",
-        "score": "7.2/10",
+        "score": "7/10",
         "url": "https://www.imdb.com/title/tt7526136/",
         "icon": "pics/RatingSiteLogos/imdb.png"
       },
       {
         "source": "Metacritic",
-        "score": "69/100",
+        "score": "66/100",
         "url": "https://www.metacritic.com/movie/heart-of-the-beast/",
         "icon": "pics/RatingSiteLogos/metacritic.png"
       },
@@ -14953,7 +15505,32 @@
         "label": "Listen on Spotify"
       }
     ],
-    "watchOnline": [],
+    "watchOnline": [
+      {
+        "provider": "Amazon Prime Video",
+        "platform": "Amazon Prime Video",
+        "url": "https://www.primevideo.com/dp/amzn1.dv.gti.d7db4af4-cf8f-4452-bd0a-13b5a7a1a0a7?autoplay=0&ref_=atv_cf_strg_wb",
+        "icon": "pics/WatchOnline/amazon-prime.png",
+        "lang": "English",
+        "label": "Watch Heart of the Beast on Prime Video"
+      },
+      {
+        "provider": "ZEE5",
+        "platform": "ZEE5",
+        "url": "https://www.zee5.com/movies/details/heart-of-the-beast/0-0-1z51106653",
+        "icon": "pics/WatchOnline/zee5.png",
+        "lang": "English",
+        "label": "Watch Heart of the Beast on ZEE5"
+      },
+      {
+        "provider": "Apple TV",
+        "platform": "Apple TV",
+        "url": "https://tv.apple.com/in/movie/heart-of-the-beast/umc.cmc.nzfrrcork0mq1tn5c0kevdvl",
+        "icon": "pics/WatchOnline/apple.png",
+        "lang": "English",
+        "label": "Watch Heart of the Beast on Apple TV"
+      }
+    ],
     "bookings": [
       {
         "provider": "BookMyShow",
@@ -15075,6 +15652,20 @@
         "author": "Times of India",
         "date": "September 2026",
         "section": "Critic Reviews"
+      },
+      {
+        "headline": "Brad Pitt's Survival Thriller 'Heart of the Beast' Sets Paramount+ Streaming Release Date",
+        "url": "https://collider.com/heart-of-the-beast-streaming-release-date-paramount-plus/",
+        "author": "Collider",
+        "date": "December 2026",
+        "section": "News"
+      },
+      {
+        "headline": "'Heart of the Beast' Reminds Us Why We Love Movies",
+        "url": "https://www.ndsmcobserver.com/article/heart-of-the-beast-reminds-us-why-we-love-movies-20261006",
+        "author": "The Observer",
+        "date": "October 6, 2026",
+        "section": "News"
       }
     ],
     "similar": [
@@ -15110,7 +15701,8 @@
       }
     ],
     "wikipedia": "https://en.wikipedia.org/wiki/Heart_of_the_Beast",
-    "imdb": "https://www.imdb.com/title/tt7526136/"
+    "imdb": "https://www.imdb.com/title/tt7526136/",
+    "status": "released"
   },
   {
     "id": "Jailer",
@@ -16046,15 +16638,13 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Forgotten_Island",
     "imdb": "https://www.imdb.com/title/tt36583977/",
     "boxOffice": {
-      "budget": "$80 Million",
-      "worldwideGross": "$25–30 Million ($20.6 Million Opening Weekend)",
-      "openingWeekend": "$20.6 Million Worldwide ($12.5 Million Domestic / $8.1 Million Overseas)",
-      "openingDay": "$4.8 Million Domestic",
-      "domesticGross": "$14.5 Million",
-      "overseasGross": "$9.5 Million",
-      "verdict": "Theatrical Run in Progress (Universal / DreamWorks)",
-      "source": "Box Office Mojo, The Numbers & TheWrap",
-      "lastUpdated": "September 2026"
+      "budget": "$80 million",
+      "worldwideGross": "$80.1 million",
+      "domesticGross": "$37.8 million",
+      "overseasGross": "$42.3 million",
+      "verdict": "Box Office Underperformer",
+      "source": "Wikipedia / Box Office Mojo / The Numbers",
+      "lastUpdated": "December 16, 2026"
     },
     "poster": "pics/Films/ForgottenIsland/1.jpg",
     "banner": "pics/Films/ForgottenIsland/2.jpg",
@@ -16077,13 +16667,13 @@
       },
       {
         "source": "Rotten Tomatoes",
-        "score": "95%",
+        "score": "94%",
         "url": "https://www.rottentomatoes.com/m/forgotten_island",
         "icon": "pics/RatingSiteLogos/rotten-tomatoes-certified-fresh.png"
       },
       {
         "source": "IMDb",
-        "score": "7.8/10",
+        "score": "7.4/10",
         "url": "https://www.imdb.com/title/tt36583977/",
         "icon": "pics/RatingSiteLogos/imdb.png"
       },
@@ -16113,7 +16703,7 @@
       },
       {
         "source": "Metacritic",
-        "score": "73/100",
+        "score": "74/100",
         "url": "https://www.metacritic.com/movie/forgotten-island/",
         "icon": "pics/RatingSiteLogos/metacritic.png"
       },
@@ -16138,15 +16728,63 @@
     ],
     "awards": [
       {
-        "organization": "CinemaCon Showcase",
+        "organization": "Hollywood Music in Media Awards",
         "year": "2026",
-        "wins": [
+        "wins": [],
+        "nominations": [
           {
-            "category": "Special Animation Presentation",
-            "recipient": "DreamWorks Animation & Director Januel P. Mercado"
+            "category": "Best Original Song – Animated Film",
+            "recipient": "\"BRB\" – Ryan Tedder & H.E.R."
+          },
+          {
+            "category": "Music Video",
+            "recipient": "\"BRB\" – Bianca Catbagan & H.E.R."
           }
-        ],
-        "nominations": []
+        ]
+      },
+      {
+        "organization": "Washington D.C. Area Film Critics Association Awards",
+        "year": "2026",
+        "wins": [],
+        "nominations": [
+          {
+            "category": "Best Animated Feature",
+            "recipient": "Forgotten Island"
+          }
+        ]
+      },
+      {
+        "organization": "New York Film Critics Online Awards",
+        "year": "2026",
+        "wins": [],
+        "nominations": [
+          {
+            "category": "Best Animated Film",
+            "recipient": "Forgotten Island"
+          }
+        ]
+      },
+      {
+        "organization": "Seattle Film Critics Society Awards",
+        "year": "2026",
+        "wins": [],
+        "nominations": [
+          {
+            "category": "Best Animated Feature",
+            "recipient": "Forgotten Island"
+          }
+        ]
+      },
+      {
+        "organization": "Astra Film Awards",
+        "year": "2027",
+        "wins": [],
+        "nominations": [
+          {
+            "category": "Best Animated Feature",
+            "recipient": "Forgotten Island"
+          }
+        ]
       }
     ],
     "cast": [
@@ -16233,7 +16871,32 @@
         "rank": 5
       }
     ],
-    "watchOnline": [],
+    "watchOnline": [
+      {
+        "provider": "Amazon Prime Video",
+        "platform": "Amazon Prime Video",
+        "url": "https://www.primevideo.com/dp/amzn1.dv.gti.0bee0dbd-b37b-40ea-8be3-6c14500ab2e4?ref_=atv_cf_strg_wb",
+        "icon": "pics/WatchOnline/amazon-prime.png",
+        "lang": "English",
+        "label": "Watch Forgotten Island on Prime Video"
+      },
+      {
+        "provider": "ZEE5",
+        "platform": "ZEE5",
+        "url": "https://www.zee5.com/movies/details/forgotten-island/0-0-1z51106650",
+        "icon": "pics/WatchOnline/zee5.png",
+        "lang": "English",
+        "label": "Watch Forgotten Island on ZEE5"
+      },
+      {
+        "provider": "Apple TV",
+        "platform": "Apple TV",
+        "url": "https://tv.apple.com/in/movie/forgotten-island/umc.cmc.66c2hy95y80yqbhlcv58z84jl",
+        "icon": "pics/WatchOnline/apple.png",
+        "lang": "English",
+        "label": "Watch Forgotten Island on Apple TV"
+      }
+    ],
     "music": [
       {
         "provider": "Spotify",
@@ -143406,10 +144069,10 @@
       {
         "provider": "Amazon Prime Video",
         "platform": "Amazon Prime Video",
-        "url": "https://www.primevideo.com/detail/Before-I-Fall/0NXW6G7L7857CW69U6LVO83Y71",
+        "url": "https://www.primevideo.com/detail/0RQWSY3Q5BHJUINYHV6UX0LSH5",
         "icon": "pics/WatchOnline/amazon-prime.png",
         "lang": "English",
-        "label": "Watch Before I Fall on Amazon Prime Video"
+        "label": "Watch Before I Fall on Prime Video"
       }
     ],
     "music": [],
@@ -158691,7 +159354,16 @@
         "rank": 4
       }
     ],
-    "watchOnline": [],
+    "watchOnline": [
+      {
+        "provider": "Amazon Prime Video",
+        "platform": "Amazon Prime Video",
+        "url": "https://www.primevideo.com/detail/0SQG8CWMD9PI2QBU46QSFXWR41",
+        "icon": "pics/WatchOnline/amazon-prime.png",
+        "lang": "English",
+        "label": "Watch 2:22 on Prime Video"
+      }
+    ],
     "music": [],
     "officialWebsite": null,
     "socials": [
@@ -178778,7 +179450,16 @@
         "rank": 4
       }
     ],
-    "watchOnline": [],
+    "watchOnline": [
+      {
+        "provider": "Amazon Prime Video",
+        "platform": "Amazon Prime Video",
+        "url": "https://www.primevideo.com/detail/0TN6L1XONT06JJD26JVQYMQZEB",
+        "icon": "pics/WatchOnline/amazon-prime.png",
+        "lang": "English",
+        "label": "Watch Miss Peregrine's Home for Peculiar Children on Prime Video"
+      }
+    ],
     "music": [],
     "officialWebsite": null,
     "socials": [
