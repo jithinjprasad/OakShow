@@ -1,5 +1,34 @@
 [
   {
+    "id": "RayGunn",
+    "title": "Ray Gunn",
+    "type": "movie",
+    "category": "Hollywood",
+    "language": "English",
+    "year": "2026",
+    "status": "released",
+    "genre": "Animation, Sci-Fi, Mystery, Action, Noir",
+    "director": "Brad Bird",
+    "poster": "pics/Films/RayGunn/1.jpg",
+    "filename": "RayGunn.html",
+    "keywords": "Ray Gunn RayGunn Brad Bird Sam Rockwell Scarlett Johansson Tom Waits Matt Berry Bobby Cannavale Alan Tudyk Michelle Rodriguez Michael Giacchino Skydance Animation Netflix animated sci-fi noir detective 2026"
+  },
+  {
+    "id": "F1TheMovie",
+    "title": "F1: The Movie",
+    "type": "movie",
+    "category": "Hollywood",
+    "language": "English",
+    "year": "2025",
+    "status": "released",
+    "genre": "Sports, Action, Drama",
+    "director": "Joseph Kosinski",
+    "score": 8.5,
+    "poster": "pics/Films/F1TheMovie/1.jpg",
+    "filename": "F1TheMovie.html",
+    "keywords": "F1 F1 The Movie Formula 1 Formula One Brad Pitt Damson Idris Kerry Condon Javier Bardem Tobias Menzies Joseph Kosinski Jerry Bruckheimer Lewis Hamilton Hans Zimmer APXGP Sonny Hayes Apple TV Oscar Best Sound racing sports action drama 2025"
+  },
+  {
     "id": "Awarapan2",
     "title": "Awarapan 2",
     "type": "movie",

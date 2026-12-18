@@ -1,5 +1,849 @@
 [
   {
+    "id": "RayGunn",
+    "slug": "RayGunn",
+    "type": "movie",
+    "category": "Hollywood",
+    "filename": "RayGunn.html",
+    "fileName": "RayGunn.html",
+    "title": "Ray Gunn",
+    "metaTitle": "Ray Gunn (2026) All Ratings, Reviews, Songs, Videos, Watch Online, Awards and Box Office — OakShow",
+    "description": "Ray Gunn is a 2026 American animated retro-futuristic sci-fi noir film directed by Brad Bird and produced by Skydance Animation for Netflix, starring Sam Rockwell, Scarlett Johansson, Tom Waits, Bobby Cannavale, Alan Tudyk, Matt Berry, and Michelle Rodriguez.",
+    "plot": "In the retro-futuristic metropolis of Metropia, where humans and extraterrestrials uneasily coexist, idealistic former cop turned private eye Raymond \"Ray\" Gunn (Sam Rockwell) and his alien partner Eye-ra Kadok (Tom Waits) are hired to investigate world-famous pop star Venus Nova (Scarlett Johansson). When a blackmail plot spirals into murder and an alien mob conspiracy tied to entertainment giant Megamax, Ray must uncover the truth before Venus is framed and erased.",
+    "language": "English",
+    "releaseDate": "December 18, 2026",
+    "year": "2026",
+    "status": "released",
+    "genre": "Animation, Sci-Fi, Mystery, Action, Noir",
+    "duration": "2hr 00min",
+    "director": "Brad Bird",
+    "basedOn": "",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ray_Gunn",
+    "imdb": "https://www.imdb.com/title/tt18270542/",
+    "poster": "pics/Films/RayGunn/1.jpg",
+    "banner": "pics/Films/RayGunn/2.jpg",
+    "gallery": [
+      {
+        "src": "pics/Films/RayGunn/1.jpg",
+        "alt": "Ray Gunn (2026) Official Poster"
+      },
+      {
+        "src": "pics/Films/RayGunn/2.jpg",
+        "alt": "Ray Gunn (2026) Wide Banner Poster"
+      }
+    ],
+    "ratings": [
+      {
+        "source": "IMDb",
+        "score": "7.6/10",
+        "url": "https://www.imdb.com/title/tt18270542/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Rotten Tomatoes",
+        "score": "90%",
+        "url": "https://www.rottentomatoes.com/m/ray_gunn",
+        "icon": "pics/RatingSiteLogos/rotten-tomatoes-fresh.png"
+      },
+      {
+        "source": "Metacritic",
+        "score": "73/100",
+        "url": "https://www.metacritic.com/movie/ray-gunn/",
+        "icon": "pics/RatingSiteLogos/metacritic.png"
+      },
+      {
+        "source": "The Guardian",
+        "score": "5/5",
+        "url": "https://www.theguardian.com/film/2026/oct/10/ray-gunn-review-brad-birds-animated-film-noir-sci-fi-caper-is-an-old-school-family-classic",
+        "icon": "pics/RatingSiteLogos/the-guardian.png"
+      },
+      {
+        "source": "The Telegraph",
+        "score": "4/5",
+        "url": "https://www.telegraph.co.uk/films/0/ray-gunn-review-scarlett-johansson-brad-bird/",
+        "icon": "pics/RatingSiteLogos/telegraph.png"
+      },
+      {
+        "source": "IGN",
+        "score": "8/10",
+        "url": "https://www.ign.com/articles/ray-gunn-review-brad-bird-netflix",
+        "icon": "pics/RatingSiteLogos/ign.png"
+      },
+      {
+        "source": "Roger Ebert",
+        "score": "3.5/4",
+        "url": "https://www.rogerebert.com/reviews/ray-gunn-brad-bird-netflx-movie-review",
+        "icon": "pics/RatingSiteLogos/rogerebert.ico"
+      },
+      {
+        "source": "Common Sense Media",
+        "score": "3/5",
+        "url": "https://www.commonsensemedia.org/movie-reviews/ray-gunn",
+        "icon": "pics/RatingSiteLogos/common-sense-media.png"
+      }
+    ],
+    "cast": [
+      {
+        "actor": "Sam Rockwell",
+        "role": "Raymond \"Ray\" Gunn",
+        "description": ""
+      },
+      {
+        "actor": "Scarlett Johansson",
+        "role": "Venus Nova",
+        "description": ""
+      },
+      {
+        "actor": "Tom Waits",
+        "role": "Eye-ra Kadok",
+        "description": ""
+      },
+      {
+        "actor": "Matt Berry",
+        "role": "Francis \"Slugsy\" Xavier",
+        "description": ""
+      },
+      {
+        "actor": "Bobby Cannavale",
+        "role": "Arnold Dom",
+        "description": ""
+      },
+      {
+        "actor": "Michelle Rodriguez",
+        "role": "Roz Dexler",
+        "description": ""
+      },
+      {
+        "actor": "Alan Tudyk",
+        "role": "Barry Vogel",
+        "description": ""
+      },
+      {
+        "actor": "Michael Chernus",
+        "role": "Sam Stelfreeze",
+        "description": ""
+      },
+      {
+        "actor": "Kathryn Hunter",
+        "role": "Vanzine Kaluta",
+        "description": ""
+      },
+      {
+        "actor": "Kether Donohue",
+        "role": "Levity Love",
+        "description": ""
+      },
+      {
+        "actor": "Aasif Mandvi",
+        "role": "Emory Lutz",
+        "description": ""
+      },
+      {
+        "actor": "John Ratzenberger",
+        "role": "Howard Jaffe",
+        "description": ""
+      }
+    ],
+    "bookings": [],
+    "watchOnline": [
+      {
+        "provider": "Netflix",
+        "platform": "Netflix",
+        "url": "https://www.netflix.com/in/title/81756797",
+        "icon": "pics/WatchOnline/netflix.png",
+        "lang": "English",
+        "label": "Watch Ray Gunn on Netflix"
+      }
+    ],
+    "music": [
+      {
+        "provider": "Spotify",
+        "url": "https://open.spotify.com/album/46GaNkigFQDFLrp5vsti9J",
+        "icon": "pics/MusicWebsiteLogos/spotify.png",
+        "label": "Listen to Ray Gunn Soundtrack on Spotify"
+      },
+      {
+        "provider": "Apple Music",
+        "url": "https://music.apple.com/us/album/ray-gunn-soundtrack-from-the-netflix-film-by-skydance/6837524805",
+        "icon": "pics/MusicWebsiteLogos/itunes.png",
+        "label": "Listen to Ray Gunn Soundtrack on Apple Music"
+      }
+    ],
+    "officialWebsite": null,
+    "socials": [],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=VL-xjzQFWsY&pp=ygUIUmF5IEd1bm7SBwkJ4ggBhyohjO8%3D",
+        "youtubeId": "VL-xjzQFWsY",
+        "title": "Ray Gunn — Official Trailer | Netflix"
+      }
+    ],
+    "boxOffice": {
+      "budget": "$150 million+",
+      "verdict": "Direct-to-Streaming Netflix Release",
+      "lastUpdated": "December 18, 2026",
+      "source": "Wikipedia"
+    },
+    "awards": [
+      {
+        "organization": "Golden Globe Awards",
+        "year": "2027",
+        "wins": [],
+        "nominations": [
+          {
+            "category": "Best Motion Picture – Animated",
+            "recipient": "Ray Gunn"
+          }
+        ]
+      },
+      {
+        "organization": "Critics' Choice Movie Awards",
+        "year": "2027",
+        "wins": [],
+        "nominations": [
+          {
+            "category": "Best Animated Feature",
+            "recipient": "Ray Gunn"
+          }
+        ]
+      },
+      {
+        "organization": "Astra Film Awards",
+        "year": "2027",
+        "wins": [],
+        "nominations": [
+          {
+            "category": "Best Animated Feature",
+            "recipient": "Ray Gunn"
+          },
+          {
+            "category": "Best Voiceover Performance",
+            "recipient": "Scarlett Johansson"
+          },
+          {
+            "category": "Best Voiceover Performance",
+            "recipient": "Sam Rockwell"
+          }
+        ]
+      },
+      {
+        "organization": "Washington D.C. Area Film Critics Association",
+        "year": "2026",
+        "wins": [],
+        "nominations": [
+          {
+            "category": "Best Animated Feature",
+            "recipient": "Ray Gunn"
+          },
+          {
+            "category": "Best Voice Performance",
+            "recipient": "Scarlett Johansson"
+          },
+          {
+            "category": "Best Voice Performance",
+            "recipient": "Sam Rockwell"
+          },
+          {
+            "category": "Best Original Score",
+            "recipient": "Michael Giacchino"
+          }
+        ]
+      },
+      {
+        "organization": "Hollywood Music in Media Awards",
+        "year": "2026",
+        "wins": [],
+        "nominations": [
+          {
+            "category": "Best Original Score – Animated Film",
+            "recipient": "Michael Giacchino"
+          }
+        ]
+      },
+      {
+        "organization": "Chicago Film Critics Association",
+        "year": "2026",
+        "wins": [],
+        "nominations": [
+          {
+            "category": "Best Animated Film",
+            "recipient": "Ray Gunn"
+          }
+        ]
+      },
+      {
+        "organization": "New York Film Critics Online",
+        "year": "2026",
+        "wins": [],
+        "nominations": [
+          {
+            "category": "Best Animated Film",
+            "recipient": "Ray Gunn"
+          }
+        ]
+      }
+    ],
+    "articles": [
+      {
+        "headline": "Ray Gunn Review — Brad Bird’s Retro-Futuristic Animated Noir for Netflix",
+        "url": "https://www.ign.com/articles/ray-gunn-review-brad-bird-netflix",
+        "author": "IGN",
+        "date": "December 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Ray Gunn Review: Brad Bird’s Retro Detective Noir Stars Sam Rockwell in a Sleek Sci-Fi World",
+        "url": "https://www.indiewire.com/criticism/movies/ray-gunn-review-brad-bird-retro-detective-sam-rockwell-1235220330/",
+        "author": "IndieWire",
+        "date": "December 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Ray Gunn — Brad Bird Netflix Movie Review",
+        "url": "https://www.rogerebert.com/reviews/ray-gunn-brad-bird-netflx-movie-review",
+        "author": "Roger Ebert",
+        "date": "December 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Ray Gunn review: Scarlett Johansson and Brad Bird shine in a stylish sci-fi noir",
+        "url": "https://www.telegraph.co.uk/films/0/ray-gunn-review-scarlett-johansson-brad-bird/",
+        "author": "The Telegraph",
+        "date": "October 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Ray Gunn review – Brad Bird's animated film noir sci-fi caper is an old-school family classic",
+        "url": "https://www.theguardian.com/film/2026/oct/10/ray-gunn-review-brad-birds-animated-film-noir-sci-fi-caper-is-an-old-school-family-classic",
+        "author": "The Guardian",
+        "date": "October 10, 2026",
+        "section": "Reviews"
+      }
+    ],
+    "similar": [
+      {
+        "title": "Incredibles 2",
+        "link": "Incredibles2.html",
+        "poster": "pics/Films/Incredibles2/1.jpg"
+      },
+      {
+        "title": "Forgotten Island",
+        "link": "ForgottenIsland.html",
+        "poster": "pics/Films/ForgottenIsland/1.jpg"
+      },
+      {
+        "title": "Kubo and the Two Strings",
+        "link": "KuboandtheTwoStrings.html",
+        "poster": "pics/Films/KuboandtheTwoStrings/1.jpg"
+      },
+      {
+        "title": "How to Train Your Dragon: The Hidden World",
+        "link": "HowtoTrainYourDragonTheHiddenWorld.html",
+        "poster": "pics/Films/HowtoTrainYourDragonTheHiddenWorld/2.jpg"
+      }
+    ],
+    "filePath": "E:/OakShow/RayGunn.html"
+  },
+  {
+    "id": "F1TheMovie",
+    "slug": "F1TheMovie",
+    "type": "movie",
+    "category": "Hollywood",
+    "score": 8.5,
+    "filename": "F1TheMovie.html",
+    "fileName": "F1TheMovie.html",
+    "aliases": [
+      "F1",
+      "F1TheMovie",
+      "F1TheMovie.html",
+      "f1-the-movie"
+    ],
+    "title": "F1: The Movie",
+    "metaTitle": "F1: The Movie (2025) All Ratings, Reviews, Songs, Videos, Watch Online, Awards and Box Office — OakShow",
+    "description": "F1: The Movie is a 2025 American sports action drama directed by Joseph Kosinski and produced by Jerry Bruckheimer, Lewis Hamilton, and Brad Pitt, starring Brad Pitt as a veteran Formula One driver returning to the grid to mentor a hotshot rookie.",
+    "plot": "Three decades after a near-fatal crash ended his promising 1990s Formula One career, nomadic racer-for-hire Sonny Hayes (Brad Pitt) is recruited by his former Lotus teammate Rubén Cervantes (Javier Bardem) to drive for the struggling underdog F1 team APXGP. Paired with fiery rising rookie Joshua Pearce (Damson Idris) and technical director Kate McKenna (Kerry Condon), Sonny must battle fierce on-track rivals, internal team politics, and the ticking clock of a make-or-break season to win a Grand Prix and save APXGP from collapse.",
+    "language": "English",
+    "releaseDate": "June 27, 2025",
+    "year": "2025",
+    "status": "released",
+    "genre": "Sports, Action, Drama",
+    "duration": "2hr 35min",
+    "director": "Joseph Kosinski",
+    "basedOn": "",
+    "wikipedia": "https://en.wikipedia.org/wiki/F1_(film)",
+    "imdb": "https://www.imdb.com/title/tt16311594/",
+    "poster": "pics/Films/F1TheMovie/1.jpg",
+    "banner": "pics/Films/F1TheMovie/2.jpg",
+    "gallery": [
+      {
+        "src": "pics/Films/F1TheMovie/1.jpg",
+        "alt": "F1: The Movie (2025) Official Poster"
+      },
+      {
+        "src": "pics/Films/F1TheMovie/2.jpg",
+        "alt": "F1: The Movie (2025) Wide Banner Poster"
+      },
+      {
+        "src": "pics/Films/F1TheMovie/MV5BNGI0MDI4NjEtOWU3ZS00ODQyLWFhYTgtNGYxM2ZkM2Q2YjE3XkEyXkFqcGc@._V1_.jpg",
+        "alt": "F1: The Movie (2025) Theatrical Poster"
+      }
+    ],
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "8.5/10",
+        "url": "https://oakshow.in/F1TheMovie.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "7.6/10",
+        "url": "https://www.imdb.com/title/tt16311594/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Rotten Tomatoes",
+        "score": "82%",
+        "url": "https://www.rottentomatoes.com/m/f1_the_movie",
+        "icon": "pics/RatingSiteLogos/rotten-tomatoes-fresh.png"
+      },
+      {
+        "source": "Metacritic",
+        "score": "68/100",
+        "url": "https://www.metacritic.com/movie/f1-the-movie/",
+        "icon": "pics/RatingSiteLogos/metacritic.png"
+      },
+      {
+        "source": "The Guardian",
+        "score": "4/5",
+        "url": "https://www.theguardian.com/film/2025/jun/17/f1-the-movie-review-brad-pitt",
+        "icon": "pics/RatingSiteLogos/the-guardian.png"
+      },
+      {
+        "source": "Common Sense Media",
+        "score": "4/5",
+        "url": "https://www.commonsensemedia.org/movie-reviews/f1-the-movie",
+        "icon": "pics/RatingSiteLogos/common-sense-media.png"
+      },
+      {
+        "source": "India Today",
+        "score": "4/5",
+        "url": "https://www.indiatoday.in/movies/reviews/story/f1-movie-review-brad-pitt-delivers-the-most-enjoyable-film-of-the-year-2742724-2025-06-18",
+        "icon": "pics/RatingSiteLogos/india-today.ico"
+      },
+      {
+        "source": "IGN",
+        "score": "7/10",
+        "url": "https://www.ign.com/movies/f1",
+        "icon": "pics/RatingSiteLogos/ign.png"
+      },
+      {
+        "source": "Hindustan Times",
+        "score": "3.5/5",
+        "url": "https://www.hindustantimes.com/entertainment/hollywood/f1-movie-review-formula-one-turbo-charged-brad-pitt-crazy-realism-make-film-stunningly-fun-damson-idris-javier-bardem-101750832052503.html",
+        "icon": "pics/RatingSiteLogos/hindustan-times.png"
+      },
+      {
+        "source": "Times of India",
+        "score": "3.5/5",
+        "url": "https://timesofindia.indiatimes.com/entertainment/english/movie-reviews/f1/movie-review/122067259.cms",
+        "icon": "pics/RatingSiteLogos/times-of-india.ico"
+      },
+      {
+        "source": "Roger Ebert",
+        "score": "2.5/4",
+        "url": "https://www.rogerebert.com/reviews/f1-the-movie-brad-pitt-film-review-2025",
+        "icon": "pics/RatingSiteLogos/rogerebert.ico"
+      },
+      {
+        "source": "The Indian Express",
+        "score": "3/5",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/f1-movie-review-film-leaves-you-wanting-more-formula-1-and-more-brad-pitt-10092301/",
+        "icon": "pics/RatingSiteLogos/indian-express.png"
+      },
+      {
+        "source": "The Independent",
+        "score": "2/5",
+        "url": "https://www.independent.co.uk/arts-entertainment/films/reviews/f1-movie-review-brad-pitt-javier-bardem-b2772899.html",
+        "icon": "pics/RatingSiteLogos/independent.ico"
+      }
+    ],
+    "cast": [
+      {
+        "actor": "Brad Pitt",
+        "role": "Sonny Hayes",
+        "description": ""
+      },
+      {
+        "actor": "Damson Idris",
+        "role": "Joshua Pearce",
+        "description": ""
+      },
+      {
+        "actor": "Kerry Condon",
+        "role": "Kate McKenna",
+        "description": ""
+      },
+      {
+        "actor": "Javier Bardem",
+        "role": "Rubén Cervantes",
+        "description": ""
+      },
+      {
+        "actor": "Tobias Menzies",
+        "role": "Peter Banning",
+        "description": ""
+      },
+      {
+        "actor": "Kim Bodnia",
+        "role": "Kaspar Smolinski",
+        "description": ""
+      },
+      {
+        "actor": "Sarah Niles",
+        "role": "Bernadette Pearce",
+        "description": ""
+      },
+      {
+        "actor": "Will Merrick",
+        "role": "Hugh Nickleby",
+        "description": ""
+      },
+      {
+        "actor": "Joseph Balderrama",
+        "role": "Rico Fazio",
+        "description": ""
+      },
+      {
+        "actor": "Shea Whigham",
+        "role": "Chip Hart",
+        "description": ""
+      },
+      {
+        "actor": "Lewis Hamilton",
+        "role": "Himself (Cameo / Producer)",
+        "description": ""
+      }
+    ],
+    "bookings": [
+      {
+        "provider": "BookMyShow",
+        "url": "https://in.bookmyshow.com/movies/f1-the-movie/ET00403839",
+        "icon": "pics/BookngWebSiteLogos/book-my-show.png",
+        "label": "View on BookMyShow",
+        "rank": 1
+      },
+      {
+        "provider": "District",
+        "url": "https://www.district.in/movies/f1-the-movie-movie-tickets-MV175956?srsltid=AY6E962TsTSy5j4LzzCfZOli_CmO87dztOzotwUyNswDgHwf4CetMyJO",
+        "icon": "pics/BookngWebSiteLogos/district.png",
+        "label": "View on District",
+        "rank": 2
+      },
+      {
+        "provider": "Fandango",
+        "url": "https://www.fandango.com/f1-the-movie-2025-236966/movie-overview",
+        "icon": "pics/BookngWebSiteLogos/fandango.png",
+        "label": "View on Fandango",
+        "rank": 3
+      }
+    ],
+    "watchOnline": [
+      {
+        "provider": "Apple TV",
+        "platform": "Apple TV",
+        "url": "https://tv.apple.com/in/movie/f1-the-movie/umc.cmc.3t6dvnnr87zwd4wmvpdx5came",
+        "icon": "pics/WatchOnline/apple.png",
+        "lang": "English",
+        "label": "Watch F1: The Movie on Apple TV"
+      }
+    ],
+    "music": [
+      {
+        "provider": "Spotify",
+        "url": "https://open.spotify.com/playlist/00L6YaFg8TlZC30ktupQGQ",
+        "icon": "pics/MusicWebsiteLogos/spotify.png",
+        "label": "Listen to F1: The Movie on Spotify"
+      },
+      {
+        "provider": "Apple Music",
+        "url": "https://music.apple.com/us/album/f1-the-movie-original-score-by-hans-zimmer/1824045070",
+        "icon": "pics/MusicWebsiteLogos/itunes.png",
+        "label": "Listen to F1: The Movie Score (Hans Zimmer) on Apple Music"
+      },
+      {
+        "provider": "JioSaavn",
+        "url": "https://www.jiosaavn.com/album/f1-the-album-cinematic-edition/ztBuiK71-e8_",
+        "icon": "pics/MusicWebsiteLogos/saavn.png",
+        "label": "Listen to F1: The Album on JioSaavn"
+      }
+    ],
+    "officialWebsite": null,
+    "socials": [],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=69ffwl-8pCU&pp=ygUQZjEgKGZpbG0pIHRlYXNlcg%3D%3D",
+        "youtubeId": "69ffwl-8pCU",
+        "title": "F1: The Movie — Official Trailer"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=8yh9BPUBbbQ&pp=ygUQZjEgKGZpbG0pIHRlYXNlctIHCQniCAGHKiGM7w%3D%3D",
+        "youtubeId": "8yh9BPUBbbQ",
+        "title": "F1: The Movie — Main Trailer"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=DrE9umGiPZQ&pp=ygUQZjEgKGZpbG0pIHRlYXNlcg%3D%3D",
+        "youtubeId": "DrE9umGiPZQ",
+        "title": "F1: The Movie — Official Teaser"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=WWEs82u37Mw&list=RDWWEs82u37Mw&start_radio=1",
+        "youtubeId": "WWEs82u37Mw",
+        "title": "Don Toliver — Lose My Mind (feat. Doja Cat) [From F1 The Movie]"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=Cf1hKtrA9lg&list=RDCf1hKtrA9lg&start_radio=1",
+        "youtubeId": "Cf1hKtrA9lg",
+        "title": "Ed Sheeran — Drive [From F1 The Movie]"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=dpvQqmX6SUI&list=RDdpvQqmX6SUI&start_radio=1",
+        "youtubeId": "dpvQqmX6SUI",
+        "title": "Tate McRae — Just Keep Watching [From F1 The Movie]"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=ia2Ph61bYzc&list=RDia2Ph61bYzc&start_radio=1",
+        "youtubeId": "ia2Ph61bYzc",
+        "title": "ROSÉ — Messy [From F1 The Movie]"
+      }
+    ],
+    "boxOffice": {
+      "worldwideGross": "$634.1 million",
+      "budget": "$200–300 million",
+      "verdict": "Commercial Success / Blockbuster (Highest-Grossing Auto Racing Film & Brad Pitt Film of All Time)",
+      "lastUpdated": "December 18, 2026",
+      "source": "Wikipedia / Box Office Mojo / The Numbers"
+    },
+    "awards": [
+      {
+        "organization": "Academy Awards (Oscars)",
+        "year": "2026",
+        "wins": [
+          {
+            "category": "Best Sound",
+            "recipient": "Gareth John, Al Nelson, Gwendolyn Yates Whittle, Gary Rizzo & Juan Peralta"
+          }
+        ],
+        "nominations": [
+          {
+            "category": "Best Picture",
+            "recipient": "Chad Oman, Brad Pitt, Dede Gardner, Jeremy Kleiner, Joseph Kosinski & Jerry Bruckheimer"
+          },
+          {
+            "category": "Best Film Editing",
+            "recipient": "Stephen Mirrione"
+          },
+          {
+            "category": "Best Visual Effects",
+            "recipient": "Ryan Tudhope, Nicolas Chevallier, Robert Harrington & Keith Dawson"
+          }
+        ]
+      },
+      {
+        "organization": "British Academy Film Awards (BAFTA)",
+        "year": "2026",
+        "wins": [
+          {
+            "category": "Best Sound",
+            "recipient": "Gareth John, Al Nelson, Gwendolyn Yates Whittle, Gary A. Rizzo & Juan Peralta"
+          }
+        ],
+        "nominations": [
+          {
+            "category": "Best Editing",
+            "recipient": "Stephen Mirrione"
+          },
+          {
+            "category": "Best Special Visual Effects",
+            "recipient": "Ryan Tudhope, Keith Alfred Dawson, Nicolas Chevallier & Robert Harrington"
+          }
+        ]
+      },
+      {
+        "organization": "Critics' Choice Movie Awards",
+        "year": "2026",
+        "wins": [
+          {
+            "category": "Best Editing",
+            "recipient": "Stephen Mirrione"
+          },
+          {
+            "category": "Best Sound",
+            "recipient": "Al Nelson, Gwendolyn Yates Whittle, Gary Rizzo, Juan Peralta & Gareth John"
+          }
+        ],
+        "nominations": [
+          {
+            "category": "Best Cinematography",
+            "recipient": "Claudio Miranda"
+          },
+          {
+            "category": "Best Visual Effects",
+            "recipient": "Ryan Tudhope, Robert Harrington, Nicolas Chevallier & Keith Dawson"
+          },
+          {
+            "category": "Best Stunt Design",
+            "recipient": "Gary Powell, Luciano Bacheta & Craig Dolby"
+          },
+          {
+            "category": "Best Song",
+            "recipient": "Ed Sheeran (\"Drive\")"
+          },
+          {
+            "category": "Best Score",
+            "recipient": "Hans Zimmer"
+          }
+        ]
+      },
+      {
+        "organization": "Grammy Awards",
+        "year": "2026",
+        "wins": [
+          {
+            "category": "Best Country Solo Performance",
+            "recipient": "Chris Stapleton (\"Bad As I Used To Be\")"
+          }
+        ],
+        "nominations": [
+          {
+            "category": "Best Compilation Soundtrack for Visual Media",
+            "recipient": "F1 the Album"
+          },
+          {
+            "category": "Best Dance Pop Recording",
+            "recipient": "Tate McRae (\"Just Keep Watching\")"
+          }
+        ]
+      },
+      {
+        "organization": "Golden Globe Awards",
+        "year": "2026",
+        "wins": [],
+        "nominations": [
+          {
+            "category": "Cinematic and Box Office Achievement",
+            "recipient": "F1: The Movie"
+          },
+          {
+            "category": "Best Original Score",
+            "recipient": "Hans Zimmer"
+          }
+        ]
+      },
+      {
+        "organization": "National Board of Review",
+        "year": "2025",
+        "wins": [
+          {
+            "category": "Top 10 Films",
+            "recipient": "F1: The Movie"
+          }
+        ],
+        "nominations": []
+      },
+      {
+        "organization": "IFTA Film & Drama Awards",
+        "year": "2026",
+        "wins": [
+          {
+            "category": "Best Supporting Actress",
+            "recipient": "Kerry Condon"
+          }
+        ],
+        "nominations": []
+      },
+      {
+        "organization": "African-American Film Critics Association",
+        "year": "2026",
+        "wins": [
+          {
+            "category": "Best Supporting Actor",
+            "recipient": "Damson Idris"
+          }
+        ],
+        "nominations": []
+      },
+      {
+        "organization": "Visual Effects Society Awards",
+        "year": "2026",
+        "wins": [
+          {
+            "category": "Outstanding Compositing & Lighting in a Feature",
+            "recipient": "Hugo Gauvreau, Chris Davies, Raushan Raj & Amaury Rospars"
+          }
+        ],
+        "nominations": []
+      }
+    ],
+    "articles": [
+      {
+        "headline": "F1 movie review: Formula One, turbo-charged Brad Pitt, crazy realism make film stunningly fun",
+        "url": "https://www.hindustantimes.com/entertainment/hollywood/f1-movie-review-formula-one-turbo-charged-brad-pitt-crazy-realism-make-film-stunningly-fun-damson-idris-javier-bardem-101750832052503.html",
+        "author": "Hindustan Times",
+        "date": "June 25, 2025",
+        "section": "Reviews"
+      },
+      {
+        "headline": "F1 movie review: Film leaves you wanting more Formula 1 and more Brad Pitt",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/f1-movie-review-film-leaves-you-wanting-more-formula-1-and-more-brad-pitt-10092301/",
+        "author": "The Indian Express",
+        "date": "June 27, 2025",
+        "section": "Reviews"
+      },
+      {
+        "headline": "F1 review: Brad Pitt and Javier Bardem race through a glossy Formula One spectacle",
+        "url": "https://www.independent.co.uk/arts-entertainment/films/reviews/f1-movie-review-brad-pitt-javier-bardem-b2772899.html",
+        "author": "The Independent",
+        "date": "June 25, 2025",
+        "section": "Reviews"
+      },
+      {
+        "headline": "F1: The Movie — Brad Pitt Film Review (2025)",
+        "url": "https://www.rogerebert.com/reviews/f1-the-movie-brad-pitt-film-review-2025",
+        "author": "Roger Ebert",
+        "date": "June 26, 2025",
+        "section": "Reviews"
+      },
+      {
+        "headline": "F1: The Movie review – Brad Pitt steers Joseph Kosinski’s Formula One blockbuster to victory",
+        "url": "https://www.theguardian.com/film/2025/jun/17/f1-the-movie-review-brad-pitt",
+        "author": "The Guardian",
+        "date": "June 17, 2025",
+        "section": "Reviews"
+      },
+      {
+        "headline": "F1: The Movie Review — IGN",
+        "url": "https://www.ign.com/movies/f1",
+        "author": "IGN",
+        "date": "June 2025",
+        "section": "Reviews"
+      }
+    ],
+    "similar": [
+      {
+        "title": "Top Gun: Maverick",
+        "link": "TopGunMaverick.html",
+        "poster": "pics/Films/TopGunMaverick/1.jpg"
+      },
+      {
+        "title": "Heart of the Beast",
+        "link": "HeartoftheBeast.html",
+        "poster": "pics/Films/HeartoftheBeast/1.jpeg"
+      }
+    ],
+    "filePath": "E:/OakShow/F1TheMovie.html"
+  },
+  {
     "id": "Awarapan2",
     "slug": "Awarapan2",
     "type": "movie",
@@ -14826,6 +15670,11 @@
       }
     ],
     "similar": [
+      {
+        "title": "F1: The Movie",
+        "link": "F1TheMovie.html",
+        "poster": "pics/Films/F1TheMovie/1.jpg"
+      },
       {
         "title": "Mission: Impossible – Fallout",
         "link": "MissionImpossible6.html",
