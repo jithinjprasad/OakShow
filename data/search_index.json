@@ -1,5 +1,19 @@
 [
   {
+    "id": "EbenezerAChristmasCarol",
+    "title": "Ebenezer: A Christmas Carol",
+    "type": "movie",
+    "category": "Hollywood",
+    "language": "English",
+    "year": "2026",
+    "status": "released",
+    "genre": "Fantasy, Horror, Drama, Holiday",
+    "director": "Ti West",
+    "poster": "pics/Films/EbenezerAChristmasCarol/1.jpg",
+    "filename": "EbenezerAChristmasCarol.html",
+    "keywords": "Ebenezer A Christmas Carol Scrooge Johnny Depp Rupert Grint Ian McKellen Daisy Ridley Sam Claflin Andrea Riseborough Tramell Tillman Ti West Charles Dickens Paramount Prime Video gothic holiday fantasy horror 2026"
+  },
+  {
     "id": "RayGunn",
     "title": "Ray Gunn",
     "type": "movie",
@@ -130,11 +144,12 @@
     "filename": "AvengersDoomsday.html",
     "fileName": "AvengersDoomsday.html",
     "releaseDate": "December 18, 2026",
-    "status": "upcoming",
+    "status": "released",
     "director": "Anthony Russo, Joe Russo",
     "url": "AvengersDoomsday.html",
     "keywords": "Avengers: Doomsday, AvengersDoomsday, avengers-doomsday, Avengers5, Doomsday, Anthony Russo, Joe Russo, English, Superhero, Action, Sci-Fi, Adventure, 2026, Robert Downey Jr., Chris Evans, Chris Hemsworth, Anthony Mackie, Pedro Pascal, Vanessa Kirby, Joseph Quinn, Ebon Moss-Bachrach, Florence Pugh, Sebastian Stan, Paul Rudd, Tom Hiddleston",
-    "ratings": []
+    "ratings": [],
+    "score": 6
   },
   {
     "id": "DunePartThree",
@@ -149,7 +164,7 @@
     "filename": "DunePartThree.html",
     "fileName": "DunePartThree.html",
     "releaseDate": "December 18, 2026",
-    "status": "upcoming",
+    "status": "released",
     "director": "Denis Villeneuve",
     "url": "DunePartThree.html",
     "keywords": "Dune: Part Three, DunePartThree, dune-part-three, Dune3, DuneMessiah, DunePart3, Denis Villeneuve, English, Sci-Fi, Drama, Adventure, Epic, 2026, Timothée Chalamet, Zendaya, Florence Pugh, Rebecca Ferguson, Anya Taylor-Joy, Robert Pattinson, Jason Momoa, Javier Bardem, Charlotte Rampling, Isaach de Bankolé",

@@ -1,5 +1,307 @@
 [
   {
+    "id": "EbenezerAChristmasCarol",
+    "slug": "EbenezerAChristmasCarol",
+    "type": "movie",
+    "category": "Hollywood",
+    "filename": "EbenezerAChristmasCarol.html",
+    "fileName": "EbenezerAChristmasCarol.html",
+    "aliases": [
+      "Ebenezer",
+      "Ebenezer2026",
+      "EbenezerAChristmasCarol.html"
+    ],
+    "title": "Ebenezer: A Christmas Carol",
+    "metaTitle": "Ebenezer: A Christmas Carol (2026) All Ratings, Reviews, Songs, Videos, Watch Online, Awards and Box Office — OakShow",
+    "description": "Ebenezer: A Christmas Carol is a 2026 gothic holiday fantasy drama directed by Ti West from a screenplay by Nathaniel Halpern, starring Johnny Depp as Ebenezer Scrooge alongside Rupert Grint, Andrea Riseborough, Sam Claflin, Daisy Ridley, Tramell Tillman, and Ian McKellen.",
+    "plot": "In Victorian London, miserly and embittered moneylender Ebenezer Scrooge (Johnny Depp) scorns Christmas cheer and mistreats his loyal clerk Bob Cratchit (Rupert Grint) and nephew Fred (Sam Claflin). On Christmas Eve, Scrooge is visited by the chained apparition of his late partner Jacob Marley (Ian McKellen) and three haunting spirits — the Ghosts of Christmas Past, Present, and Yet to Come — forcing him to confront the dark choices of his past and the grim fate awaiting him unless he changes his heart.",
+    "language": "English",
+    "releaseDate": "November 13, 2026",
+    "year": "2026",
+    "status": "released",
+    "genre": "Fantasy, Horror, Drama, Holiday",
+    "duration": "1hr 56min",
+    "director": "Ti West",
+    "basedOn": "A Christmas Carol by Charles Dickens",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ebenezer_(2026_film)",
+    "imdb": "https://www.imdb.com/title/tt38773219/",
+    "poster": "pics/Films/EbenezerAChristmasCarol/1.jpg",
+    "banner": "pics/Films/EbenezerAChristmasCarol/2.jpg",
+    "gallery": [
+      {
+        "src": "pics/Films/EbenezerAChristmasCarol/1.jpg",
+        "alt": "Ebenezer: A Christmas Carol (2026) Official Poster"
+      },
+      {
+        "src": "pics/Films/EbenezerAChristmasCarol/2.jpg",
+        "alt": "Ebenezer: A Christmas Carol (2026) Wide Banner Poster"
+      }
+    ],
+    "ratings": [
+      {
+        "source": "IMDb",
+        "score": "7.2/10",
+        "url": "https://www.imdb.com/title/tt38773219/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Rotten Tomatoes",
+        "score": "55%",
+        "url": "https://www.rottentomatoes.com/m/ebenezer_2026",
+        "icon": "pics/RatingSiteLogos/rotten-tomatoes-rotten.png"
+      },
+      {
+        "source": "Metacritic",
+        "score": "46/100",
+        "url": "https://www.metacritic.com/movie/ebenezer/",
+        "icon": "pics/RatingSiteLogos/metacritic.png"
+      },
+      {
+        "source": "IGN",
+        "score": "6/10",
+        "url": "https://www.ign.com/articles/ebenezer-review",
+        "icon": "pics/RatingSiteLogos/ign.png"
+      },
+      {
+        "source": "Roger Ebert",
+        "score": "2.5/4",
+        "url": "https://www.rogerebert.com/reviews/ebenezer-scrooge-johnny-depp-film-review-2026",
+        "icon": "pics/RatingSiteLogos/rogerebert.ico"
+      },
+      {
+        "source": "Common Sense Media",
+        "score": "3/5",
+        "url": "https://www.commonsensemedia.org/movie-reviews/ebenezer",
+        "icon": "pics/RatingSiteLogos/common-sense-media.png"
+      },
+      {
+        "source": "The Guardian",
+        "score": "3/5",
+        "url": "https://www.theguardian.com/film/2026/nov/12/ebenezer-review-johnny-depp-scrooge-dickens",
+        "icon": "pics/RatingSiteLogos/the-guardian.png"
+      },
+      {
+        "source": "India Today",
+        "score": "3/5",
+        "url": "https://www.indiatoday.in/movies/reviews/story/ebenezer-review-johnny-depps-film-is-reasonably-engaging-christmas-film-3042912-2026-11-20",
+        "icon": "pics/RatingSiteLogos/india-today.ico"
+      },
+      {
+        "source": "Times of India",
+        "score": "3/5",
+        "url": "https://timesofindia.indiatimes.com/entertainment/english/ebenezer-a-christmas-carol/movie-review/136013119.cms",
+        "icon": "pics/RatingSiteLogos/times-of-india.ico"
+      }
+    ],
+    "cast": [
+      {
+        "actor": "Johnny Depp",
+        "role": "Ebenezer Scrooge",
+        "description": ""
+      },
+      {
+        "actor": "Rupert Grint",
+        "role": "Bob Cratchit",
+        "description": ""
+      },
+      {
+        "actor": "Andrea Riseborough",
+        "role": "Ghost of Christmas Past",
+        "description": ""
+      },
+      {
+        "actor": "Tramell Tillman",
+        "role": "Ghost of Christmas Present",
+        "description": ""
+      },
+      {
+        "actor": "Sam Claflin",
+        "role": "Fred",
+        "description": ""
+      },
+      {
+        "actor": "Daisy Ridley",
+        "role": "Clara",
+        "description": ""
+      },
+      {
+        "actor": "Ian McKellen",
+        "role": "Jacob Marley",
+        "description": ""
+      },
+      {
+        "actor": "Ellie Bamber",
+        "role": "Belle",
+        "description": ""
+      },
+      {
+        "actor": "Charlie Murphy",
+        "role": "Emily Cratchit",
+        "description": ""
+      },
+      {
+        "actor": "Freddie Lee-Grey",
+        "role": "Tiny Tim",
+        "description": ""
+      },
+      {
+        "actor": "Robert Strange",
+        "role": "Ghost of Christmas Yet to Come",
+        "description": ""
+      },
+      {
+        "actor": "Arthur Conti",
+        "role": "Young Ebenezer",
+        "description": ""
+      }
+    ],
+    "bookings": [
+      {
+        "provider": "BookMyShow",
+        "url": "https://in.bookmyshow.com/movies/ebenezer-a-christmas-carol/ET00506939",
+        "icon": "pics/BookngWebSiteLogos/book-my-show.png",
+        "label": "Book on BookMyShow",
+        "rank": 1
+      },
+      {
+        "provider": "District",
+        "url": "https://www.district.in/movies/ebenezer-movie-tickets-in-greater-noida-MV213946?srsltid=AY6E962Fl0F1RwV6Shp_oKGvSyoPcHWK2Coi7_wZ5Zxn60o1XWpci48W",
+        "icon": "pics/BookngWebSiteLogos/district.png",
+        "label": "Book on District",
+        "rank": 2
+      },
+      {
+        "provider": "Fandango",
+        "url": "https://www.fandango.com/ebenezer-2026-246467/movie-overview",
+        "icon": "pics/BookngWebSiteLogos/fandango.png",
+        "label": "Book on Fandango",
+        "rank": 3
+      },
+      {
+        "provider": "Cineworld",
+        "url": "https://www.cineworld.co.uk/films/1000034007-ebenezer/",
+        "icon": "pics/BookngWebSiteLogos/cineworld.png",
+        "label": "Book on Cineworld",
+        "rank": 4
+      }
+    ],
+    "watchOnline": [
+      {
+        "provider": "Amazon Prime Video",
+        "platform": "Amazon Prime Video",
+        "url": "https://www.primevideo.com/detail/0SGF79UHXN2UJM6LRSSDRHKI9H",
+        "icon": "pics/WatchOnline/amazon-prime.png",
+        "lang": "English",
+        "label": "Watch Ebenezer: A Christmas Carol on Prime Video"
+      }
+    ],
+    "music": [
+      {
+        "provider": "Spotify",
+        "url": "https://open.spotify.com/album/3AJVBgueVmdPrLi3OpTdvz",
+        "icon": "pics/MusicWebsiteLogos/spotify.png",
+        "label": "Listen to Ebenezer Soundtrack on Spotify"
+      },
+      {
+        "provider": "Apple Music",
+        "url": "https://music.apple.com/us/album/ebenezer-music-from-the-motion-picture/6827652908",
+        "icon": "pics/MusicWebsiteLogos/itunes.png",
+        "label": "Listen to Ebenezer Music from the Motion Picture on Apple Music"
+      }
+    ],
+    "officialWebsite": null,
+    "socials": [],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=A7lyvgnDuDE",
+        "youtubeId": "A7lyvgnDuDE",
+        "title": "Ebenezer: A Christmas Carol — Official Trailer"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=l_Ozo1xUgbU",
+        "youtubeId": "l_Ozo1xUgbU",
+        "title": "Ebenezer: A Christmas Carol — Official Trailer 2"
+      }
+    ],
+    "boxOffice": {
+      "worldwideGross": "$142.4 million",
+      "domesticGross": "$61.7 million",
+      "overseasGross": "$80.7 million",
+      "budget": "$38 million",
+      "verdict": "Commercial Success",
+      "lastUpdated": "December 19, 2026",
+      "source": "Wikipedia / The Numbers"
+    },
+    "awards": [],
+    "articles": [
+      {
+        "headline": "Ebenezer Review — IGN",
+        "url": "https://www.ign.com/articles/ebenezer-review",
+        "author": "IGN",
+        "date": "November 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Ebenezer review: Johnny Depp's film is a reasonably engaging Christmas film",
+        "url": "https://www.indiatoday.in/movies/reviews/story/ebenezer-review-johnny-depps-film-is-reasonably-engaging-christmas-film-3042912-2026-11-20",
+        "author": "India Today",
+        "date": "November 20, 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Ebenezer — Johnny Depp Scrooge Film Review (2026)",
+        "url": "https://www.rogerebert.com/reviews/ebenezer-scrooge-johnny-depp-film-review-2026",
+        "author": "Roger Ebert",
+        "date": "November 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Ebenezer Review: Johnny Depp Takes On Scrooge in Ti West’s Gothic Dickens Retelling",
+        "url": "https://variety.com/2026/film/reviews/ebenezer-review-johnny-depp-1236945154/",
+        "author": "Variety",
+        "date": "November 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Ebenezer review – Johnny Depp plays Scrooge in Ti West’s gothic take on Dickens",
+        "url": "https://www.theguardian.com/film/2026/nov/12/ebenezer-review-johnny-depp-scrooge-dickens",
+        "author": "The Guardian",
+        "date": "November 12, 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Ebenezer gives Johnny Depp his first $100 million hit in 8 years despite 500-theatre cut",
+        "url": "https://www.indiatoday.in/movies/hollywood/story/ebenezer-gives-johnny-depp-1st-100-million-in-8-years-despite-500-theatre-cut-3050014-2026-11-30",
+        "author": "India Today",
+        "date": "November 30, 2026",
+        "section": "News"
+      }
+    ],
+    "similar": [
+      {
+        "title": "The Man with the Bag",
+        "link": "TheManwiththeBag.html",
+        "poster": "pics/Films/TheManwiththeBag/1.jpg"
+      },
+      {
+        "title": "Last Christmas (2019 film)",
+        "link": "LastChristmas.html",
+        "poster": "pics/Films/LastChristmas/2.jpg"
+      },
+      {
+        "title": "Fantastic Beasts: The Crimes of Grindelwald",
+        "link": "FantasticBeastsTheCrimesofGrindelwald.html",
+        "poster": "pics/Films/FantasticBeastsTheCrimesofGrindelwald/2.jpg"
+      },
+      {
+        "title": "Alice Through the Looking Glass",
+        "link": "AliceThroughtheLookingGlass.html",
+        "poster": "pics/Films/Alice Through the Looking Glass/4.jpg"
+      }
+    ],
+    "filePath": "E:/OakShow/EbenezerAChristmasCarol.html"
+  },
+  {
     "id": "RayGunn",
     "slug": "RayGunn",
     "type": "movie",
@@ -1697,6 +1999,11 @@
     "socials": [],
     "videos": [
       {
+        "url": "https://www.youtube.com/watch?v=OE0tIlx6smE",
+        "youtubeId": "OE0tIlx6smE",
+        "title": "Athimanoharam — Official Trailer"
+      },
+      {
         "url": "https://www.youtube.com/watch?v=EDn8Xlyp-0A",
         "youtubeId": "EDn8Xlyp-0A",
         "title": "Athimanoharam — Official Teaser"
@@ -1730,6 +2037,20 @@
         "headline": "Why Tharun Moorthy turned down Manjummel Boys: Athimanoharam director opens up",
         "url": "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/why-tharun-moorthy-turned-down-manjummel-boys-athimanoharam-director-feared-comparisons-with-bharathans-malootty/articleshow/136494164.cms",
         "author": "Times of India",
+        "date": "December 2026",
+        "section": "News"
+      },
+      {
+        "headline": "Athimanoharam Trailer Review: Mohanlal returns with Tharun Moorthy promising a massy Christmas treat",
+        "url": "https://www.koimoi.com/reviews/trailer-reviews/athimanoharam-trailer-review-mohanlal-returns-with-tharun-moorthy-promising-a-massy-christmas-treat/",
+        "author": "Koimoi",
+        "date": "December 2026",
+        "section": "News"
+      },
+      {
+        "headline": "Athimanoharam (2026) First Day Advance Booking Report",
+        "url": "https://www.sacnilk.com/quicknews/Athimanoharam_2026_First_Day_Advance_Booking_Report",
+        "author": "Sacnilk",
         "date": "December 2026",
         "section": "News"
       }
@@ -2080,7 +2401,7 @@
     "language": "English",
     "releaseDate": "December 18, 2026",
     "year": "2026",
-    "status": "upcoming",
+    "status": "released",
     "genre": "Superhero, Action, Sci-Fi, Adventure",
     "certificate": "PG-13",
     "director": "Anthony Russo, Joe Russo",
@@ -2102,7 +2423,86 @@
       }
     ],
     "awards": [],
-    "ratings": [],
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "6/10",
+        "url": "https://oakshow.in/AvengersDoomsday.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-safe.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "6.9/10",
+        "url": "https://www.imdb.com/title/tt21357150/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Rotten Tomatoes",
+        "score": "40%",
+        "url": "https://www.rottentomatoes.com/m/avengers_doomsday",
+        "icon": "pics/RatingSiteLogos/rotten-tomatoes-rotten.png"
+      },
+      {
+        "source": "Metacritic",
+        "score": "38/100",
+        "url": "https://www.metacritic.com/movie/avengers-doomsday/",
+        "icon": "pics/RatingSiteLogos/metacritic.png"
+      },
+      {
+        "source": "Times of India",
+        "score": "3.5/5",
+        "url": "https://timesofindia.indiatimes.com/entertainment/english/movie-reviews/avengers-doomsday/movie-review/136809933.cms",
+        "icon": "pics/RatingSiteLogos/times-of-india.ico"
+      },
+      {
+        "source": "IGN",
+        "score": "6/10",
+        "url": "https://www.ign.com/movies/avengers-doomsday/reviews",
+        "icon": "pics/RatingSiteLogos/ign.png"
+      },
+      {
+        "source": "Common Sense Media",
+        "score": "3/5",
+        "url": "https://www.commonsensemedia.org/movie-reviews/avengers-doomsday",
+        "icon": "pics/RatingSiteLogos/common-sense-media.png"
+      },
+      {
+        "source": "India Today",
+        "score": "3/5",
+        "url": "https://www.indiatoday.in/movies/reviews/story/avengers-doomsday-review-marvel-crossover-feels-emotionally-hollow-3062962-2026-12-17",
+        "icon": "pics/RatingSiteLogos/india-today.ico"
+      },
+      {
+        "source": "NDTV",
+        "score": "2.5/5",
+        "url": "https://www.ndtv.com/entertainment/avengers-doomsday-review-too-many-superheroes-too-little-of-endgames-emotional-magic-2-5-stars-12476191",
+        "icon": "pics/RatingSiteLogos/ndtv.ico"
+      },
+      {
+        "source": "The Indian Express",
+        "score": "2.5/5",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/avengers-doomsday-review-robert-downey-jr-return-cannot-save-marvel-from-itself-11009812/",
+        "icon": "pics/RatingSiteLogos/indian-express.png"
+      },
+      {
+        "source": "The Guardian",
+        "score": "2/5",
+        "url": "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom",
+        "icon": "pics/RatingSiteLogos/the-guardian.png"
+      },
+      {
+        "source": "Roger Ebert",
+        "score": "1.5/4",
+        "url": "https://www.rogerebert.com/reviews/avengers-doomsday-movie-review-2026",
+        "icon": "pics/RatingSiteLogos/rogerebert.ico"
+      },
+      {
+        "source": "The Independent",
+        "score": "1/5",
+        "url": "https://www.independent.co.uk/arts-entertainment/films/reviews/avengers-doomsday-review-robert-downey-jr-chris-evans-b3105007.html",
+        "icon": "pics/RatingSiteLogos/independent.ico"
+      }
+    ],
     "cast": [
       {
         "actor": "Robert Downey Jr.",
@@ -2296,6 +2696,62 @@
     ],
     "articles": [
       {
+        "headline": "Avengers: Doomsday review – Robert Downey Jr. and Chris Evans return in a bloated superhero spectacle",
+        "url": "https://www.independent.co.uk/arts-entertainment/films/reviews/avengers-doomsday-review-robert-downey-jr-chris-evans-b3105007.html",
+        "author": "The Independent",
+        "date": "December 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Avengers: Doomsday Review — IGN",
+        "url": "https://www.ign.com/movies/avengers-doomsday/reviews",
+        "author": "IGN",
+        "date": "December 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Avengers: Doomsday review: Robert Downey Jr.'s return cannot save Marvel from itself",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/avengers-doomsday-review-robert-downey-jr-return-cannot-save-marvel-from-itself-11009812/",
+        "author": "The Indian Express",
+        "date": "December 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Avengers: Doomsday review: Marvel crossover feels emotionally hollow",
+        "url": "https://www.indiatoday.in/movies/reviews/story/avengers-doomsday-review-marvel-crossover-feels-emotionally-hollow-3062962-2026-12-17",
+        "author": "India Today",
+        "date": "December 17, 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Avengers: Doomsday review: Too many superheroes, too little of Endgame's emotional magic",
+        "url": "https://www.ndtv.com/entertainment/avengers-doomsday-review-too-many-superheroes-too-little-of-endgames-emotional-magic-2-5-stars-12476191",
+        "author": "NDTV",
+        "date": "December 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Avengers: Doomsday Movie Review (2026)",
+        "url": "https://www.rogerebert.com/reviews/avengers-doomsday-movie-review-2026",
+        "author": "Roger Ebert",
+        "date": "December 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Avengers: Doomsday review: Fan service and nostalgia can only take a film so far",
+        "url": "https://www.telegraphindia.com/entertainment/fan-service-and-nostalgia-can-only-take-a-film-so-far/cid/2194825",
+        "author": "The Telegraph India",
+        "date": "December 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Avengers: Doomsday review – Marvel’s mega-crossover pits X-Men and Fantastic Four against Doctor Doom",
+        "url": "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom",
+        "author": "The Guardian",
+        "date": "December 15, 2026",
+        "section": "Reviews"
+      },
+      {
         "headline": "Ian McKellen & Channing Tatum Talk Returning for 'Avengers: Doomsday'",
         "url": "https://variety.com/2026/film/news/ian-mckellen-channing-tatum-avengers-doomsday-1236972435/",
         "author": "Variety",
@@ -2386,7 +2842,18 @@
     ],
     "wikipedia": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
     "imdb": "https://www.imdb.com/title/tt21357150/",
-    "filePath": "E:/OakShow/AvengersDoomsday.html"
+    "filePath": "E:/OakShow/AvengersDoomsday.html",
+    "score": 6,
+    "duration": "2hr 30min",
+    "boxOffice": {
+      "worldwideGross": "$533 million",
+      "domesticGross": "$180 million",
+      "overseasGross": "$353 million",
+      "budget": "$400–500 million",
+      "verdict": "In Theatres / Global Opening Run",
+      "lastUpdated": "December 19, 2026",
+      "source": "Wikipedia / The Numbers"
+    }
   },
   {
     "id": "DunePartThree",
@@ -2409,7 +2876,7 @@
     "language": "English",
     "releaseDate": "December 18, 2026",
     "year": "2026",
-    "status": "upcoming",
+    "status": "released",
     "genre": "Sci-Fi, Drama, Adventure, Epic",
     "duration": "2hr 30min",
     "certificate": "PG-13",
@@ -2435,8 +2902,14 @@
     "awards": [],
     "ratings": [
       {
+        "source": "IMDb",
+        "score": "7.9/10",
+        "url": "https://www.imdb.com/title/tt31378509/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
         "source": "Rotten Tomatoes",
-        "score": "78%",
+        "score": "77%",
         "url": "https://www.rottentomatoes.com/m/dune_part_three",
         "icon": "pics/RatingSiteLogos/rotten-tomatoes-fresh.png"
       },
@@ -2453,10 +2926,10 @@
         "icon": "pics/RatingSiteLogos/common-sense-media.png"
       },
       {
-        "source": "RogerEbert.com",
-        "score": "3.5/4",
-        "url": "https://www.rogerebert.com/reviews/dune-part-3-timothee-chalamet-zendaya-robert-pattinson-film-review-2026",
-        "icon": "pics/RatingSiteLogos/rogerebert.ico"
+        "source": "The Indian Express",
+        "score": "4/5",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/dune-part-three-movie-review-denis-villeneuve-film-timothee-chalamet-zendaya-treat-in-sight-sound-11009313/",
+        "icon": "pics/RatingSiteLogos/indian-express.png"
       },
       {
         "source": "The Guardian",
@@ -2465,10 +2938,34 @@
         "icon": "pics/RatingSiteLogos/the-guardian.png"
       },
       {
+        "source": "Roger Ebert",
+        "score": "3.5/4",
+        "url": "https://www.rogerebert.com/reviews/dune-part-3-timothee-chalamet-zendaya-robert-pattinson-film-review-2026",
+        "icon": "pics/RatingSiteLogos/rogerebert.ico"
+      },
+      {
+        "source": "India Today",
+        "score": "3.5/5",
+        "url": "https://www.indiatoday.in/movies/reviews/story/dune-part-three-review-timothee-chalamet-zendaya-denis-villeneuve-finale-3061460-2026-12-15",
+        "icon": "pics/RatingSiteLogos/india-today.ico"
+      },
+      {
+        "source": "Times of India",
+        "score": "3.5/5",
+        "url": "https://timesofindia.indiatimes.com/entertainment/english/movie-reviews/dune-part-three/movie-review/136756341.cms",
+        "icon": "pics/RatingSiteLogos/times-of-india.ico"
+      },
+      {
         "source": "IGN",
         "score": "7/10",
         "url": "https://www.ign.com/articles/dune-part-3-review",
         "icon": "pics/RatingSiteLogos/ign.png"
+      },
+      {
+        "source": "NDTV",
+        "score": "3/5",
+        "url": "https://www.ndtv.com/entertainment/dune-part-three-review-timothee-chalamet-is-perfect-in-denis-villeneuves-visual-spectacle-but-heart-is-missing-3-stars-12481610",
+        "icon": "pics/RatingSiteLogos/ndtv.ico"
       }
     ],
     "cast": [
@@ -2562,6 +3059,12 @@
         "url": "https://music.apple.com/us/album/dune-part-three-original-motion-picture-soundtrack/6836912103",
         "icon": "pics/MusicWebsiteLogos/itunes.png",
         "label": "Listen to Dune: Part Three Soundtrack on Apple Music"
+      },
+      {
+        "provider": "JioSaavn",
+        "url": "https://www.jiosaavn.com/album/dune-part-three/GA0hwg698tU_",
+        "icon": "pics/MusicWebsiteLogos/saavn.png",
+        "label": "Listen to Dune: Part Three on JioSaavn"
       }
     ],
     "watchOnline": [],
@@ -2653,6 +3156,27 @@
         "section": "Critic Reviews"
       },
       {
+        "headline": "Dune: Part Three movie review: Denis Villeneuve film with Timothée Chalamet and Zendaya is a treat in sight and sound",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/dune-part-three-movie-review-denis-villeneuve-film-timothee-chalamet-zendaya-treat-in-sight-sound-11009313/",
+        "author": "The Indian Express",
+        "date": "December 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Dune: Part Three review: Timothée Chalamet, Zendaya anchor Denis Villeneuve's monumental finale",
+        "url": "https://www.indiatoday.in/movies/reviews/story/dune-part-three-review-timothee-chalamet-zendaya-denis-villeneuve-finale-3061460-2026-12-15",
+        "author": "India Today",
+        "date": "December 15, 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Dune: Part Three review: Timothée Chalamet is perfect in Denis Villeneuve's visual spectacle, but heart is missing",
+        "url": "https://www.ndtv.com/entertainment/dune-part-three-review-timothee-chalamet-is-perfect-in-denis-villeneuves-visual-spectacle-but-heart-is-missing-3-stars-12481610",
+        "author": "NDTV",
+        "date": "December 2026",
+        "section": "Reviews"
+      },
+      {
         "headline": "Dune: Part Three Reviews & First Reactions to Denis Villeneuve's Trilogy Finale",
         "url": "https://www.independent.co.uk/arts-entertainment/films/news/dune-part-3-reviews-reactions-denis-villeneuve-b3100833.html",
         "author": "The Independent",
@@ -2701,7 +3225,16 @@
     ],
     "wikipedia": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
     "imdb": "https://www.imdb.com/title/tt31378509/",
-    "filePath": "E:/OakShow/DunePartThree.html"
+    "filePath": "E:/OakShow/DunePartThree.html",
+    "boxOffice": {
+      "worldwideGross": "$92.4 million",
+      "domesticGross": "$40 million",
+      "overseasGross": "$52.4 million",
+      "budget": "$250–270 million",
+      "verdict": "In Theatres / Global Opening Run",
+      "lastUpdated": "December 19, 2026",
+      "source": "Wikipedia / The Numbers"
+    }
   },
   {
     "id": "DunePartTwo",
@@ -4243,6 +4776,11 @@
     ],
     "videos": [
       {
+        "title": "KING — Official Hindi Trailer",
+        "url": "https://www.youtube.com/watch?v=ICA0FzFn1eE&pp=ygUFa2luZyA%3D",
+        "youtubeId": "ICA0FzFn1eE"
+      },
+      {
         "title": "Title Reveal",
         "url": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
         "youtubeId": "Uu2QK9Z9X5E"
@@ -4335,6 +4873,27 @@
         "headline": "Shah Rukh Khan's King Completes Censor Screening With 3 Hours 17 Minutes Runtime; Film Compared To Don And Baazigar",
         "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shah-rukh-khans-king-completes-censor-screening-with-3-hours-17-minutes-runtime-film-compared-to-don-and-baazigar/articleshow/136611190.cms",
         "author": "The Times of India",
+        "date": "December 2026",
+        "section": "News"
+      },
+      {
+        "headline": "Shah Rukh Khan: From Deewana to King — A Legacy of Reigning Over Indian Cinema",
+        "url": "https://dpiff.in/news/shah-rukh-khan-deewana-to-king/",
+        "author": "DPIFF",
+        "date": "December 2026",
+        "section": "News"
+      },
+      {
+        "headline": "King advance booking: Shah Rukh Khan film beats Jawan, sells 2.09 lakh tickets and earns ₹8.34 crore",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-advance-booking-shah-rukh-khan-film-beats-jawan-sells-2-09-lakh-tickets-earns-rs-8-34-cr-11012648/",
+        "author": "The Indian Express",
+        "date": "December 2026",
+        "section": "News"
+      },
+      {
+        "headline": "Shah Rukh Khan's King advance booking gains momentum with 75K national chain tickets on first day of sales",
+        "url": "https://www.sacnilk.com/news/shah-rukh-khans-king-advance-booking-gains-momentum-with-75k-national-chain-tickets-on-first-day-of-sales",
+        "author": "Sacnilk",
         "date": "December 2026",
         "section": "News"
       }
@@ -6444,12 +7003,12 @@
     "budget": "₹125 crore",
     "boxOffice": {
       "budget": "₹125 crore",
-      "worldwideGross": "₹136.02 crore",
+      "worldwideGross": "₹136.12 crore",
       "indiaGross": "₹99.72 crore (₹86.10 crore India Net)",
       "overseasGross": "₹36.30 crore",
       "verdict": "Commercial Success",
-      "lastUpdated": "December 14, 2026",
-      "source": "Wikipedia / Sacnilk / The Times of India"
+      "lastUpdated": "December 19, 2026",
+      "source": "Wikipedia / Zoom TV / Sacnilk"
     },
     "poster": "pics/Films/OMOperationMole/1.jpg",
     "banner": "pics/Films/OMOperationMole/2.jpg",
@@ -6473,9 +7032,15 @@
       },
       {
         "source": "IMDb",
-        "score": "8.8/10",
+        "score": "8.3/10",
         "url": "https://www.imdb.com/title/tt34515768/",
         "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Rotten Tomatoes",
+        "score": "91%",
+        "url": "https://www.rottentomatoes.com/m/om_chapter_1_udhiram_the_blood_wood",
+        "icon": "pics/RatingSiteLogos/rotten-tomatoes-fresh.png"
       },
       {
         "source": "NDTV",
@@ -6639,7 +7204,16 @@
         "label": "Listen to O.M Operation Mole on JioSaavn"
       }
     ],
-    "watchOnline": [],
+    "watchOnline": [
+      {
+        "provider": "Netflix",
+        "platform": "Netflix",
+        "url": "https://www.netflix.com/watch/82134625?source=35",
+        "icon": "pics/WatchOnline/netflix.png",
+        "lang": "Tamil, Telugu, Malayalam, Kannada, Hindi",
+        "label": "Watch O.M: Operation Mole on Netflix"
+      }
+    ],
     "bookings": [
       {
         "provider": "BookMyShow",
@@ -6719,6 +7293,13 @@
         "author": "The Times of India",
         "date": "November 20, 2026",
         "section": "Critic Reviews"
+      },
+      {
+        "headline": "New OTT Releases Today (December 18, 2026): O.M: Operation Mole, Udta Teer & More on Netflix, JioHotstar and ZEE5",
+        "url": "https://www.moneycontrol.com/entertainment/new-ott-releases-today-december-18-2026-aakasamlo-oka-tara-om-udta-teer-and-more-movies-and-web-series-to-watch-on-netflix-jiohotstar-and-zee-5-article-14106929.html",
+        "author": "Moneycontrol",
+        "date": "December 18, 2026",
+        "section": "News"
       }
     ],
     "similar": [
@@ -7411,14 +7992,14 @@
     "musicDirector": "Hans Zimmer, A. R. Rahman",
     "budget": "₹2,000 crore (~$210–240 million)",
     "boxOffice": {
-      "budget": "₹2,000 crore (~$210–240 million)",
-      "worldwideGross": "₹1,944.10 crore (~$230 million)",
-      "indiaGross": "₹1,305.60 crore (₹1,093.65 crore India Net)",
-      "overseasGross": "₹638.50 crore",
-      "openingWeekend": "₹230+ crore",
+      "budget": "₹2,000–2,191 crore",
+      "worldwideGross": "₹1,863–1,933 crore (~$209.3 million)",
+      "indiaGross": "₹1,246.49 crore",
+      "overseasGross": "₹614.25 crore",
+      "openingWeekend": "₹500+ crore",
       "verdict": "Commercial Success / Blockbuster",
-      "lastUpdated": "December 14, 2026",
-      "source": "Wikipedia / Sacnilk / NDTV Profit / Bollywood Hungama"
+      "lastUpdated": "December 19, 2026",
+      "source": "Wikipedia / Box Office Mojo / Bollywood Hungama"
     },
     "poster": "pics/Films/RamayanaPart1/1.jpg",
     "banner": "pics/Films/RamayanaPart1/2.jpg",
@@ -7446,7 +8027,7 @@
       },
       {
         "source": "IMDb",
-        "score": "8.2/10",
+        "score": "8.1/10",
         "url": "https://www.imdb.com/title/tt27988879/",
         "icon": "pics/RatingSiteLogos/imdb.png"
       },
@@ -7682,7 +8263,16 @@
         "label": "Stream on JioSaavn"
       }
     ],
-    "watchOnline": [],
+    "watchOnline": [
+      {
+        "provider": "JioHotstar",
+        "platform": "JioHotstar",
+        "url": "https://www.hotstar.com/in/movies/ramayana/1271730918?utm_source=gwa",
+        "icon": "pics/WatchOnline/JioHotstar.png",
+        "lang": "Hindi, Tamil, Telugu, Malayalam, Kannada, English",
+        "label": "Watch Ramayana: Part 1 on JioHotstar"
+      }
+    ],
     "bookings": [
       {
         "provider": "BookMyShow",
@@ -7824,6 +8414,13 @@
         "url": "https://www.indiatoday.in/amp/movies/bollywood/story/ramayana-jai-jai-ram-song-out-arijit-singh-shreya-ghoshal-ar-rahman-2994063-2026-09-14",
         "author": "India Today",
         "date": "September 14, 2026",
+        "section": "News"
+      },
+      {
+        "headline": "Ramayana's Extended Cut on JioHotstar: What Audiences Missed in Theatres",
+        "url": "https://www.sacnilk.com/news/ramayanas-extended-cut-on-jiohotstar-what-audiences-missed-in-theatres",
+        "author": "Sacnilk",
+        "date": "December 2026",
         "section": "News"
       }
     ],
@@ -10019,15 +10616,13 @@
     "cinematography": "Harshvir Oberai",
     "editing": "Prerna Saigal",
     "boxOffice": {
-      "budget": "₹50 Crore (Estimated)",
-      "worldwideGross": "₹33.5 Crore",
-      "domesticGross": "₹28.5 Crore (Net: ₹23.8 Crore)",
-      "overseasGross": "₹5.0 Crore",
-      "openingDay": "₹3.89 Crore",
-      "openingWeekend": "₹24.0 Crore Gross (₹19.8 Crore Net)",
-      "verdict": "Average / Steady Weekday Momentum",
-      "source": "Bollywood Hungama, Sacnilk & Pinkvilla",
-      "lastUpdated": "October 2026"
+      "budget": "₹65 crore (Estimated)",
+      "worldwideGross": "₹72.27 crore",
+      "domesticGross": "₹60.27 crore",
+      "overseasGross": "₹12 crore",
+      "verdict": "Average / Moderate Performer",
+      "source": "Wikipedia / Bollywood Hungama",
+      "lastUpdated": "December 19, 2026"
     },
     "budget": "₹50 Crore",
     "awards": [],
@@ -10052,9 +10647,15 @@
       },
       {
         "source": "IMDb",
-        "score": "6.7/10",
+        "score": "6.6/10",
         "url": "https://www.imdb.com/title/tt31806773/",
         "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Rotten Tomatoes",
+        "score": "50%",
+        "url": "https://www.rottentomatoes.com/m/udta_teer",
+        "icon": "pics/RatingSiteLogos/rotten-tomatoes-rotten.png"
       },
       {
         "source": "Pinkvilla",
@@ -10215,7 +10816,16 @@
         "label": "Listen to Udta Teer Soundtrack on JioSaavn"
       }
     ],
-    "watchOnline": [],
+    "watchOnline": [
+      {
+        "provider": "Netflix",
+        "platform": "Netflix",
+        "url": "https://www.netflix.com/watch/81902060?source=35",
+        "icon": "pics/WatchOnline/netflix.png",
+        "lang": "Hindi",
+        "label": "Watch Udta Teer on Netflix"
+      }
+    ],
     "bookings": [
       {
         "provider": "BookMyShow",
@@ -10285,6 +10895,20 @@
         "author": "The Indian Express",
         "date": "October 23, 2026",
         "section": "Critic Reviews"
+      },
+      {
+        "headline": "Ayushmann Khurrana's Udta Teer to release on Netflix this December",
+        "url": "https://www.telegraphindia.com/entertainment/ayushmann-khurranas-udta-teer-to-release-on-netflix-this-december/cid/2194867",
+        "author": "The Telegraph India",
+        "date": "December 2026",
+        "section": "News"
+      },
+      {
+        "headline": "Udta Teer OTT release: Ayushmann Khurrana and Sara Ali Khan's spy comedy arrives on Netflix after collecting ₹50 crore",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/udta-teer-ott-release-ayushmann-khurrana-and-sara-ali-khans-spy-comedy-arrives-on-netflix-after-collecting-50-crore-101797584581118.html",
+        "author": "Hindustan Times",
+        "date": "December 18, 2026",
+        "section": "News"
       }
     ],
     "similar": [
