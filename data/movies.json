@@ -16520,15 +16520,11 @@
     "writer": "Sonny Babu Antony, Manu Madhusudhanan",
     "basedOn": "",
     "boxOffice": {
-      "budget": "Estimated ₹5–7 Crore",
-      "worldwideGross": "Currently In Theatres (Day 1 Tracking)",
-      "openingDay": "Estimated ₹0.85–1.20 Crore (Tracking)",
-      "openingWeekend": "Tracking ₹3–4 Crore (Projected)",
-      "indiaGross": "Estimated ₹0.75–1.00 Crore (Day 1)",
-      "overseasGross": "Tracking International Theatrical Rollout",
-      "verdict": "Currently In Theatres",
-      "source": "Kerala Box Office Trackers & Trade Estimates",
-      "lastUpdated": "September 25, 2026 (Opening Day)"
+      "worldwideGross": "₹1.68 crore",
+      "indiaGross": "₹1.68 crore (₹1.49 crore India Net)",
+      "verdict": "Theatrical Run Completed / Streaming on Netflix",
+      "source": "Sacnilk",
+      "lastUpdated": "December 19, 2026"
     },
     "budget": "Estimated ₹5–7 Crore",
     "poster": "pics/Films/Dhoomakethu/1.jpeg",
@@ -16559,16 +16555,16 @@
         "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-safe.png"
       },
       {
+        "source": "IMDb",
+        "score": "6.5/10",
+        "url": "https://www.imdb.com/title/tt38990864/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
         "source": "The Indian Express",
         "score": "2.5/5",
         "url": "https://indianexpress.com/article/entertainment/movie-review/dhoomakethu-movie-review-sajin-gopu-nikhila-vimal-quirky-time-loop-comedy-stuck-own-loop-10893039/",
         "icon": "pics/RatingSiteLogos/indian-express.png"
-      },
-      {
-        "source": "IMDb",
-        "score": "TBD",
-        "url": "https://www.imdb.com/title/tt38990864/",
-        "icon": "pics/RatingSiteLogos/imdb.png"
       }
     ],
     "cast": [
