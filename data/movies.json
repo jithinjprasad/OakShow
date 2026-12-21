@@ -89534,50 +89534,64 @@
     "category": "Indian",
     "score": 8,
     "filename": "2point0.html",
-    "title": "2.0 (film)",
-    "description": "After facing a threat that is beyond the current understanding of science, the Government seeks the help of scientists. Dr. Vaseegaran suggests to assemble Chitti to fight against it.",
-    "plot": "",
-    "language": "Tamil,Hindi",
-    "releaseDate": "Nov 29, 2018",
+    "title": "2.0",
+    "description": "2.0 is a 2018 Indian Tamil-language science-fiction action spectacle directed by S. Shankar and composed by A. R. Rahman, starring Rajinikanth in a triple role alongside Akshay Kumar and Amy Jackson.",
+    "plot": "When mobile phones across Chennai suddenly fly out of people’s hands into the sky and form a colossal avian monster wreaking havoc on telecom magnates and citizens alike, scientist Dr. Vaseegaran (Rajinikanth) and his humanoid assistant Nila (Amy Jackson) uncover a supernatural fifth-force aura belonging to late ornithologist Pakshi Rajan (Akshay Kumar), whose obsession with saving birds from mobile-tower radiation turned vengeful. To stop the unstoppable threat, the government authorizes Vaseegaran to reassemble the dismantled super-robot Chitti — and unleash his upgraded, fearless alter ego, 2.0.",
+    "language": "Tamil, Hindi, Telugu",
+    "releaseDate": "November 29, 2018",
     "year": "2018",
-    "genre": "Sci-Fi",
-    "duration": "2 hrs 29 mins",
+    "genre": "Sci-Fi, Action, Fantasy, Thriller",
+    "duration": "2hr 27min",
     "director": "S. Shankar",
     "basedOn": "",
-    "boxOffice": "₹699.89 crore",
-    "poster": "pics/Films/2.0/2.jpg",
+    "boxOffice": {
+      "budget": "₹400–570 crore",
+      "worldwideGross": "₹699.89–800 crore",
+      "verdict": "Commercial Success / Blockbuster (Highest-Grossing Tamil Film at Release)",
+      "lastUpdated": "December 21, 2026",
+      "source": "Wikipedia / Box Office India / Hindustan Times / India Today"
+    },
+    "poster": "pics/Films/2.0/1.jpg",
     "gallery": [
       {
+        "src": "pics/Films/2.0/1.jpg",
+        "alt": "2.0 (2018) Official Poster"
+      },
+      {
+        "src": "pics/Films/2.0/2.jpg",
+        "alt": "2.0 (2018) Wide Banner Poster"
+      },
+      {
         "src": "pics/Films/2.0/2.0-Movie-Reviews-and-Ratings.jpg",
-        "alt": "2.0 Movie Reviews and Ratings"
+        "alt": "2.0 Movie Still 1"
       },
       {
         "src": "pics/Films/2.0/2.0-film-Reviews-and-Ratings.jpg",
-        "alt": "2.0 2018 film Reviews and Ratings"
+        "alt": "2.0 Movie Still 2"
       },
       {
         "src": "pics/Films/2.0/2.0-Cast-Movie-Reviews-and-Ratings.jpg",
-        "alt": "2.0 Movie Reviews and Ratings"
+        "alt": "2.0 Cast Still"
       }
     ],
     "ratings": [
       {
         "source": "OakShow",
         "score": "8/10",
-        "url": "",
+        "url": "https://oakshow.in/2point0.html",
         "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png"
       },
       {
         "source": "IMDb",
-        "score": "7.6/10",
+        "score": "6.0/10",
         "url": "https://www.imdb.com/title/tt5080556/",
         "icon": "pics/RatingSiteLogos/imdb.png"
       },
       {
         "source": "Rotten Tomatoes",
-        "score": "70%",
+        "score": "55%",
         "url": "https://www.rottentomatoes.com/m/20_2018/",
-        "icon": "pics/RatingSiteLogos/rotten-tomatoes-fresh.png"
+        "icon": "pics/RatingSiteLogos/rotten-tomatoes-rotten.png"
       },
       {
         "source": "Hindustan Times",
@@ -89634,7 +89648,48 @@
         "icon": "pics/RatingSiteLogos/rediff.png"
       }
     ],
-    "cast": [],
+    "cast": [
+      {
+        "actor": "Rajinikanth",
+        "role": "Dr. Vaseegaran / Chitti (2.0) / Kutti",
+        "description": ""
+      },
+      {
+        "actor": "Akshay Kumar",
+        "role": "Pakshi Rajan",
+        "description": ""
+      },
+      {
+        "actor": "Amy Jackson",
+        "role": "Nila",
+        "description": ""
+      },
+      {
+        "actor": "Sudhanshu Pandey",
+        "role": "Dhinendra Bohra",
+        "description": ""
+      },
+      {
+        "actor": "Adil Hussain",
+        "role": "Minister S. Vijay Kumar",
+        "description": ""
+      },
+      {
+        "actor": "Kalabhavan Shajohn",
+        "role": "Vaira Moorthy",
+        "description": ""
+      },
+      {
+        "actor": "K. Ganesh",
+        "role": "Jayanth Kumar",
+        "description": ""
+      },
+      {
+        "actor": "Riyaz Khan",
+        "role": "Manoj Lulla",
+        "description": ""
+      }
+    ],
     "bookings": [
       {
         "provider": "Paytm",
@@ -89681,8 +89736,12 @@
     ],
     "watchOnline": [
       {
-        "platform": "Amazon Prime",
-        "url": "https://www.primevideo.com/dp/amzn1.dv.gti.9eb43f1b-cb2c-49c2-ea77-f019232d0273?autoplay=0&ref_=atv_cf_strg_wb"
+        "provider": "Amazon Prime Video",
+        "platform": "Amazon Prime Video",
+        "url": "https://www.primevideo.com/dp/amzn1.dv.gti.9eb43f1b-cb2c-49c2-ea77-f019232d0273?autoplay=0&ref_=atv_cf_strg_wb",
+        "icon": "pics/WatchOnline/amazon-prime.png",
+        "lang": "Tamil, Hindi, Telugu",
+        "label": "Watch 2.0 on Prime Video"
       }
     ],
     "music": [
@@ -89734,6 +89793,16 @@
     ],
     "similar": [
       {
+        "title": "Baahubali 2: The Conclusion",
+        "link": "BaahubaliTheConclusion.html",
+        "poster": "pics/Films/Baahubali The Conclusion/1.jpg"
+      },
+      {
+        "title": "Dangal",
+        "link": "Dangal.html",
+        "poster": "pics/Films/Dangal/1.jpg"
+      },
+      {
         "title": "Jailer 2",
         "link": "Jailer2.html",
         "poster": "pics/Films/Jailer2/1.jpeg"
@@ -89742,11 +89811,6 @@
         "title": "Tik Tik Tik",
         "link": "TikTikTik.html",
         "poster": "pics/Films/TikTikTik/1.jpg"
-      },
-      {
-        "title": "Gold",
-        "link": "GoldHindiFilm.html",
-        "poster": "pics/Films/GoldHindiFilm/1.jpg"
       },
       {
         "title": "Kabali",
@@ -90162,7 +90226,46 @@
       }
     ],
     "filePath": "E:/OakShow/2point0.html",
-    "wikipedia": "https://en.wikipedia.org/wiki/2.0_(film)"
+    "wikipedia": "https://en.wikipedia.org/wiki/2.0_(film)",
+    "metaTitle": "2.0 (2018) All Ratings, Reviews, Songs, Videos, Watch Online, Awards and Box Office — OakShow",
+    "status": "released",
+    "imdb": "https://www.imdb.com/title/tt5080556/",
+    "banner": "pics/Films/2.0/2.jpg",
+    "awards": [
+      {
+        "organization": "MPSE Golden Reel Awards",
+        "year": "2019",
+        "wins": [],
+        "nominations": [
+          {
+            "category": "Outstanding Achievement in Sound Editing – Foreign Language Feature",
+            "recipient": "Resul Pookutty & Sound Team"
+          }
+        ]
+      },
+      {
+        "organization": "66th Filmfare Awards South",
+        "year": "2019",
+        "wins": [],
+        "nominations": [
+          {
+            "category": "Best Actor in a Negative Role – Tamil",
+            "recipient": "Akshay Kumar"
+          }
+        ]
+      },
+      {
+        "organization": "South Indian International Movie Awards (SIIMA)",
+        "year": "2019",
+        "wins": [],
+        "nominations": [
+          {
+            "category": "Best Actor in a Negative Role – Tamil",
+            "recipient": "Akshay Kumar"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "AbrahaminteSanthathikal",
@@ -120226,130 +120329,198 @@
     "category": "Indian",
     "score": 9.4,
     "filename": "BaahubaliTheConclusion.html",
-    "title": "Baahubali: The Conclusion",
-    "description": "When Shiva, the son of Bahubali, learns about his heritage, he begins to look for answers. His story is juxtaposed with past events that unfolded in the Mahishmati Kingdom.",
-    "plot": "",
-    "language": "Telugu Tamil Malyalam Hindi",
-    "releaseDate": "April 28 2017",
+    "title": "Baahubali 2: The Conclusion",
+    "description": "Baahubali 2: The Conclusion is a 2017 Indian epic action drama directed by S. S. Rajamouli, starring Prabhas, Rana Daggubati, Anushka Shetty, Tamannaah Bhatia, Ramya Krishna, Sathyaraj, and Nassar, concluding the saga of the Mahishmati Kingdom.",
+    "plot": "When Mahendra Baahubali (Prabhas) discovers the truth of his royal lineage, loyal warrior Kattappa (Sathyaraj) recounts the tragic tale of his father, Amarendra Baahubali, and why he was forced to betray and kill him. Flashbacks reveal Amarendra’s heroic romance with Princess Devasena (Anushka Shetty) and the ruthless conspiracy orchestrated by his jealous cousin Bhallaladeva (Rana Daggubati) and Bijjaladeva (Nassar) to turn Queen Sivagami (Ramya Krishna) against him. Armed with the truth, Mahendra rises to liberate Devasena and reclaim the throne of Mahishmati.",
+    "language": "Telugu, Tamil, Malayalam, Hindi",
+    "releaseDate": "April 28, 2017",
     "year": "2017",
-    "genre": "Epic Historical Fantasy",
-    "duration": "N/A",
-    "director": "",
+    "genre": "Epic, Historical, Action, Fantasy, Drama",
+    "duration": "2hr 51min",
+    "director": "S. S. Rajamouli",
     "basedOn": "",
-    "boxOffice": null,
-    "poster": "pics/Films/Baahubali%20The%20Conclusion/1.jpg",
+    "boxOffice": {
+      "budget": "₹250 crore",
+      "worldwideGross": "₹1,810.60 crore",
+      "verdict": "All-Time Historic Blockbuster (Among the Highest-Grossing Indian Films of All Time)",
+      "lastUpdated": "December 21, 2026",
+      "source": "Wikipedia / Box Office India / Box Office Mojo"
+    },
+    "poster": "pics/Films/Baahubali The Conclusion/1.jpg",
     "gallery": [
       {
-        "src": "pics/Films/Baahubali The Conclusion/4.jpg",
-        "alt": "Baahubali 2 Cover Pic1"
-      },
-      {
-        "src": "pics/Films/Baahubali The Conclusion/2.jpg",
-        "alt": "Baahubali 2 Cover Pic2"
+        "src": "pics/Films/Baahubali The Conclusion/1.jpg",
+        "alt": "Baahubali 2: The Conclusion Official Poster"
       },
       {
         "src": "pics/Films/Baahubali The Conclusion/3.jpg",
-        "alt": "Baahubali 2 Cover Pic3"
+        "alt": "Baahubali 2: The Conclusion Wide Banner"
+      },
+      {
+        "src": "pics/Films/Baahubali The Conclusion/2.jpg",
+        "alt": "Baahubali 2 Movie Still 1"
+      },
+      {
+        "src": "pics/Films/Baahubali The Conclusion/4.jpg",
+        "alt": "Baahubali 2 Movie Still 2"
       }
     ],
     "ratings": [
       {
         "source": "OakShow",
         "score": "9.4/10",
-        "url": "",
-        "icon": ""
+        "url": "https://oakshow.in/BaahubaliTheConclusion.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png"
       },
       {
         "source": "IMDb",
-        "score": "9/10",
-        "url": "http://www.imdb.com/title/tt4849438/",
-        "icon": ""
+        "score": "8.2/10",
+        "url": "https://www.imdb.com/title/tt4849438/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Rotten Tomatoes",
+        "score": "88%",
+        "url": "https://www.rottentomatoes.com/m/baahubali_2_the_conclusion",
+        "icon": "pics/RatingSiteLogos/rotten-tomatoes-fresh.png"
       },
       {
         "source": "Tribute",
         "score": "4.4/5",
-        "url": "http://www.tribute.ca/movies/baahubali-2-the-conclusion-telugu/cast/124971/",
-        "icon": ""
-      },
-      {
-        "source": "Critic Portal",
-        "score": "9.1/10",
-        "url": "",
-        "icon": ""
+        "url": "https://www.tribute.ca/movies/baahubali-2-the-conclusion-telugu/cast/124971/",
+        "icon": "pics/RatingSiteLogos/tribute.png"
       },
       {
         "source": "DNA India",
         "score": "3/5",
-        "url": "http://www.dnaindia.com/entertainment/review-baahubali-2-review-despite-a-disappointing-climax-the-ss-rajamouli-film-is-engaging-and-deserves-to-be-seen-2420046",
-        "icon": ""
+        "url": "https://www.dnaindia.com/entertainment/review-baahubali-2-review-despite-a-disappointing-climax-the-ss-rajamouli-film-is-engaging-and-deserves-to-be-seen-2420046",
+        "icon": "pics/RatingSiteLogos/dnaindia.png"
       },
       {
         "source": "NDTV",
         "score": "2.5/5",
-        "url": "http://movies.ndtv.com/movie-reviews/baahubali-2-movie-review-katappas-treachery-finally-explained-is-it-worth-the-wait-heres-the-answer-3064",
-        "icon": ""
+        "url": "https://movies.ndtv.com/movie-reviews/baahubali-2-movie-review-katappas-treachery-finally-explained-is-it-worth-the-wait-heres-the-answer-3064",
+        "icon": "pics/RatingSiteLogos/ndtv.ico"
       }
     ],
-    "cast": [],
-    "bookings": [
+    "cast": [
       {
-        "provider": "Paytm",
-        "url": "https://paytm.com/movies",
-        "icon": "",
-        "label": "Book Now",
-        "rank": 1
+        "actor": "Prabhas",
+        "role": "Amarendra Baahubali / Mahendra Baahubali",
+        "description": ""
       },
+      {
+        "actor": "Rana Daggubati",
+        "role": "Bhallaladeva",
+        "description": ""
+      },
+      {
+        "actor": "Anushka Shetty",
+        "role": "Devasena",
+        "description": ""
+      },
+      {
+        "actor": "Tamannaah Bhatia",
+        "role": "Avantika",
+        "description": ""
+      },
+      {
+        "actor": "Ramya Krishna",
+        "role": "Sivagami Devi",
+        "description": ""
+      },
+      {
+        "actor": "Sathyaraj",
+        "role": "Kattappa",
+        "description": ""
+      },
+      {
+        "actor": "Nassar",
+        "role": "Bijjaladeva",
+        "description": ""
+      },
+      {
+        "actor": "Subbaraju",
+        "role": "Kumara Varma",
+        "description": ""
+      },
+      {
+        "actor": "Rohini",
+        "role": "Sanga",
+        "description": ""
+      }
+    ],
+    "bookings": [
       {
         "provider": "BookMyShow",
         "url": "https://in.bookmyshow.com/kottayam/movies/baahubali-2-the-conclusion/ET00038693",
-        "icon": "",
-        "label": "Book Now",
+        "icon": "pics/BookngWebSiteLogos/book-my-show.png",
+        "label": "View on BookMyShow",
+        "rank": 1
+      },
+      {
+        "provider": "Fandango",
+        "url": "https://www.fandango.com/baahubali2_200706/movietimes",
+        "icon": "pics/BookngWebSiteLogos/fandango.png",
+        "label": "View on Fandango",
         "rank": 2
       },
       {
         "provider": "TicketNew",
-        "url": "http://www.ticketnew.com/Baahubali-2-Movie-Tickets-Online-Booking-Show-Timings/Release-Date/11589",
-        "icon": "",
-        "label": "Book Now",
+        "url": "https://www.ticketnew.com/Baahubali-2-Movie-Tickets-Online-Booking-Show-Timings/Release-Date/11589",
+        "icon": "pics/BookngWebSiteLogos/ticket-new.png",
+        "label": "View on TicketNew",
         "rank": 3
-      },
-      {
-        "provider": "Fandango",
-        "url": "http://www.fandango.com/baahubali2_200706/movietimes",
-        "icon": "",
-        "label": "Book Now",
-        "rank": 4
       },
       {
         "provider": "Cineworld",
         "url": "https://www.cineworld.co.uk/films/baahubali-2-the-conclusion-hindi",
-        "icon": "",
-        "label": "Book Now",
-        "rank": 5
+        "icon": "pics/BookngWebSiteLogos/cineworld.png",
+        "label": "View on Cineworld",
+        "rank": 4
       },
       {
         "provider": "ODEON",
-        "url": "http://www.odeon.co.uk/films/baahubali_the_conclusion_hindi_version/17320/",
-        "icon": "",
-        "label": "Book Now",
-        "rank": 6
+        "url": "https://www.odeon.co.uk/films/baahubali_the_conclusion_hindi_version/17320/",
+        "icon": "pics/BookngWebSiteLogos/odeon.png",
+        "label": "View on ODEON",
+        "rank": 5
       }
     ],
-    "watchOnline": [],
+    "watchOnline": [
+      {
+        "provider": "Netflix",
+        "platform": "Netflix",
+        "url": "https://www.netflix.com/title/80174640",
+        "icon": "pics/WatchOnline/netflix.png",
+        "lang": "Hindi, Tamil, Malayalam",
+        "label": "Watch Baahubali 2 on Netflix"
+      }
+    ],
     "music": [
       {
-        "provider": "Gaana",
-        "url": "http://gaana.com/album/baahubali-2-the-conclusion",
-        "icon": "",
-        "language": "",
-        "label": "Listen Now"
+        "provider": "Spotify",
+        "url": "https://open.spotify.com/album/20ywxzquNcrMetYFRKyfNw",
+        "icon": "pics/MusicWebsiteLogos/spotify.png",
+        "label": "Listen to Baahubali 2 on Spotify"
+      },
+      {
+        "provider": "Apple Music",
+        "url": "https://music.apple.com/us/album/baahubali-2-the-conclusion-original-motion-picture-soundtrack/1647838980",
+        "icon": "pics/MusicWebsiteLogos/itunes.png",
+        "label": "Listen to Baahubali 2 Soundtrack on Apple Music"
       },
       {
         "provider": "JioSaavn",
-        "url": "http://www.saavn.com/s/album/telugu/Baahubali-2---The-Conclusion-2017/Vm5jaOSkM7E_",
-        "icon": "",
-        "language": "",
-        "label": "Listen Now"
+        "url": "https://www.jiosaavn.com/album/baahubali-2---the-conclusion/Vm5jaOSkM7E_",
+        "icon": "pics/MusicWebsiteLogos/saavn.png",
+        "label": "Listen to Baahubali 2 on JioSaavn"
+      },
+      {
+        "provider": "Gaana",
+        "url": "https://gaana.com/album/baahubali-2-the-conclusion",
+        "icon": "pics/MusicWebsiteLogos/gaana.png",
+        "label": "Listen to Baahubali 2 on Gaana"
       }
     ],
     "officialWebsite": {
@@ -120360,37 +120531,26 @@
       {
         "platform": "Facebook",
         "url": "https://www.facebook.com/BaahubaliMovie/",
-        "icon": "",
-        "language": "",
-        "label": "Connect"
+        "icon": "pics/SocialWebsiteLogos/facebook.png",
+        "label": "Official Facebook"
       },
       {
         "platform": "Twitter / X",
         "url": "https://twitter.com/BaahubaliMovie",
-        "icon": "",
-        "language": "",
-        "label": "Connect"
+        "icon": "pics/SocialWebsiteLogos/x.png",
+        "label": "Official X"
       },
       {
         "platform": "YouTube",
         "url": "https://www.youtube.com/user/BaahubaliOfficial",
-        "icon": "",
-        "language": "",
-        "label": "Connect"
+        "icon": "pics/SocialWebsiteLogos/youtube.png",
+        "label": "Official YouTube"
       },
       {
         "platform": "Instagram",
         "url": "https://www.instagram.com/baahubalimovie",
-        "icon": "",
-        "language": "",
-        "label": "Connect"
-      },
-      {
-        "platform": "Twitter / X",
-        "url": "https://twitter.com/share?url=http://oakshow.in/BaahubaliTheConclusion.html",
-        "icon": "images/twitter.png",
-        "language": "",
-        "label": "Connect on Twitter / X"
+        "icon": "pics/SocialWebsiteLogos/instagram.png",
+        "label": "Official Instagram"
       }
     ],
     "similar": [
@@ -120400,19 +120560,14 @@
         "poster": "pics/Films/RamayanaPart1/1.jpg"
       },
       {
-        "title": "Mamangam",
-        "link": "Mamangam.html",
-        "poster": "pics/Films/Mamangam/1.jpg"
-      },
-      {
-        "title": "Manikarnika: The Queen of Jhansi",
-        "link": "ManikarnikaTheQueenofJhansi.html",
-        "poster": "pics/Films/ManikarnikaTheQueenofJhansi/1.jpg"
+        "title": "Dangal",
+        "link": "Dangal.html",
+        "poster": "pics/Films/Dangal/1.jpg"
       },
       {
         "title": "2.0",
         "link": "2point0.html",
-        "poster": "pics/Films/2point0/1.jpg"
+        "poster": "pics/Films/2.0/1.jpg"
       },
       {
         "title": "Padmaavat",
@@ -120420,55 +120575,142 @@
         "poster": "pics/Films/Padmavati/1.jpg"
       },
       {
-        "title": "The Great Wall",
-        "link": "TheGreatWall.html",
-        "poster": "pics/Films/The Great Wall/1.jpg"
+        "title": "Manikarnika: The Queen of Jhansi",
+        "link": "ManikarnikaTheQueenofJhansi.html",
+        "poster": "pics/Films/ManikarnikaTheQueenofJhansi/1.jpg"
       },
       {
-        "title": "MohenjoDaro",
-        "link": "MohenjoDaro.html",
-        "poster": "pics/Films/Mohenjo Daro/1.jpg"
+        "title": "Mamangam",
+        "link": "Mamangam.html",
+        "poster": "pics/Films/Mamangam/1.jpg"
       }
     ],
     "videos": [
       {
-        "url": "https://www.youtube.com/watch?v=5CHDp2pkvjs",
-        "youtubeId": "5CHDp2pkvjs",
-        "title": "Official Video"
+        "url": "https://www.youtube.com/watch?v=qD-6d8Wo3do",
+        "youtubeId": "qD-6d8Wo3do",
+        "title": "Baahubali 2: The Conclusion — Official Trailer (Telugu)"
       },
       {
-        "url": "https://www.youtube.com/watch?v=spTA7LPKROo",
-        "youtubeId": "spTA7LPKROo",
-        "title": "Official Video"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=X4hEii_WRPA",
-        "youtubeId": "X4hEii_WRPA",
-        "title": "Official Video"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=Z1Nrw0SV9aY",
-        "youtubeId": "Z1Nrw0SV9aY",
-        "title": "Official Video"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=4kOYGira15o",
-        "youtubeId": "4kOYGira15o",
-        "title": "Official Video"
+        "url": "https://www.youtube.com/watch?v=G62HrubdD6o",
+        "youtubeId": "G62HrubdD6o",
+        "title": "Baahubali 2: The Conclusion — Official Trailer (Hindi)"
       },
       {
         "url": "https://www.youtube.com/watch?v=vlkNcHDFnGA",
         "youtubeId": "vlkNcHDFnGA",
-        "title": "Official Video"
+        "title": "Saahore Baahubali — Full Video Song (Telugu)"
       },
       {
         "url": "https://www.youtube.com/watch?v=k-atPa3QUis",
         "youtubeId": "k-atPa3QUis",
-        "title": "Official Video"
+        "title": "Jiyo Re Baahubali — Video Song (Hindi)"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=5CHDp2pkvjs",
+        "youtubeId": "5CHDp2pkvjs",
+        "title": "Baahubali 2 — First Look Motion Poster"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=spTA7LPKROo",
+        "youtubeId": "spTA7LPKROo",
+        "title": "Baahubali 2 — Motion Poster 2 (Prabhas)"
       }
     ],
     "articles": [],
-    "filePath": "E:/OakShow/BaahubaliTheConclusion.html"
+    "filePath": "E:/OakShow/BaahubaliTheConclusion.html",
+    "metaTitle": "Baahubali 2: The Conclusion (2017) All Ratings, Reviews, Songs, Videos, Watch Online, Awards and Box Office — OakShow",
+    "status": "released",
+    "wikipedia": "https://en.wikipedia.org/wiki/Baahubali_2:_The_Conclusion",
+    "imdb": "https://www.imdb.com/title/tt4849438/",
+    "banner": "pics/Films/Baahubali The Conclusion/3.jpg",
+    "awards": [
+      {
+        "organization": "65th National Film Awards",
+        "year": "2018",
+        "wins": [
+          {
+            "category": "Best Popular Film Providing Wholesome Entertainment",
+            "recipient": "Shobu Yarlagadda, Prasad Devineni & S. S. Rajamouli"
+          },
+          {
+            "category": "Best Special Effects",
+            "recipient": "R. C. Kamalakannan"
+          },
+          {
+            "category": "Best Stunt Choreography",
+            "recipient": "King Solomon, Lee Whittaker & Kecha Khamphakdee"
+          }
+        ],
+        "nominations": []
+      },
+      {
+        "organization": "44th Saturn Awards",
+        "year": "2018",
+        "wins": [
+          {
+            "category": "Best International Film",
+            "recipient": "Baahubali 2: The Conclusion"
+          }
+        ],
+        "nominations": []
+      },
+      {
+        "organization": "65th Filmfare Awards South",
+        "year": "2018",
+        "wins": [
+          {
+            "category": "Best Film – Telugu",
+            "recipient": "Arka Media Works"
+          },
+          {
+            "category": "Best Director – Telugu",
+            "recipient": "S. S. Rajamouli"
+          },
+          {
+            "category": "Best Supporting Actor – Telugu",
+            "recipient": "Rana Daggubati"
+          },
+          {
+            "category": "Best Supporting Actress – Telugu",
+            "recipient": "Ramya Krishna"
+          },
+          {
+            "category": "Best Music Director – Telugu",
+            "recipient": "M. M. Keeravani"
+          },
+          {
+            "category": "Best Cinematography",
+            "recipient": "K. K. Senthil Kumar"
+          },
+          {
+            "category": "Best Production Design",
+            "recipient": "Sabu Cyril"
+          }
+        ],
+        "nominations": [
+          {
+            "category": "Best Actor – Telugu",
+            "recipient": "Prabhas"
+          },
+          {
+            "category": "Best Actress – Telugu",
+            "recipient": "Anushka Shetty"
+          }
+        ]
+      },
+      {
+        "organization": "Indian Film Festival of Melbourne",
+        "year": "2017",
+        "wins": [
+          {
+            "category": "Telstra People's Choice Award",
+            "recipient": "Baahubali 2 (shared with Dangal)"
+          }
+        ],
+        "nominations": []
+      }
+    ]
   },
   {
     "id": "VikramVedha",
@@ -168147,179 +168389,315 @@
     "score": 9.8,
     "filename": "Dangal.html",
     "title": "Dangal",
-    "description": "After his failure at winning a gold medal for the country, Mahavir Phogat, despite societal pressures, vows to realize his dreams by training his daughters for the Commonwealth Games.",
-    "plot": "",
+    "description": "Dangal is a 2016 Hindi biographical sports drama directed by Nitesh Tiwari and starring Aamir Khan as former amateur wrestler Mahavir Singh Phogat, who defies societal norms to train his daughters Geeta and Babita Phogat into world-class champions.",
+    "plot": "Forced to give up competitive wrestling for financial stability, former national champion Mahavir Singh Phogat (Aamir Khan) dreams of winning an international gold medal for India through a son. When he discovers his young daughters Geeta and Babita possess natural wrestling talent, Mahavir defies rigid village traditions in Haryana and rigorously trains them himself. As Geeta (Fatima Sana Shaikh) and Babita (Sanya Malhotra) rise from local mud pits to the national sports academy and the 2010 Commonwealth Games, father and daughters must overcome generational clashes, institutional politics, and fierce international rivals to make Indian sporting history.",
     "language": "Hindi",
-    "releaseDate": "Dec 21 2016 (USA)",
+    "releaseDate": "December 23, 2016",
     "year": "2016",
-    "genre": "Bio-Pic",
-    "duration": "N/A",
-    "director": "",
-    "basedOn": "Mahavir Singh Phogat,Geeta Phogat & Babita Kumari",
-    "boxOffice": null,
+    "genre": "Biopic, Sports, Drama",
+    "duration": "2hr 41min",
+    "director": "Nitesh Tiwari",
+    "basedOn": "Mahavir Singh Phogat, Geeta Phogat & Babita Kumari",
+    "boxOffice": {
+      "budget": "₹70 crore",
+      "worldwideGross": "₹1,968–2,200 crore (~$300M+)",
+      "verdict": "All-Time Historic Blockbuster (Highest-Grossing Indian Film of All Time)",
+      "lastUpdated": "December 21, 2026",
+      "source": "Wikipedia / Box Office India / Box Office Mojo"
+    },
     "poster": "pics/Films/Dangal/1.jpg",
     "gallery": [
       {
+        "src": "pics/Films/Dangal/1.jpg",
+        "alt": "Dangal (2016) Official Poster"
+      },
+      {
         "src": "pics/Films/Dangal/4.jpg",
-        "alt": "Dangal Poster 1"
+        "alt": "Dangal (2016) Wide Banner Poster"
       },
       {
         "src": "pics/Films/Dangal/2.jpg",
-        "alt": "Dangal Poster 2"
+        "alt": "Dangal Movie Still 1"
       },
       {
         "src": "pics/Films/Dangal/3.JPG",
-        "alt": "Dangal Poster 3"
+        "alt": "Dangal Movie Still 2"
       }
     ],
     "ratings": [
       {
         "source": "OakShow",
         "score": "9.8/10",
-        "url": "",
-        "icon": ""
+        "url": "https://oakshow.in/Dangal.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "8.3/10",
+        "url": "https://www.imdb.com/title/tt5074352/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Rotten Tomatoes",
+        "score": "89%",
+        "url": "https://www.rottentomatoes.com/m/dangal",
+        "icon": "pics/RatingSiteLogos/rotten-tomatoes-fresh.png"
       },
       {
         "source": "Tribute",
         "score": "5/5",
-        "url": "http://www.tribute.ca/movies/dangal/78024/",
-        "icon": ""
+        "url": "https://www.tribute.ca/movies/dangal/78024/",
+        "icon": "pics/RatingSiteLogos/tribute.png"
       },
       {
         "source": "News18",
         "score": "4.7/5",
-        "url": "http://www.news18.com/news/movies/dangal-movie-review-live-first-day-first-show-1326541.html",
-        "icon": ""
-      },
-      {
-        "source": "IMDb",
-        "score": "8.8/10",
-        "url": "http://www.imdb.com/title/tt5074352/",
-        "icon": ""
-      },
-      {
-        "source": "Critic Portal",
-        "score": "9.2/10",
-        "url": "",
-        "icon": ""
+        "url": "https://www.news18.com/news/movies/dangal-movie-review-live-first-day-first-show-1326541.html",
+        "icon": "pics/RatingSiteLogos/news-18.png"
       },
       {
         "source": "NDTV",
         "score": "4/5",
-        "url": "http://movies.ndtv.com/movie-reviews/dangal-movie-review-aamir-khan-is-glorious-but-dangal-is-more-than-an-aamir-film-1349",
-        "icon": ""
+        "url": "https://movies.ndtv.com/movie-reviews/dangal-movie-review-aamir-khan-is-glorious-but-dangal-is-more-than-an-aamir-film-1349",
+        "icon": "pics/RatingSiteLogos/ndtv.ico"
       },
       {
         "source": "DNA India",
         "score": "4/5",
-        "url": "http://www.dnaindia.com/entertainment/review-dangal-review-aamir-khan-s-film-is-all-about-a-father-s-dream-and-it-s-realization-2285712",
-        "icon": ""
+        "url": "https://www.dnaindia.com/entertainment/review-dangal-review-aamir-khan-s-film-is-all-about-a-father-s-dream-and-it-s-realization-2285712",
+        "icon": "pics/RatingSiteLogos/dnaindia.png"
       }
     ],
-    "cast": [],
-    "bookings": [
+    "cast": [
       {
-        "provider": "Paytm",
-        "url": "https://paytm.com/movies",
-        "icon": "",
-        "label": "Book Now",
-        "rank": 1
+        "actor": "Aamir Khan",
+        "role": "Mahavir Singh Phogat",
+        "description": ""
       },
+      {
+        "actor": "Sakshi Tanwar",
+        "role": "Daya Shobha Kaur",
+        "description": ""
+      },
+      {
+        "actor": "Fatima Sana Shaikh",
+        "role": "Geeta Phogat",
+        "description": ""
+      },
+      {
+        "actor": "Sanya Malhotra",
+        "role": "Babita Kumari",
+        "description": ""
+      },
+      {
+        "actor": "Zaira Wasim",
+        "role": "Young Geeta Phogat",
+        "description": ""
+      },
+      {
+        "actor": "Suhani Bhatnagar",
+        "role": "Young Babita Kumari",
+        "description": ""
+      },
+      {
+        "actor": "Aparshakti Khurana",
+        "role": "Omkar Singh Phogat",
+        "description": ""
+      },
+      {
+        "actor": "Ritvik Sahore",
+        "role": "Young Omkar",
+        "description": ""
+      },
+      {
+        "actor": "Girish Kulkarni",
+        "role": "Coach Pramod Kadam",
+        "description": ""
+      }
+    ],
+    "bookings": [
       {
         "provider": "BookMyShow",
         "url": "https://in.bookmyshow.com/movies/dangal/ET00033292",
-        "icon": "",
-        "label": "Book Now",
+        "icon": "pics/BookngWebSiteLogos/book-my-show.png",
+        "label": "View on BookMyShow",
+        "rank": 1
+      },
+      {
+        "provider": "Fandango",
+        "url": "https://www.fandango.com/dangal_198210/movie-overview",
+        "icon": "pics/BookngWebSiteLogos/fandango.png",
+        "label": "View on Fandango",
         "rank": 2
       },
       {
         "provider": "TicketNew",
-        "url": "http://www.ticketnew.com/Dangal-Movie-Tickets-Online-Booking-Show-Timings/Release-Date/11189",
-        "icon": "",
-        "label": "Book Now",
+        "url": "https://www.ticketnew.com/Dangal-Movie-Tickets-Online-Booking-Show-Timings/Release-Date/11189",
+        "icon": "pics/BookngWebSiteLogos/ticket-new.png",
+        "label": "View on TicketNew",
         "rank": 3
+      }
+    ],
+    "watchOnline": [
+      {
+        "provider": "Netflix",
+        "platform": "Netflix",
+        "url": "https://www.netflix.com/title/80166185",
+        "icon": "pics/WatchOnline/netflix.png",
+        "lang": "Hindi",
+        "label": "Watch Dangal on Netflix"
+      }
+    ],
+    "music": [
+      {
+        "provider": "Apple Music",
+        "url": "https://music.apple.com/album/dangal-original-motion-picture-soundtrack/1184617178",
+        "icon": "pics/MusicWebsiteLogos/itunes.png",
+        "label": "Listen to Dangal Soundtrack on Apple Music"
       },
       {
-        "provider": "Fandango",
-        "url": "http://www.fandango.com/dangal_198210/moviephotosposters",
-        "icon": "",
-        "label": "Book Now",
-        "rank": 4
+        "provider": "JioSaavn",
+        "url": "https://www.jiosaavn.com/album/dangal/1,2,1kXbNl9,hQ_",
+        "icon": "pics/MusicWebsiteLogos/saavn.png",
+        "label": "Listen to Dangal on JioSaavn"
       }
     ],
-    "watchOnline": [],
-    "music": [],
     "officialWebsite": null,
-    "socials": [
-      {
-        "platform": "Twitter / X",
-        "url": "https://twitter.com/share?url=http://oakshow.in/Dangal.html",
-        "icon": "images/twitter.png",
-        "language": "",
-        "label": "Connect on Twitter / X"
-      }
-    ],
+    "socials": [],
     "similar": [
       {
         "title": "Ramayana: Part 1",
         "link": "RamayanaPart1.html",
         "poster": "pics/Films/RamayanaPart1/1.jpg"
+      },
+      {
+        "title": "Baahubali 2: The Conclusion",
+        "link": "BaahubaliTheConclusion.html",
+        "poster": "pics/Films/Baahubali The Conclusion/1.jpg"
+      },
+      {
+        "title": "2.0",
+        "link": "2point0.html",
+        "poster": "pics/Films/2.0/1.jpg"
+      },
+      {
+        "title": "Super 30",
+        "link": "Super30.html",
+        "poster": "pics/Films/Super30/2.jpg"
       }
     ],
     "videos": [
       {
         "url": "https://www.youtube.com/watch?v=x_7YlGv9u1g",
         "youtubeId": "x_7YlGv9u1g",
-        "title": "Official Video"
+        "title": "Dangal — Official Trailer"
       },
       {
         "url": "https://www.youtube.com/watch?v=6RB89BOxaYY",
         "youtubeId": "6RB89BOxaYY",
-        "title": "Official Video"
+        "title": "Haanikaarak Bapu — Video Song | Dangal"
       },
       {
         "url": "https://www.youtube.com/watch?v=0zFoHrvbRu4",
         "youtubeId": "0zFoHrvbRu4",
-        "title": "Official Video"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=1aVw1gZ9Ncg",
-        "youtubeId": "1aVw1gZ9Ncg",
-        "title": "Official Video"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=RunYl3Q0SYI",
-        "youtubeId": "RunYl3Q0SYI",
-        "title": "Official Video"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=kGZjouuqY4E",
-        "youtubeId": "kGZjouuqY4E",
-        "title": "Official Video"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=y60avV4uiPM",
-        "youtubeId": "y60avV4uiPM",
-        "title": "Official Video"
+        "title": "Dhaakad — Raftaar | Dangal"
       },
       {
         "url": "https://www.youtube.com/watch?v=91ZI3IrojMU",
         "youtubeId": "91ZI3IrojMU",
-        "title": "Official Video"
+        "title": "Dangal Title Track — Daler Mehndi | Video Song"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=RunYl3Q0SYI",
+        "youtubeId": "RunYl3Q0SYI",
+        "title": "Gilehriyaan — Video Song | Dangal"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=1aVw1gZ9Ncg",
+        "youtubeId": "1aVw1gZ9Ncg",
+        "title": "Fat To Fit — Aamir Khan Body Transformation"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=kGZjouuqY4E",
+        "youtubeId": "kGZjouuqY4E",
+        "title": "Making of The Dhaakad Girls | Dangal"
       },
       {
         "url": "https://www.youtube.com/watch?v=9jyD4Ykbq8Y",
         "youtubeId": "9jyD4Ykbq8Y",
-        "title": "Official Video"
+        "title": "Subah 5 Baje Taiyaar Rehna — Promo | Dangal"
       },
       {
         "url": "https://www.youtube.com/watch?v=B00QSbtbWf4",
         "youtubeId": "B00QSbtbWf4",
-        "title": "Official Video"
+        "title": "Aamir Khan Wrestling Training | Dangal"
       }
     ],
     "articles": [],
-    "filePath": "E:/OakShow/Dangal.html"
+    "filePath": "E:/OakShow/Dangal.html",
+    "metaTitle": "Dangal (2016) All Ratings, Reviews, Songs, Videos, Watch Online, Awards and Box Office — OakShow",
+    "status": "released",
+    "wikipedia": "https://en.wikipedia.org/wiki/Dangal_(2016_film)",
+    "imdb": "https://www.imdb.com/title/tt5074352/",
+    "banner": "pics/Films/Dangal/4.jpg",
+    "awards": [
+      {
+        "organization": "64th National Film Awards",
+        "year": "2017",
+        "wins": [
+          {
+            "category": "Best Supporting Actress",
+            "recipient": "Zaira Wasim"
+          }
+        ],
+        "nominations": []
+      },
+      {
+        "organization": "62nd Filmfare Awards",
+        "year": "2017",
+        "wins": [
+          {
+            "category": "Best Film",
+            "recipient": "Aamir Khan Productions & Disney India"
+          },
+          {
+            "category": "Best Director",
+            "recipient": "Nitesh Tiwari"
+          },
+          {
+            "category": "Best Actor",
+            "recipient": "Aamir Khan"
+          },
+          {
+            "category": "Best Action",
+            "recipient": "Shyam Kaushal"
+          }
+        ],
+        "nominations": []
+      },
+      {
+        "organization": "Australian Academy of Cinema and Television Arts (AACTA) Awards",
+        "year": "2017",
+        "wins": [
+          {
+            "category": "Best Asian Film",
+            "recipient": "Dangal"
+          }
+        ],
+        "nominations": []
+      },
+      {
+        "organization": "Indian Film Festival of Melbourne",
+        "year": "2017",
+        "wins": [
+          {
+            "category": "Telstra People's Choice Award",
+            "recipient": "Dangal (shared with Baahubali 2)"
+          }
+        ],
+        "nominations": []
+      }
+    ]
   },
   {
     "id": "Moonlight",
@@ -198333,5 +198711,636 @@
       "Maanadu",
       "Maanadu.html"
     ]
+  },
+  {
+    "id": "TheStoryoftheKellyGang",
+    "slug": "TheStoryoftheKellyGang",
+    "type": "movie",
+    "category": "International",
+    "score": 8,
+    "filename": "TheStoryoftheKellyGang.html",
+    "fileName": "TheStoryoftheKellyGang.html",
+    "aliases": [
+      "The Story of the Kelly Gang",
+      "Kelly Gang",
+      "World's first feature film",
+      "The Story of the Kelly Gang 1906"
+    ],
+    "title": "The Story of the Kelly Gang – World's first feature film",
+    "metaTitle": "The Story of the Kelly Gang (1906) – World's First Feature Film: Ratings, Cast, Watch Online, Awards & Box Office — OakShow",
+    "description": "The Story of the Kelly Gang (1906) is a landmark Australian silent biographical bushranger film directed by Charles Tait and widely recognized as the world's first full-length narrative feature film.",
+    "plot": "Premiering at Melbourne's Athenaeum Hall on December 26, 1906, The Story of the Kelly Gang dramatizes the life and outlaw exploits of 19th-century Australian bushranger Ned Kelly and his gang across six narrative sequences. Beginning with police pursuing a warrant for Dan Kelly and Kate Kelly fending off a trooper, the film depicts the fateful Stringybark Creek shootout with police officers Kennedy, Scanlon, and Lonigan, followed by the hold-up at Younghusband's station and the Euroa bank robbery. After killing police informer Aaron Sherritt, the gang attempts to derail a police train before making their dramatic final stand at the Glenrowan Inn, where an iron-armoured Ned Kelly battles troopers until he is shot in the legs and captured. Originally running over 70 minutes, roughly 17 minutes of restored footage survive today, preserved by the National Film and Sound Archive of Australia.",
+    "language": "English (Silent)",
+    "releaseDate": "December 26, 1906",
+    "year": "1906",
+    "status": "released",
+    "genre": "Biography, Crime, Drama, History, Western",
+    "duration": "1hr 10min (orig.) / 17min (surviving)",
+    "director": "Charles Tait",
+    "basedOn": "The life and exploits of Australian bushranger Ned Kelly and the Kelly Gang",
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Story_of_the_Kelly_Gang",
+    "imdb": "https://www.imdb.com/title/tt0000574/",
+    "poster": "pics/Films/TheStoryoftheKellyGang/1.jpg",
+    "banner": "pics/Films/TheStoryoftheKellyGang/2.jpg",
+    "gallery": [
+      {
+        "src": "pics/Films/TheStoryoftheKellyGang/1.jpg",
+        "alt": "The Story of the Kelly Gang (1906) Poster"
+      },
+      {
+        "src": "pics/Films/TheStoryoftheKellyGang/2.jpg",
+        "alt": "The Story of the Kelly Gang (1906) Archival Still"
+      }
+    ],
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "8/10",
+        "url": "https://oakshow.in/TheStoryoftheKellyGang.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "6/10",
+        "url": "https://www.imdb.com/title/tt0000574/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Rotten Tomatoes",
+        "score": "83%",
+        "url": "https://www.rottentomatoes.com/m/the_story_of_the_kelly_gang",
+        "icon": "pics/RatingSiteLogos/rotten-tomatoes-fresh.png"
+      },
+      {
+        "source": "Letterboxd",
+        "score": "3.1/5",
+        "url": "https://letterboxd.com/film/the-story-of-the-kelly-gang/",
+        "icon": "pics/RatingSiteLogos/letterboxd.png"
+      }
+    ],
+    "cast": [
+      {
+        "actor": "Frank Mills",
+        "role": "Ned Kelly",
+        "description": ""
+      },
+      {
+        "actor": "Elizabeth Tait",
+        "role": "Kate Kelly",
+        "description": ""
+      },
+      {
+        "actor": "John Tait",
+        "role": "School Master",
+        "description": ""
+      },
+      {
+        "actor": "Sam Crewes",
+        "role": "Dan Kelly",
+        "description": ""
+      },
+      {
+        "actor": "Will Coyne",
+        "role": "Joe Byrne",
+        "description": ""
+      },
+      {
+        "actor": "Norman Campbell",
+        "role": "Steve Hart",
+        "description": ""
+      },
+      {
+        "actor": "John Forde",
+        "role": "Dan Kelly (early scenes) / Trooper",
+        "description": ""
+      },
+      {
+        "actor": "Bella Cola",
+        "role": "Supporting Cast",
+        "description": ""
+      },
+      {
+        "actor": "Jack Ennis",
+        "role": "Supporting Cast",
+        "description": ""
+      },
+      {
+        "actor": "Vera Linden",
+        "role": "Supporting Cast",
+        "description": ""
+      },
+      {
+        "actor": "Ollie Wilson",
+        "role": "Supporting Cast",
+        "description": ""
+      }
+    ],
+    "bookings": [],
+    "watchOnline": [
+      {
+        "provider": "YouTube",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=tFcO-Dy1nvc",
+        "icon": "pics/WatchOnline/youtube.png",
+        "lang": "Silent (English Intertitles)",
+        "label": "Watch Restored Surviving Footage on YouTube"
+      }
+    ],
+    "music": [],
+    "officialWebsite": "",
+    "socials": [],
+    "videos": [],
+    "boxOffice": {
+      "budget": "$0.002–0.005 million (£400–£1,000 in 1906)",
+      "worldwideGross": "$0.12 million (£25,000 in 1906)",
+      "verdict": "Commercial Success (Major Box Office Hit in 1906)",
+      "lastUpdated": "December 21, 2026",
+      "source": "Wikipedia"
+    },
+    "awards": [
+      {
+        "organization": "UNESCO Memory of the World Register",
+        "year": "2007",
+        "wins": [
+          {
+            "category": "International Documentary Heritage Inscription",
+            "recipient": "The Story of the Kelly Gang (Recognized as the world's first full-length narrative feature film)"
+          }
+        ],
+        "nominations": []
+      }
+    ],
+    "articles": [
+      {
+        "headline": "The Story of the Kelly Gang rewatched – the world's first feature-length film",
+        "url": "https://www.theguardian.com/film/2016/mar/06/the-story-of-the-kelly-gang-rewatched-the-worlds-first-feature-length-film",
+        "author": "The Guardian",
+        "date": "March 6, 2016",
+        "section": "News"
+      }
+    ],
+    "similar": [],
+    "filePath": "TheStoryoftheKellyGang.html"
+  },
+  {
+    "id": "ATriptotheMoon",
+    "slug": "ATriptotheMoon",
+    "type": "movie",
+    "category": "International",
+    "score": 8.5,
+    "filename": "ATriptotheMoon.html",
+    "fileName": "ATriptotheMoon.html",
+    "aliases": [
+      "A Trip to the Moon",
+      "Le Voyage dans la Lune",
+      "Georges Melies",
+      "Georges Méliès",
+      "A Trip to the Moon 1902"
+    ],
+    "title": "A Trip to the Moon (Le Voyage dans la Lune)",
+    "metaTitle": "A Trip to the Moon (Le Voyage dans la Lune) (1902) All Ratings, Cast, Full Movie, Awards and Box Office — OakShow",
+    "description": "A Trip to the Moon (Le Voyage dans la Lune) is a 1902 French silent sci-fi short directed by Georges Méliès, widely regarded as one of the earliest science fiction films and a landmark of early cinema.",
+    "plot": "At a spirited meeting of the Astronomic Club, eccentric president Professor Barbenfouillis (Georges Méliès) proposes an audacious expedition to the Moon. Despite skepticism, five fellow astronomers agree to join him inside a bullet-shaped space capsule fired from a giant cannon. In one of cinema’s most iconic images, the spacecraft crashes directly into the eye of the Man in the Moon. Exploring the surreal lunar landscape, the astronomers witness Earthrise, weather a magical snowstorm, and descend into a cavern of giant mushrooms where they are captured by insectoid lunar inhabitants known as Selenites. Fighting back with umbrellas that make the creatures vanish in puffs of smoke, the astronomers race back to their capsule, tip it off a lunar cliff to plunge into Earth’s ocean, and return home to a triumphant parade.",
+    "language": "French (Silent)",
+    "releaseDate": "September 1, 1902",
+    "year": "1902",
+    "status": "released",
+    "genre": "Sci-Fi, Adventure, Fantasy, Short",
+    "duration": "14min",
+    "director": "Georges Méliès",
+    "basedOn": "Inspired by Jules Verne's From the Earth to the Moon & H. G. Wells's The First Men in the Moon",
+    "wikipedia": "https://en.wikipedia.org/wiki/A_Trip_to_the_Moon",
+    "imdb": "https://www.imdb.com/title/tt0000417/",
+    "poster": "pics/Films/ATriptotheMoon/1.jpg",
+    "banner": "pics/Films/ATriptotheMoon/2.jpg",
+    "gallery": [
+      {
+        "src": "pics/Films/ATriptotheMoon/1.jpg",
+        "alt": "A Trip to the Moon (1902) Official Poster"
+      },
+      {
+        "src": "pics/Films/ATriptotheMoon/2.jpg",
+        "alt": "A Trip to the Moon (1902) Iconic Moon Landing Still"
+      }
+    ],
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "8.5/10",
+        "url": "https://oakshow.in/ATriptotheMoon.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "8.1/10",
+        "url": "https://www.imdb.com/title/tt0000417/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Rotten Tomatoes",
+        "score": "100%",
+        "url": "https://www.rottentomatoes.com/m/le_voyage_dans_la_lune",
+        "icon": "pics/RatingSiteLogos/rotten-tomatoes-fresh.png"
+      },
+      {
+        "source": "Metacritic",
+        "score": "70/100",
+        "url": "https://www.metacritic.com/music/le-voyage-dans-la-lune-a-trip-to-the-moon/air/",
+        "icon": "pics/RatingSiteLogos/metacritic.png"
+      },
+      {
+        "source": "Letterboxd",
+        "score": "3.9/5",
+        "url": "https://letterboxd.com/film/a-trip-to-the-moon/",
+        "icon": "pics/RatingSiteLogos/letterboxd.png"
+      }
+    ],
+    "cast": [
+      {
+        "actor": "Georges Méliès",
+        "role": "Professor Barbenfouillis",
+        "description": ""
+      },
+      {
+        "actor": "Bleuette Bernon",
+        "role": "Phoebe (The Lady in the Moon)",
+        "description": ""
+      },
+      {
+        "actor": "François Lallement",
+        "role": "Officer of the Marines",
+        "description": ""
+      },
+      {
+        "actor": "Henri Delannoy",
+        "role": "Captain of the Rocket",
+        "description": ""
+      },
+      {
+        "actor": "Jules-Eugène Legris",
+        "role": "Parade Leader",
+        "description": ""
+      },
+      {
+        "actor": "Victor André",
+        "role": "Astronomer",
+        "description": ""
+      },
+      {
+        "actor": "Delpierre",
+        "role": "Astronomer",
+        "description": ""
+      },
+      {
+        "actor": "Farjaux",
+        "role": "Astronomer",
+        "description": ""
+      },
+      {
+        "actor": "Kelm",
+        "role": "Astronomer",
+        "description": ""
+      },
+      {
+        "actor": "Brunnet",
+        "role": "Astronomer",
+        "description": ""
+      }
+    ],
+    "bookings": [],
+    "watchOnline": [
+      {
+        "provider": "YouTube",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=f01axwl_Wd8&pp=ygUSQSBUcmlwIHRvIHRoZSBNb29u",
+        "icon": "pics/WatchOnline/youtube.png",
+        "lang": "Silent",
+        "label": "Watch Full Movie on YouTube"
+      }
+    ],
+    "music": [],
+    "officialWebsite": "",
+    "socials": [],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=f01axwl_Wd8&pp=ygUSQSBUcmlwIHRvIHRoZSBNb29u",
+        "youtubeId": "f01axwl_Wd8",
+        "title": "A Trip to the Moon (Le Voyage dans la Lune, 1902) — Full Movie"
+      }
+    ],
+    "boxOffice": {
+      "budget": "$0.002 million (10,000 francs in 1902)",
+      "worldwideGross": "Not officially recorded (Massive International Sensation; heavily pirated in the U.S.)",
+      "verdict": "Commercial Success (Major International Hit of 1902)",
+      "lastUpdated": "December 21, 2026",
+      "source": "Wikipedia"
+    },
+    "awards": [
+      {
+        "organization": "Cannes Film Festival (Cannes Classics)",
+        "year": "2011",
+        "wins": [
+          {
+            "category": "World Premiere — Restored Hand-Colored Print",
+            "recipient": "A Trip to the Moon (Restored by Lobster Films, Groupama Gan & Technicolor Foundations)"
+          }
+        ],
+        "nominations": []
+      },
+      {
+        "organization": "The Village Voice — 100 Greatest Films of the 20th Century",
+        "year": "2000",
+        "wins": [
+          {
+            "category": "Ranked #84 Greatest Film of the 20th Century",
+            "recipient": "Georges Méliès"
+          }
+        ],
+        "nominations": []
+      }
+    ],
+    "articles": [
+      {
+        "headline": "How Georges Méliès' A Trip to the Moon Became the First Sci-Fi Film and Changed Cinema Forever (1902)",
+        "url": "https://www.openculture.com/2024/11/how-georges-melies-a-trip-to-the-moon-became-the-first-sci-fi-film-changed-cinema-forever-1902.html",
+        "author": "Open Culture",
+        "date": "November 2024",
+        "section": "News"
+      },
+      {
+        "headline": "Classic Films That Defined Sci-Fi Genre History",
+        "url": "https://www.thecollector.com/classic-films-defined-sci-fi-genre-history/",
+        "author": "TheCollector",
+        "date": "2024",
+        "section": "News"
+      },
+      {
+        "headline": "124 Years Ago Today, a Rocket Hit the Moon's Eye — Now Ranked Among the Greatest Films of the 20th Century",
+        "url": "https://www.mensjournal.com/entertainment/124-years-ago-today-a-rocket-hit-the-moons-eye-now-ranked-among-the-greatest-films-of-the-20th-century",
+        "author": "Men's Journal",
+        "date": "September 1, 2026",
+        "section": "News"
+      }
+    ],
+    "similar": [],
+    "filePath": "ATriptotheMoon.html"
+  },
+  {
+    "id": "ShreePundalik",
+    "slug": "ShreePundalik",
+    "type": "movie",
+    "category": "Indian",
+    "score": null,
+    "filename": "ShreePundalik.html",
+    "fileName": "ShreePundalik.html",
+    "aliases": [
+      "Shree Pundalik",
+      "Pundalik",
+      "Pundlik",
+      "Dadasaheb Torne",
+      "Shree Pundalik 1912"
+    ],
+    "title": "Shree Pundalik",
+    "metaTitle": "Shree Pundalik (1912) — India's Landmark Marathi Silent Film: Details, Cast, News and Box Office — OakShow",
+    "description": "Shree Pundalik is a landmark Marathi silent film directed and produced by Dadasaheb Torne, released on 18 May 1912 at the Coronation Cinematograph in Mumbai. Released nearly a year before Dadasaheb Phalke's Raja Harishchandra (1913), it is argued by many film historians to be India's first feature-length film.",
+    "plot": "Recorded at Mangaldas Wadi in Bombay from a popular Marathi devotional stage play by Ramrao Kirtikar, Shree Pundalik dramatizes the sacred legend of Hindu saint Pundalik, whose unwavering devotion to his aging parents moves Lord Vitthal to stand upon a brick waiting for him at Pandharpur. Produced and directed by Dadasaheb Torne (Ramchandra Gopal Torne) alongside N. G. Chitre and P. R. Tipnis, the ~1,500-foot (22-minute) silent film was shot by British cameraman Johnson and processed in London before premiering on May 18, 1912 at the Coronation Cinematograph and Variety Hall in Girgaon, Bombay, where it enjoyed a commercially successful two-week run and sparked a lasting historical debate alongside Dadasaheb Phalke's Raja Harishchandra (1913).",
+    "language": "Marathi (Silent)",
+    "releaseDate": "May 18, 1912",
+    "year": "1912",
+    "status": "released",
+    "genre": "Devotional, Drama, History",
+    "duration": "22min",
+    "director": "Dadasaheb Torne",
+    "basedOn": "Marathi stage play Pundalik by Ramrao Kirtikar (life of Hindu saint Pundalik)",
+    "wikipedia": "https://en.wikipedia.org/wiki/Shree_Pundalik",
+    "imdb": "",
+    "poster": "pics/Films/ShreePundalik/1.jpg",
+    "banner": "pics/Films/ShreePundalik/2.jpg",
+    "gallery": [
+      {
+        "src": "pics/Films/ShreePundalik/1.jpg",
+        "alt": "Shree Pundalik (1912) Poster"
+      },
+      {
+        "src": "pics/Films/ShreePundalik/2.jpg",
+        "alt": "Shree Pundalik (1912) Banner Still"
+      }
+    ],
+    "ratings": [],
+    "cast": [
+      {
+        "actor": "Dadasaheb Torne",
+        "role": "Director & Producer",
+        "description": ""
+      },
+      {
+        "actor": "N. G. Chitre",
+        "role": "Co-Producer & Co-Writer",
+        "description": ""
+      },
+      {
+        "actor": "P. R. Tipnis",
+        "role": "Co-Producer",
+        "description": ""
+      },
+      {
+        "actor": "Ramrao Kirtikar",
+        "role": "Playwright (Original Stage Play)",
+        "description": ""
+      },
+      {
+        "actor": "Johnson",
+        "role": "Cinematographer",
+        "description": ""
+      },
+      {
+        "actor": "Sangit Mandali Stage Troupe",
+        "role": "Performing Cast (Filmed Stage Play)",
+        "description": ""
+      }
+    ],
+    "bookings": [],
+    "watchOnline": [],
+    "music": [],
+    "officialWebsite": "",
+    "socials": [],
+    "videos": [],
+    "boxOffice": {
+      "budget": "Not officially recorded",
+      "worldwideGross": "Not officially recorded (Ran for 2 weeks at Coronation Cinematograph, Bombay)",
+      "verdict": "Commercial Success",
+      "lastUpdated": "December 21, 2026",
+      "source": "Wikipedia"
+    },
+    "awards": [],
+    "articles": [
+      {
+        "headline": "Shree Pundalik, India's first feature film: Some facts",
+        "url": "https://www.indiatoday.in/education-today/gk-and-current-affairs/story/shree-pundalik-indias-first-feature-film-some-facts-253495-2015-05-18",
+        "author": "India Today",
+        "date": "May 18, 2015",
+        "section": "News"
+      }
+    ],
+    "similar": [],
+    "filePath": "ShreePundalik.html",
+    "watchOnlineNote": "No Archives for the movie exists — Shree Pundalik (1912) is considered a lost film with no surviving prints or digital archives."
+  },
+  {
+    "id": "RajaHarishchandra",
+    "slug": "RajaHarishchandra",
+    "type": "movie",
+    "category": "Indian",
+    "score": 6,
+    "filename": "RajaHarishchandra.html",
+    "fileName": "RajaHarishchandra.html",
+    "aliases": [
+      "Raja Harishchandra",
+      "Dadasaheb Phalke",
+      "Raja Harishchandra 1913",
+      "First Indian Feature Film"
+    ],
+    "title": "Raja Harishchandra",
+    "metaTitle": "Raja Harishchandra (1913) All Ratings, Cast, Full Movie, News and Box Office — OakShow",
+    "description": "Raja Harishchandra (1913) is a landmark Indian silent feature film directed, produced, written, and edited by Dadasaheb Phalke, widely recognized as the beginning of Indian feature filmmaking. Released on 21 April 1913 with a listed running time of about 40 minutes, it adapts the legend of King Harishchandra, who sacrifices his kingdom, family, and freedom to honor a vow to the sage Vishwamitra.",
+    "plot": "The righteous King Harishchandra of Ayodhya (Dattatraya Damodar Dabke) inadvertently interrupts a penance performed by the fiery sage Vishwamitra (Gajanan Vasudev Sane) while hunting in the forest. To appease the sage and uphold his sacred pledge of absolute truthfulness, Harishchandra surrenders his entire kingdom and goes into exile with his devoted wife Queen Taramati (Anna Salunke) and young son Prince Rohitashva (Bhalachandra Phalke). Tested relentlessly by poverty, servitude, the tragic death of Rohitashva from a snakebite, and a false accusation against Taramati, Harishchandra refuses to compromise his integrity even while working at a cremation ground. Moved by his unshakeable devotion to truth, Lord Shiva appears, restores Rohitashva to life, and returns Harishchandra's crown and kingdom.",
+    "language": "Marathi (Silent)",
+    "releaseDate": "April 21, 1913",
+    "year": "1913",
+    "status": "released",
+    "genre": "Mythology, Drama, History",
+    "duration": "40min",
+    "director": "Dadasaheb Phalke",
+    "basedOn": "The legend of King Harishchandra from the Ramayana and Mahabharata",
+    "wikipedia": "https://en.wikipedia.org/wiki/Raja_Harishchandra",
+    "imdb": "https://www.imdb.com/title/tt0003311/",
+    "poster": "pics/Films/RajaHarishchandra/1.jpg",
+    "banner": "pics/Films/RajaHarishchandra/2.jpg",
+    "gallery": [
+      {
+        "src": "pics/Films/RajaHarishchandra/1.jpg",
+        "alt": "Raja Harishchandra (1913) Official Poster"
+      },
+      {
+        "src": "pics/Films/RajaHarishchandra/2.jpg",
+        "alt": "Raja Harishchandra (1913) Banner Still"
+      }
+    ],
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "6/10",
+        "url": "https://oakshow.in/RajaHarishchandra.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-safe.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "5.9/10",
+        "url": "https://www.imdb.com/title/tt0003311/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Letterboxd",
+        "score": "3.3/5",
+        "url": "https://letterboxd.com/film/raja-harishchandra/",
+        "icon": "pics/RatingSiteLogos/letterboxd.png"
+      }
+    ],
+    "cast": [
+      {
+        "actor": "Dattatraya Damodar Dabke",
+        "role": "Raja Harishchandra",
+        "description": ""
+      },
+      {
+        "actor": "Anna Salunke",
+        "role": "Queen Taramati",
+        "description": ""
+      },
+      {
+        "actor": "Bhalachandra Phalke",
+        "role": "Prince Rohitashva",
+        "description": ""
+      },
+      {
+        "actor": "Gajanan Vasudev Sane",
+        "role": "Sage Vishwamitra",
+        "description": ""
+      },
+      {
+        "actor": "Dattatreya Kshirsagar",
+        "role": "Supporting Cast",
+        "description": ""
+      },
+      {
+        "actor": "Dattatreya Telang",
+        "role": "Supporting Cast",
+        "description": ""
+      },
+      {
+        "actor": "Ganpat G. Shinde",
+        "role": "Supporting Cast",
+        "description": ""
+      },
+      {
+        "actor": "Vishnu Hari Aundhkar",
+        "role": "Supporting Cast",
+        "description": ""
+      }
+    ],
+    "bookings": [],
+    "watchOnline": [
+      {
+        "provider": "YouTube",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=QTCrP31V0iQ",
+        "icon": "pics/WatchOnline/youtube.png",
+        "lang": "Silent (Marathi & English Intertitles)",
+        "label": "Watch Surviving Film on YouTube"
+      }
+    ],
+    "music": [],
+    "officialWebsite": "",
+    "socials": [],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=QTCrP31V0iQ",
+        "youtubeId": "QTCrP31V0iQ",
+        "title": "Raja Harishchandra (1913) — Full Surviving Film"
+      }
+    ],
+    "boxOffice": {
+      "budget": "₹15,000 (in 1913)",
+      "worldwideGross": "₹47,000+ (Ran for 23 days at Coronation Cinematograph, Bombay)",
+      "verdict": "Commercial Success (Landmark Box Office Hit)",
+      "lastUpdated": "December 21, 2026",
+      "source": "Wikipedia"
+    },
+    "awards": [],
+    "articles": [
+      {
+        "headline": "Raja Harishchandra (1913) — Archival Collection",
+        "url": "https://publicdomainreview.org/collection/raja-harishchandra-1913/",
+        "author": "The Public Domain Review",
+        "date": "Archival Feature",
+        "section": "News"
+      },
+      {
+        "headline": "How Raja Harishchandra Became India's First Film Against All Odds",
+        "url": "https://www.news18.com/movies/bollywood/how-raja-harishchandra-became-indias-first-film-against-all-odds-ws-l-10047066.html",
+        "author": "News18",
+        "date": "2026",
+        "section": "News"
+      },
+      {
+        "headline": "Indian Cinema Turns 113: How Dadasaheb Phalke Invented Film Marketing and Started the Practice of Press Screenings in India",
+        "url": "https://www.bollywoodhungama.com/news/features/indian-cinema-turns-113-how-dadasaheb-phalke-invented-film-marketing-and-started-the-practice-of-press-screenings-in-india/",
+        "author": "Bollywood Hungama",
+        "date": "May 2026",
+        "section": "News"
+      }
+    ],
+    "similar": [],
+    "filePath": "RajaHarishchandra.html"
   }
 ]

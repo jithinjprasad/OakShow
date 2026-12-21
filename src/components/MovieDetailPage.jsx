@@ -1601,6 +1601,21 @@ export default function MovieDetailPage({
               </div>
             )}
 
+            {watchOnlineList.length === 0 && movie.watchOnlineNote && (
+              <div className="section-block">
+                <div className="section-header-row">
+                  <div className="section-title-wrap">
+                    <Tv2 size={20} className="text-cyan" />
+                    <h2>Where to Watch</h2>
+                  </div>
+                </div>
+                <div className="empty-state-card glass-panel">
+                  <Tv2 size={28} className="text-muted" />
+                  <p>{movie.watchOnlineNote}</p>
+                </div>
+              </div>
+            )}
+
             {/* Download / Listen To All Songs (Music & Soundtracks) - Top 3 Preview */}
             {musicList.length > 0 && (
               <div className="section-block">
@@ -1975,7 +1990,7 @@ export default function MovieDetailPage({
               ) : (
                 <div className="empty-state-card glass-panel">
                   <Tv2 size={36} className="text-muted" />
-                  <p>Streaming availability will be updated shortly.</p>
+                  <p>{movie.watchOnlineNote || 'Streaming availability will be updated shortly.'}</p>
                 </div>
               )}
             </div>

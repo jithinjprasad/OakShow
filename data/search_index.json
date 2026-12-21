@@ -1,5 +1,71 @@
 [
   {
+    "id": "RajaHarishchandra",
+    "title": "Raja Harishchandra",
+    "type": "movie",
+    "category": "Indian",
+    "genre": "Mythology, Drama, History",
+    "language": "Marathi (Silent)",
+    "year": "1913",
+    "poster": "pics/Films/RajaHarishchandra/1.jpg",
+    "filename": "RajaHarishchandra.html",
+    "aliases": [
+      "Raja Harishchandra",
+      "Dadasaheb Phalke",
+      "Raja Harishchandra 1913"
+    ]
+  },
+  {
+    "id": "ShreePundalik",
+    "title": "Shree Pundalik",
+    "type": "movie",
+    "category": "Indian",
+    "genre": "Devotional, Drama, History",
+    "language": "Marathi (Silent)",
+    "year": "1912",
+    "poster": "pics/Films/ShreePundalik/1.jpg",
+    "filename": "ShreePundalik.html",
+    "aliases": [
+      "Shree Pundalik",
+      "Pundalik",
+      "Pundlik",
+      "Dadasaheb Torne"
+    ]
+  },
+  {
+    "id": "ATriptotheMoon",
+    "title": "A Trip to the Moon (Le Voyage dans la Lune)",
+    "type": "movie",
+    "category": "International",
+    "genre": "Sci-Fi, Adventure, Fantasy, Short",
+    "language": "French (Silent)",
+    "year": "1902",
+    "poster": "pics/Films/ATriptotheMoon/1.jpg",
+    "filename": "ATriptotheMoon.html",
+    "aliases": [
+      "A Trip to the Moon",
+      "Le Voyage dans la Lune",
+      "Georges Melies",
+      "Georges Méliès"
+    ]
+  },
+  {
+    "id": "TheStoryoftheKellyGang",
+    "title": "The Story of the Kelly Gang – World's first feature film",
+    "type": "movie",
+    "category": "International",
+    "genre": "Biography, Crime, Drama, History, Western",
+    "language": "English (Silent)",
+    "year": "1906",
+    "poster": "pics/Films/TheStoryoftheKellyGang/1.jpg",
+    "filename": "TheStoryoftheKellyGang.html",
+    "aliases": [
+      "The Story of the Kelly Gang",
+      "Kelly Gang",
+      "World's first feature film"
+    ]
+  },
+  {
     "id": "EbenezerAChristmasCarol",
     "title": "Ebenezer: A Christmas Carol",
     "type": "movie",
@@ -4716,13 +4782,17 @@
   },
   {
     "id": "2point0",
-    "title": "2.0 (film)",
+    "title": "2.0",
     "type": "movie",
     "category": "Indian",
-    "genre": "Sci-Fi",
-    "language": "Tamil,Hindi",
+    "genre": "Sci-Fi, Action, Fantasy, Thriller",
+    "language": "Tamil, Hindi, Telugu",
     "year": "2018",
-    "poster": "pics/Films/2.0/2.jpg"
+    "poster": "pics/Films/2.0/1.jpg",
+    "director": "S. Shankar",
+    "status": "released",
+    "score": 8,
+    "keywords": "2.0 2 point 0 Robot 2 Enthiran 2 Rajinikanth Akshay Kumar Amy Jackson Shankar AR Rahman Chitti Vaseegaran Pakshi Rajan sci-fi action Tamil Hindi Prime Video 2018"
   },
   {
     "id": "AbrahaminteSanthathikal",
@@ -6466,13 +6536,17 @@
   },
   {
     "id": "BaahubaliTheConclusion",
-    "title": "Baahubali: The Conclusion",
+    "title": "Baahubali 2: The Conclusion",
     "type": "movie",
     "category": "Indian",
-    "genre": "Epic Historical Fantasy",
-    "language": "Telugu Tamil Malyalam Hindi",
+    "genre": "Epic, Historical, Action, Fantasy, Drama",
+    "language": "Telugu, Tamil, Malayalam, Hindi",
     "year": "2017",
-    "poster": "pics/Films/Baahubali%20The%20Conclusion/1.jpg"
+    "poster": "pics/Films/Baahubali The Conclusion/1.jpg",
+    "director": "S. S. Rajamouli",
+    "status": "released",
+    "score": 9.4,
+    "keywords": "Baahubali 2 Baahubali The Conclusion Bahubali Prabhas Rana Daggubati Anushka Shetty Tamannaah Ramya Krishna Sathyaraj Kattappa SS Rajamouli MM Keeravani Telugu Tamil Hindi Malayalam epic fantasy Netflix 2017"
   },
   {
     "id": "VikramVedha",
@@ -9639,10 +9713,14 @@
     "title": "Dangal",
     "type": "movie",
     "category": "Indian",
-    "genre": "Bio-Pic",
+    "genre": "Biopic, Sports, Drama",
     "language": "Hindi",
     "year": "2016",
-    "poster": "pics/Films/Dangal/1.jpg"
+    "poster": "pics/Films/Dangal/1.jpg",
+    "director": "Nitesh Tiwari",
+    "status": "released",
+    "score": 9.8,
+    "keywords": "Dangal Aamir Khan Nitesh Tiwari Fatima Sana Shaikh Sanya Malhotra Zaira Wasim Sakshi Tanwar Mahavir Singh Phogat Geeta Babita wrestling biopic sports Hindi Netflix highest grossing Indian film 2016"
   },
   {
     "id": "Moonlight",

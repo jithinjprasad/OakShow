@@ -1886,5 +1886,85 @@
       "author": "OakShow"
     },
     "filename": "OakShowNews.html"
+  },
+  {
+    "id": "the-story-of-the-kelly-gang-news-1",
+    "movieId": "TheStoryoftheKellyGang",
+    "movieTitle": "The Story of the Kelly Gang – World's first feature film",
+    "title": "The Story of the Kelly Gang rewatched – the world's first feature-length film",
+    "source": "The Guardian",
+    "date": "March 6, 2016",
+    "url": "https://www.theguardian.com/film/2016/mar/06/the-story-of-the-kelly-gang-rewatched-the-worlds-first-feature-length-film",
+    "category": "International"
+  },
+  {
+    "id": "a-trip-to-the-moon-news-1",
+    "movieId": "ATriptotheMoon",
+    "movieTitle": "A Trip to the Moon (Le Voyage dans la Lune)",
+    "title": "How Georges Méliès' A Trip to the Moon Became the First Sci-Fi Film and Changed Cinema Forever (1902)",
+    "source": "Open Culture",
+    "date": "November 2024",
+    "url": "https://www.openculture.com/2024/11/how-georges-melies-a-trip-to-the-moon-became-the-first-sci-fi-film-changed-cinema-forever-1902.html",
+    "category": "International"
+  },
+  {
+    "id": "a-trip-to-the-moon-news-2",
+    "movieId": "ATriptotheMoon",
+    "movieTitle": "A Trip to the Moon (Le Voyage dans la Lune)",
+    "title": "Classic Films That Defined Sci-Fi Genre History",
+    "source": "TheCollector",
+    "date": "2024",
+    "url": "https://www.thecollector.com/classic-films-defined-sci-fi-genre-history/",
+    "category": "International"
+  },
+  {
+    "id": "a-trip-to-the-moon-news-3",
+    "movieId": "ATriptotheMoon",
+    "movieTitle": "A Trip to the Moon (Le Voyage dans la Lune)",
+    "title": "124 Years Ago Today, a Rocket Hit the Moon's Eye — Now Ranked Among the Greatest Films of the 20th Century",
+    "source": "Men's Journal",
+    "date": "September 1, 2026",
+    "url": "https://www.mensjournal.com/entertainment/124-years-ago-today-a-rocket-hit-the-moons-eye-now-ranked-among-the-greatest-films-of-the-20th-century",
+    "category": "International"
+  },
+  {
+    "id": "shree-pundalik-news-1",
+    "movieId": "ShreePundalik",
+    "movieTitle": "Shree Pundalik",
+    "title": "Shree Pundalik, India's first feature film: Some facts",
+    "source": "India Today",
+    "date": "May 18, 2015",
+    "url": "https://www.indiatoday.in/education-today/gk-and-current-affairs/story/shree-pundalik-indias-first-feature-film-some-facts-253495-2015-05-18",
+    "category": "Indian"
+  },
+  {
+    "id": "raja-harishchandra-news-1",
+    "movieId": "RajaHarishchandra",
+    "movieTitle": "Raja Harishchandra",
+    "title": "Raja Harishchandra (1913) — Archival Collection",
+    "source": "The Public Domain Review",
+    "date": "Archival Feature",
+    "url": "https://publicdomainreview.org/collection/raja-harishchandra-1913/",
+    "category": "Indian"
+  },
+  {
+    "id": "raja-harishchandra-news-2",
+    "movieId": "RajaHarishchandra",
+    "movieTitle": "Raja Harishchandra",
+    "title": "How Raja Harishchandra Became India's First Film Against All Odds",
+    "source": "News18",
+    "date": "2026",
+    "url": "https://www.news18.com/movies/bollywood/how-raja-harishchandra-became-indias-first-film-against-all-odds-ws-l-10047066.html",
+    "category": "Indian"
+  },
+  {
+    "id": "raja-harishchandra-news-3",
+    "movieId": "RajaHarishchandra",
+    "movieTitle": "Raja Harishchandra",
+    "title": "Indian Cinema Turns 113: How Dadasaheb Phalke Invented Film Marketing and Started the Practice of Press Screenings in India",
+    "source": "Bollywood Hungama",
+    "date": "May 2026",
+    "url": "https://www.bollywoodhungama.com/news/features/indian-cinema-turns-113-how-dadasaheb-phalke-invented-film-marketing-and-started-the-practice-of-press-screenings-in-india/",
+    "category": "Indian"
   }
 ]
