@@ -11,7 +11,8 @@
     "director": "Ti West",
     "poster": "pics/Films/EbenezerAChristmasCarol/1.jpg",
     "filename": "EbenezerAChristmasCarol.html",
-    "keywords": "Ebenezer A Christmas Carol Scrooge Johnny Depp Rupert Grint Ian McKellen Daisy Ridley Sam Claflin Andrea Riseborough Tramell Tillman Ti West Charles Dickens Paramount Prime Video gothic holiday fantasy horror 2026"
+    "keywords": "Ebenezer A Christmas Carol Scrooge Johnny Depp Rupert Grint Ian McKellen Daisy Ridley Sam Claflin Andrea Riseborough Tramell Tillman Ti West Charles Dickens Paramount Prime Video gothic holiday fantasy horror 2026",
+    "score": 6
   },
   {
     "id": "RayGunn",
@@ -25,7 +26,8 @@
     "director": "Brad Bird",
     "poster": "pics/Films/RayGunn/1.jpg",
     "filename": "RayGunn.html",
-    "keywords": "Ray Gunn RayGunn Brad Bird Sam Rockwell Scarlett Johansson Tom Waits Matt Berry Bobby Cannavale Alan Tudyk Michelle Rodriguez Michael Giacchino Skydance Animation Netflix animated sci-fi noir detective 2026"
+    "keywords": "Ray Gunn RayGunn Brad Bird Sam Rockwell Scarlett Johansson Tom Waits Matt Berry Bobby Cannavale Alan Tudyk Michelle Rodriguez Michael Giacchino Skydance Animation Netflix animated sci-fi noir detective 2026",
+    "score": 8
   },
   {
     "id": "F1TheMovie",
@@ -54,7 +56,8 @@
     "director": "Nitin Kakkar",
     "poster": "pics/Films/Awarapan2/1.jpg",
     "filename": "Awarapan2.html",
-    "keywords": "Awarapan 2 Awarapan2 Emraan Hashmi Disha Patani Shabana Azmi Suvinder Vicky Nitin Kakkar Vishesh Bhatt Vishesh Films Mithoon Amaal Mallik Arijit Singh Tera Mera Rishta Yeh Awarapan Ve Junoon Hindi Bollywood action thriller sequel Prime Video 2026"
+    "keywords": "Awarapan 2 Awarapan2 Emraan Hashmi Disha Patani Shabana Azmi Suvinder Vicky Nitin Kakkar Vishesh Bhatt Vishesh Films Mithoon Amaal Mallik Arijit Singh Tera Mera Rishta Yeh Awarapan Ve Junoon Hindi Bollywood action thriller sequel Prime Video 2026",
+    "score": 6
   },
   {
     "id": "Awarapan",
@@ -187,7 +190,8 @@
         "url": "https://www.commonsensemedia.org/movie-reviews/dune-part-three",
         "icon": "pics/RatingSiteLogos/common-sense-media.png"
       }
-    ]
+    ],
+    "score": 8
   },
   {
     "id": "DunePartTwo",

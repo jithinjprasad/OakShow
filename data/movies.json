@@ -39,6 +39,12 @@
     ],
     "ratings": [
       {
+        "source": "OakShow",
+        "score": "6/10",
+        "url": "https://oakshow.in/EbenezerAChristmasCarol.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-safe.png"
+      },
+      {
         "source": "IMDb",
         "score": "7.2/10",
         "url": "https://www.imdb.com/title/tt38773219/",
@@ -224,13 +230,13 @@
       }
     ],
     "boxOffice": {
-      "worldwideGross": "$142.4 million",
+      "worldwideGross": "$150.4 million",
       "domesticGross": "$61.7 million",
       "overseasGross": "$80.7 million",
       "budget": "$38 million",
       "verdict": "Commercial Success",
-      "lastUpdated": "December 19, 2026",
-      "source": "Wikipedia / The Numbers"
+      "lastUpdated": "December 21, 2026",
+      "source": "Wikipedia / Box Office Mojo / The Numbers"
     },
     "awards": [],
     "articles": [
@@ -299,7 +305,8 @@
         "poster": "pics/Films/Alice Through the Looking Glass/4.jpg"
       }
     ],
-    "filePath": "E:/OakShow/EbenezerAChristmasCarol.html"
+    "filePath": "E:/OakShow/EbenezerAChristmasCarol.html",
+    "score": 6
   },
   {
     "id": "RayGunn",
@@ -335,6 +342,12 @@
       }
     ],
     "ratings": [
+      {
+        "source": "OakShow",
+        "score": "8/10",
+        "url": "https://oakshow.in/RayGunn.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png"
+      },
       {
         "source": "IMDb",
         "score": "7.6/10",
@@ -644,7 +657,8 @@
         "poster": "pics/Films/HowtoTrainYourDragonTheHiddenWorld/2.jpg"
       }
     ],
-    "filePath": "E:/OakShow/RayGunn.html"
+    "filePath": "E:/OakShow/RayGunn.html",
+    "score": 8
   },
   {
     "id": "F1TheMovie",
@@ -1182,6 +1196,12 @@
     ],
     "ratings": [
       {
+        "source": "OakShow",
+        "score": "6/10",
+        "url": "https://oakshow.in/Awarapan2.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-safe.png"
+      },
+      {
         "source": "IMDb",
         "score": "5.8/10",
         "url": "https://www.imdb.com/title/tt36300841/",
@@ -1449,7 +1469,8 @@
         "poster": "pics/Films/KabirSingh/2.jpg"
       }
     ],
-    "filePath": "E:/OakShow/Awarapan2.html"
+    "filePath": "E:/OakShow/Awarapan2.html",
+    "score": 6
   },
   {
     "id": "Awarapan",
@@ -2846,13 +2867,13 @@
     "score": 6,
     "duration": "2hr 30min",
     "boxOffice": {
-      "worldwideGross": "$533 million",
-      "domesticGross": "$180 million",
-      "overseasGross": "$353 million",
+      "worldwideGross": "$975 million",
+      "domesticGross": "$365 million",
+      "overseasGross": "$610 million",
       "budget": "$400–500 million",
-      "verdict": "In Theatres / Global Opening Run",
-      "lastUpdated": "December 19, 2026",
-      "source": "Wikipedia / The Numbers"
+      "verdict": "Commercial Success / Blockbuster ($975M Global Opening)",
+      "lastUpdated": "December 21, 2026",
+      "source": "Wikipedia / Box Office Mojo / The Numbers"
     }
   },
   {
@@ -2899,8 +2920,190 @@
         "alt": "Dune: Part Three Official Key Art Banner"
       }
     ],
-    "awards": [],
+    "awards": [
+      {
+        "organization": "Chicago Film Critics Association",
+        "year": "2026",
+        "wins": [
+          {
+            "category": "Best Use of Visual Effects",
+            "recipient": "Dune: Part Three"
+          }
+        ],
+        "nominations": [
+          {
+            "category": "Best Costume Design",
+            "recipient": "Jacqueline West"
+          },
+          {
+            "category": "Best Art Direction / Production Design",
+            "recipient": "Dune: Part Three"
+          }
+        ]
+      },
+      {
+        "organization": "Golden Trailer Awards",
+        "year": "2026",
+        "wins": [
+          {
+            "category": "Best Original Score",
+            "recipient": "Warner Bros. / Jax"
+          }
+        ],
+        "nominations": [
+          {
+            "category": "Best Fantasy/Adventure",
+            "recipient": "Warner Bros. / Jax"
+          },
+          {
+            "category": "Best Summer 2026 Blockbuster Trailer",
+            "recipient": "Warner Bros. / Jax"
+          }
+        ]
+      },
+      {
+        "organization": "Critics' Choice Movie Awards",
+        "year": "2027",
+        "wins": [],
+        "nominations": [
+          {
+            "category": "Best Picture",
+            "recipient": "Dune: Part Three"
+          },
+          {
+            "category": "Best Director",
+            "recipient": "Denis Villeneuve"
+          },
+          {
+            "category": "Best Adapted Screenplay",
+            "recipient": "Denis Villeneuve & Brian K. Vaughan"
+          },
+          {
+            "category": "Best Cinematography",
+            "recipient": "Linus Sandgren"
+          },
+          {
+            "category": "Best Editing",
+            "recipient": "Joe Walker"
+          },
+          {
+            "category": "Best Costume Design",
+            "recipient": "Jacqueline West"
+          },
+          {
+            "category": "Best Production Design",
+            "recipient": "Patrice Vermette & Shane Vieau"
+          },
+          {
+            "category": "Best Hair and Makeup",
+            "recipient": "Heike Merker, Love Larson & Eva von Bahr"
+          },
+          {
+            "category": "Best Sound",
+            "recipient": "Gareth John, Richard King, Ron Bartlett, Doug Hemphill & Clint Bennett"
+          },
+          {
+            "category": "Best Visual Effects",
+            "recipient": "Paul Lambert, Mag Sarnowska, Eric Barba & Gerd Nefzer"
+          },
+          {
+            "category": "Best Stunt Design",
+            "recipient": "Lee Morrison & Roger Yuan"
+          }
+        ]
+      },
+      {
+        "organization": "Golden Globe Awards",
+        "year": "2027",
+        "wins": [],
+        "nominations": [
+          {
+            "category": "Best Original Score",
+            "recipient": "Hans Zimmer"
+          }
+        ]
+      },
+      {
+        "organization": "Astra Film Awards",
+        "year": "2027",
+        "wins": [],
+        "nominations": [
+          {
+            "category": "Best Picture – Drama",
+            "recipient": "Dune: Part Three"
+          },
+          {
+            "category": "Best Director",
+            "recipient": "Denis Villeneuve"
+          },
+          {
+            "category": "Best Book-to-Screen Adaptation",
+            "recipient": "Dune: Part Three"
+          },
+          {
+            "category": "Best Cinematography (Creative Arts)",
+            "recipient": "Linus Sandgren"
+          },
+          {
+            "category": "Best Score (Creative Arts)",
+            "recipient": "Hans Zimmer"
+          },
+          {
+            "category": "Best Production Design (Creative Arts)",
+            "recipient": "Patrice Vermette"
+          },
+          {
+            "category": "Best Visual Effects (Creative Arts)",
+            "recipient": "Dune: Part Three"
+          }
+        ]
+      },
+      {
+        "organization": "Washington D.C. Area Film Critics Association",
+        "year": "2026",
+        "wins": [],
+        "nominations": [
+          {
+            "category": "Best Cinematography",
+            "recipient": "Linus Sandgren"
+          },
+          {
+            "category": "Best Original Score",
+            "recipient": "Hans Zimmer"
+          },
+          {
+            "category": "Best Production Design",
+            "recipient": "Patrice Vermette & Shane Vieau"
+          },
+          {
+            "category": "Best Sound Design/Editing",
+            "recipient": "Dune: Part Three"
+          }
+        ]
+      },
+      {
+        "organization": "New York Film Critics Online",
+        "year": "2026",
+        "wins": [],
+        "nominations": [
+          {
+            "category": "Best Supporting Actress",
+            "recipient": "Anya Taylor-Joy"
+          },
+          {
+            "category": "Best Cinematography",
+            "recipient": "Linus Sandgren"
+          }
+        ]
+      }
+    ],
     "ratings": [
+      {
+        "source": "OakShow",
+        "score": "8/10",
+        "url": "https://oakshow.in/DunePartThree.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png"
+      },
       {
         "source": "IMDb",
         "score": "7.9/10",
@@ -3227,14 +3430,15 @@
     "imdb": "https://www.imdb.com/title/tt31378509/",
     "filePath": "E:/OakShow/DunePartThree.html",
     "boxOffice": {
-      "worldwideGross": "$92.4 million",
-      "domesticGross": "$40 million",
-      "overseasGross": "$52.4 million",
-      "budget": "$250–270 million",
-      "verdict": "In Theatres / Global Opening Run",
-      "lastUpdated": "December 19, 2026",
-      "source": "Wikipedia / The Numbers"
-    }
+      "worldwideGross": "$181 million",
+      "domesticGross": "$78 million",
+      "overseasGross": "$103 million",
+      "budget": "$250 million",
+      "verdict": "In Theatres / Opening Weekend ($181M Global Debut)",
+      "lastUpdated": "December 21, 2026",
+      "source": "Wikipedia / Box Office Mojo / The Numbers"
+    },
+    "score": 8
   },
   {
     "id": "DunePartTwo",
@@ -5755,14 +5959,15 @@
     "editor": "Praveen Prabhakar",
     "musicDirector": "Mujeeb Majeed",
     "boxOffice": {
-      "worldwideGross": "₹60.97 crore (11 Days)",
+      "budget": "₹10 crore",
+      "worldwideGross": "₹69.15–110 crore (18 Days)",
       "openingDay": "₹3.00 crore (India Net)",
-      "indiaNet": "₹29.85 crore (11 Days)",
-      "indiaGross": "₹34.77 crore",
-      "overseas": "₹26.20 crore",
-      "verdict": "Running in Theatres",
-      "lastUpdated": "December 14, 2026",
-      "source": "Wikipedia / Sacnilk"
+      "indiaNet": "₹34.29 crore (18 Days)",
+      "indiaGross": "₹39.90 crore",
+      "overseas": "₹29.25 crore",
+      "verdict": "Commercial Success / Blockbuster",
+      "lastUpdated": "December 21, 2026",
+      "source": "Wikipedia / Sacnilk / Zoom TV"
     },
     "poster": "pics/Films/MayanChapter1BeyondtheShadows/1.jpg",
     "banner": "pics/Films/MayanChapter1BeyondtheShadows/2.jpg",
@@ -6044,14 +6249,14 @@
     "musicDirector": "Ajay–Atul",
     "budget": "₹120–140 crore",
     "boxOffice": {
-      "budget": "₹120–140 crore",
-      "worldwideGross": "₹114.39 crore (10 Days)",
+      "budget": "₹65 crore",
+      "worldwideGross": "₹160.89 crore (17 Days)",
       "openingDay": "₹6.15 crore (India Net)",
-      "indiaNet": "₹86.00 crore (10 Days)",
-      "indiaGross": "₹102.39 crore",
-      "overseas": "₹12.00 crore",
-      "verdict": "Running in Theatres",
-      "lastUpdated": "December 14, 2026",
+      "indiaNet": "₹122.00 crore (17 Days)",
+      "indiaGross": "₹144.89 crore",
+      "overseas": "₹16.00 crore",
+      "verdict": "Commercial Success / Super Hit",
+      "lastUpdated": "December 21, 2026",
       "source": "Wikipedia / Sacnilk / Bollywood Hungama"
     },
     "poster": "pics/Films/Eetha/1.jpg",
