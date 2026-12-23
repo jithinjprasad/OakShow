@@ -3124,12 +3124,12 @@
     "filename": "King100.html",
     "fileName": "King100.html",
     "title": "King 100",
-    "metaTitle": "King 100 (2026) Telugu Upcoming Movie — Release Date, Cast, Teasers, Music, Bookings and News — OakShow",
-    "description": "King 100 is an upcoming 2026 Telugu action drama marking Nagarjuna Akkineni's landmark 100th film, directed by Ra. Karthik, produced by Annapurna Studios, with music by Devi Sri Prasad and starring Tabu, Ashok Selvan, and Aishwarya Rajesh.",
+    "metaTitle": "King 100 (2027) Telugu Upcoming Movie — Release Date, Cast, Teasers, Songs, Music, Bookings and News — OakShow",
+    "description": "King 100 is an upcoming 2027 Telugu action drama marking Nagarjuna Akkineni's landmark 100th film, directed by Ra. Karthik, produced by Annapurna Studios, with music by Devi Sri Prasad and starring Tabu, Ashok Selvan, and Aishwarya Rajesh.",
     "plot": "Nagarjuna Akkineni's milestone 100th feature film, King 100 is a high-octane commercial action-drama with political thriller undertones. Spanning multiple phases of its protagonist's rags-to-riches journey amid power struggles and a massive financial scam, the film reunites Nagarjuna with Tabu (as fierce political leader Mahanthi Jhansi Rani) after 28 years.",
     "language": "Telugu",
-    "releaseDate": "December 24, 2026",
-    "year": "2026",
+    "releaseDate": "2027",
+    "year": "2027",
     "status": "upcoming",
     "genre": "Action, Drama, Political Thriller",
     "duration": "",
@@ -3140,11 +3140,11 @@
     "gallery": [
       {
         "src": "pics/Films/King100/1.jpg",
-        "alt": "King 100 (2026) Official Poster"
+        "alt": "King 100 (2027) Official Poster"
       },
       {
         "src": "pics/Films/King100/2.jpg",
-        "alt": "King 100 (2026) Wide Banner Poster"
+        "alt": "King 100 (2027) Wide Banner Poster"
       }
     ],
     "ratings": [],
@@ -3224,6 +3224,11 @@
         "url": "https://www.youtube.com/watch?v=yrhr1rkl6mA",
         "youtubeId": "yrhr1rkl6mA",
         "title": "King 100 — Official Teaser 2"
+      },
+      {
+        "url": "https://youtu.be/ZBA7KNapE50?si=t-jsjCVEDaSiCkLT",
+        "youtubeId": "ZBA7KNapE50",
+        "title": "Nee Chirunavvu — King 100 First Single (Song 1)"
       }
     ],
     "boxOffice": null,
@@ -3285,7 +3290,8 @@
         "poster": "pics/Films/ViswanathandSons/1.jpg"
       }
     ],
-    "filePath": "E:/OakShow/King100.html"
+    "filePath": "King100.html",
+    "imdb": "https://www.imdb.com/title/tt37971318/"
   },
   {
     "id": "Athimanoharam",
