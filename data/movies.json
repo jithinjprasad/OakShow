@@ -1,5 +1,401 @@
 [
   {
+    "id": "SpideManBrandNewDay",
+    "slug": "SpideManBrandNewDay",
+    "type": "movie",
+    "category": "Hollywood",
+    "universe": "marvel",
+    "score": 7,
+    "filename": "SpideManBrandNewDay.html",
+    "fileName": "SpideManBrandNewDay.html",
+    "aliases": [
+      "Spider-Man: Brand New Day",
+      "SpiderManBrandNewDay",
+      "Spider-Man Brand New Day",
+      "Spiderman Brand New Day",
+      "Spider-Man 4",
+      "Brand New Day"
+    ],
+    "title": "Spider-Man: Brand New Day",
+    "metaTitle": "Spider-Man: Brand New Day (2026) All Ratings, Reviews, Cast, Trailers, Watch Online, Awards and Box Office — OakShow",
+    "description": "Spider-Man: Brand New Day is a 2026 Marvel Cinematic Universe superhero film directed by Destin Daniel Cretton and starring Tom Holland. Living in total anonymity after the world forgot Peter Parker, Spider-Man faces a gritty street-level crisis when his evolving powers collide with a dangerous new telepathic threat drawing in the Punisher and the Hulk.",
+    "plot": "In the aftermath of Spider-Man: No Way Home, with Doctor Strange's spell having erased Peter Parker (Tom Holland) from the memories of everyone he loves—including MJ (Zendaya) and Ned Leeds (Jacob Batalon)—Peter throws himself entirely into patrolling New York City as an anonymous street-level hero. Struggling with isolation and overwork, Peter discovers his spider-powers are undergoing an alarming and unpredictable evolution. When a formidable new telepathic threat linked to Jean Grey (Sadie Sink) targets Damage Control and psychically manipulates both Frank Castle / The Punisher (Jon Bernthal) and Bruce Banner / The Hulk (Mark Ruffalo), Peter must confront old ghosts and forge uneasy alliances to save the city and reclaim a piece of his humanity.",
+    "language": "English",
+    "releaseDate": "July 31, 2026",
+    "year": "2026",
+    "status": "released",
+    "genre": "Action, Adventure, Sci-Fi, Superhero",
+    "duration": "2hr 25min",
+    "director": "Destin Daniel Cretton",
+    "basedOn": "Spider-Man by Stan Lee and Steve Ditko (Marvel Comics)",
+    "wikipedia": "https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day",
+    "imdb": "https://www.imdb.com/title/tt22084616/",
+    "poster": "pics/Films/SpideManBrandNewDay/1.jpg",
+    "banner": "pics/Films/SpideManBrandNewDay/2.jpg",
+    "gallery": [
+      {
+        "src": "pics/Films/SpideManBrandNewDay/1.jpg",
+        "alt": "Spider-Man: Brand New Day (2026) Official Poster"
+      },
+      {
+        "src": "pics/Films/SpideManBrandNewDay/2.jpg",
+        "alt": "Spider-Man: Brand New Day (2026) Wide Banner"
+      }
+    ],
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "7/10",
+        "url": "https://oakshow.in/SpideManBrandNewDay.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-safe.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "7.8/10",
+        "url": "https://www.imdb.com/title/tt22084616/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Rotten Tomatoes",
+        "score": "90%",
+        "url": "https://www.rottentomatoes.com/m/spider_man_brand_new_day",
+        "icon": "pics/RatingSiteLogos/rotten-tomatoes-certified-fresh.png"
+      },
+      {
+        "source": "Metacritic",
+        "score": "66/100",
+        "url": "https://www.metacritic.com/movie/spider-man-brand-new-day/",
+        "icon": "pics/RatingSiteLogos/metacritic.png"
+      },
+      {
+        "source": "Hindustan Times",
+        "score": "5/5",
+        "url": "https://www.hindustantimes.com/entertainment/hollywood/spider-man-brand-new-day-review-tom-holland-spins-winner-mcu-grittiest-outing-spellbinding-visuals-zendaya-sadie-sink-101785402038369.html",
+        "icon": "pics/RatingSiteLogos/hindustan-times.png"
+      },
+      {
+        "source": "Common Sense Media",
+        "score": "4/5",
+        "url": "https://www.commonsensemedia.org/movie-reviews/spider-man-brand-new-day",
+        "icon": "pics/RatingSiteLogos/common-sense-media.png"
+      },
+      {
+        "source": "Den of Geek",
+        "score": "4/5",
+        "url": "https://www.denofgeek.com/movies/spider-man-brand-new-day-review-tom-holland/",
+        "icon": "pics/RatingSiteLogos/denofgeek.ico"
+      },
+      {
+        "source": "NDTV",
+        "score": "4/5",
+        "url": "https://www.ndtv.com/entertainment/spider-man-brand-new-day-review-tom-holland-spins-one-of-marvels-strongest-films-in-years-4-stars-11842533",
+        "icon": "pics/RatingSiteLogos/ndtv.ico"
+      },
+      {
+        "source": "IGN",
+        "score": "7/10",
+        "url": "https://www.ign.com/movies/spider-man-brand-new-day",
+        "icon": "pics/RatingSiteLogos/ign.png"
+      },
+      {
+        "source": "India Today",
+        "score": "3.5/5",
+        "url": "https://www.indiatoday.in/movies/reviews/story/spider-man-brand-new-day-review-tom-holland-grounded-sequel-2959430-2026-07-30",
+        "icon": "pics/RatingSiteLogos/india-today.ico"
+      },
+      {
+        "source": "Times of India",
+        "score": "3.5/5",
+        "url": "https://timesofindia.indiatimes.com/entertainment/english/movie-reviews/spider-man-brand-new-day/movie-review/132731388.cms",
+        "icon": "pics/RatingSiteLogos/timesofindia.ico"
+      },
+      {
+        "source": "Roger Ebert",
+        "score": "2.5/4",
+        "url": "https://www.rogerebert.com/reviews/spider-man-brand-new-day-2026-movie-review",
+        "icon": "pics/RatingSiteLogos/rogerebert.ico"
+      },
+      {
+        "source": "The Guardian",
+        "score": "3/5",
+        "url": "https://www.theguardian.com/film/2026/jul/28/spider-man-brand-new-day-review-zendaya-saves-tom-hollands-semi-cronenberg-style-superhero",
+        "icon": "pics/RatingSiteLogos/the-guardian.png"
+      },
+      {
+        "source": "The Indian Express",
+        "score": "2.5/5",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/spider-man-brand-new-day-movie-review-tom-holland-zendaya-film-less-brand-new-day-more-new-branding-day-10810331/",
+        "icon": "pics/RatingSiteLogos/indian-express.png"
+      }
+    ],
+    "cast": [
+      {
+        "actor": "Tom Holland",
+        "role": "Peter Parker / Spider-Man",
+        "description": ""
+      },
+      {
+        "actor": "Zendaya",
+        "role": "Michelle \"MJ\" Jones-Watson",
+        "description": ""
+      },
+      {
+        "actor": "Sadie Sink",
+        "role": "Jean Grey",
+        "description": ""
+      },
+      {
+        "actor": "Jacob Batalon",
+        "role": "Ned Leeds",
+        "description": ""
+      },
+      {
+        "actor": "Jon Bernthal",
+        "role": "Frank Castle / The Punisher",
+        "description": ""
+      },
+      {
+        "actor": "Mark Ruffalo",
+        "role": "Bruce Banner / Hulk",
+        "description": ""
+      },
+      {
+        "actor": "Florence Pugh",
+        "role": "Yelena Belova",
+        "description": ""
+      },
+      {
+        "actor": "Marisa Tomei",
+        "role": "May Parker",
+        "description": ""
+      },
+      {
+        "actor": "Tramell Tillman",
+        "role": "Principal Cast",
+        "description": ""
+      }
+    ],
+    "bookings": [
+      {
+        "provider": "BookMyShow",
+        "url": "https://in.bookmyshow.com/movies/kochi/spider-man-brand-new-day/ET00447840",
+        "icon": "pics/BookngWebSiteLogos/book-my-show.png",
+        "label": "View on BookMyShow",
+        "rank": 1
+      },
+      {
+        "provider": "District",
+        "url": "https://www.district.in/movies/spider-man-brand-new-day-movie-tickets-MV194537?srsltid=AY6E960GaegC2XapfFVlkFLJ0NiPyjDloBqze2iz0jjDXYVG1fa99f1i",
+        "icon": "pics/BookngWebSiteLogos/district.png",
+        "label": "View on District",
+        "rank": 2
+      },
+      {
+        "provider": "Fandango",
+        "url": "https://www.fandango.com/spider-man-brand-new-day-2026-243819/movie-overview",
+        "icon": "pics/BookngWebSiteLogos/fandango.png",
+        "label": "View on Fandango",
+        "rank": 3
+      },
+      {
+        "provider": "Cineworld",
+        "url": "https://www.cineworld.co.uk/films/1000055612-spider-man-brand-new-brand-new-day/?theater=X06X5",
+        "icon": "pics/BookngWebSiteLogos/cineworld.png",
+        "label": "View on Cineworld",
+        "rank": 4
+      }
+    ],
+    "watchOnline": [
+      {
+        "provider": "Netflix",
+        "platform": "Netflix",
+        "url": "https://www.netflix.com/in/title/82647423",
+        "icon": "pics/WatchOnline/netflix.png",
+        "lang": "English, Hindi, Tamil, Telugu",
+        "label": "Watch Spider-Man: Brand New Day on Netflix"
+      },
+      {
+        "provider": "ZEE5",
+        "platform": "ZEE5",
+        "url": "https://www.zee5.com/movies/details/spider-man-brand-new-day/0-0-1z51092295",
+        "icon": "pics/WatchOnline/zee5.png",
+        "lang": "English, Hindi",
+        "label": "Watch Spider-Man: Brand New Day on ZEE5"
+      },
+      {
+        "provider": "Amazon Prime Video",
+        "platform": "Amazon Prime Video",
+        "url": "https://www.primevideo.com/dp/amzn1.dv.gti.7bb04e11-fe7f-4528-bd0e-84d1312f15c5?autoplay=0&ref_=atv_cf_strg_wb",
+        "icon": "pics/WatchOnline/amazon-prime.png",
+        "lang": "English",
+        "label": "Watch Spider-Man: Brand New Day on Prime Video"
+      }
+    ],
+    "music": [
+      {
+        "provider": "Spotify",
+        "url": "https://open.spotify.com/album/3MnzMfSe5sSUh4Ha5EiXM6",
+        "icon": "pics/MusicWebsiteLogos/spotify.png",
+        "label": "Listen to Spider-Man: Brand New Day Soundtrack on Spotify"
+      },
+      {
+        "provider": "Apple Music",
+        "url": "https://music.apple.com/us/album/spider-man-brand-new-day-original-motion-picture-soundtrack/6795223715",
+        "icon": "pics/MusicWebsiteLogos/itunes.png",
+        "label": "Listen to Spider-Man: Brand New Day Soundtrack on Apple Music"
+      },
+      {
+        "provider": "JioSaavn",
+        "url": "https://www.jiosaavn.com/song/brand-new-day-from-spider-man-brand-new-day/Iy4eVwFgVgc",
+        "icon": "pics/MusicWebsiteLogos/saavn.png",
+        "label": "Listen to Brand New Day on JioSaavn"
+      }
+    ],
+    "officialWebsite": "https://spidermanbrandnewday.movie/home/",
+    "socials": [
+      {
+        "platform": "Instagram",
+        "url": "https://www.instagram.com/spidermanmovie/",
+        "icon": "pics/SocialWebsiteLogos/instagram.png"
+      },
+      {
+        "platform": "Facebook",
+        "url": "https://www.facebook.com/SpiderManMovie",
+        "icon": "pics/SocialWebsiteLogos/facebook.png"
+      },
+      {
+        "platform": "X",
+        "url": "https://x.com/SpiderManMovie",
+        "icon": "pics/SocialWebsiteLogos/x.png"
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=8TZMtslA3UY",
+        "youtubeId": "8TZMtslA3UY",
+        "title": "Spider-Man: Brand New Day — Official Main Trailer"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=62bIsvRcPv0",
+        "youtubeId": "62bIsvRcPv0",
+        "title": "Spider-Man: Brand New Day — Official Teaser / Trailer 2"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=P3uI5sLosKU",
+        "youtubeId": "P3uI5sLosKU",
+        "title": "Spider-Man: Brand New Day — Official Trailer 3"
+      }
+    ],
+    "boxOffice": {
+      "budget": "$225 million",
+      "worldwideGross": "$2.415–2.541 billion",
+      "verdict": "Commercial Success / All-Time Blockbuster (Highest-Grossing Film of 2026)",
+      "lastUpdated": "December 23, 2026",
+      "source": "Wikipedia / Box Office Mojo"
+    },
+    "awards": [
+      {
+        "organization": "Golden Globe Awards (84th)",
+        "year": "2027",
+        "wins": [],
+        "nominations": [
+          {
+            "category": "Cinematic and Box Office Achievement",
+            "recipient": "Spider-Man: Brand New Day"
+          }
+        ]
+      }
+    ],
+    "articles": [
+      {
+        "headline": "Spider-Man: Brand New Day Review — Tom Holland",
+        "url": "https://www.denofgeek.com/movies/spider-man-brand-new-day-review-tom-holland/",
+        "author": "Den of Geek",
+        "date": "July 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Spider-Man: Brand New Day review — Tom Holland spins a winner in MCU's grittiest outing with spellbinding visuals",
+        "url": "https://www.hindustantimes.com/entertainment/hollywood/spider-man-brand-new-day-review-tom-holland-spins-winner-mcu-grittiest-outing-spellbinding-visuals-zendaya-sadie-sink-101785402038369.html",
+        "author": "Hindustan Times",
+        "date": "July 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Spider-Man: Brand New Day Review — IGN",
+        "url": "https://www.ign.com/movies/spider-man-brand-new-day",
+        "author": "IGN",
+        "date": "July 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Spider-Man: Brand New Day movie review — Tom Holland & Zendaya film",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/spider-man-brand-new-day-movie-review-tom-holland-zendaya-film-less-brand-new-day-more-new-branding-day-10810331/",
+        "author": "The Indian Express",
+        "date": "July 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Spider-Man: Brand New Day review — Tom Holland grounded sequel",
+        "url": "https://www.indiatoday.in/movies/reviews/story/spider-man-brand-new-day-review-tom-holland-grounded-sequel-2959430-2026-07-30",
+        "author": "India Today",
+        "date": "July 30, 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Spider-Man: Brand New Day review — Tom Holland spins one of Marvel's strongest films in years",
+        "url": "https://www.ndtv.com/entertainment/spider-man-brand-new-day-review-tom-holland-spins-one-of-marvels-strongest-films-in-years-4-stars-11842533",
+        "author": "NDTV",
+        "date": "July 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Spider-Man: Brand New Day (2026) Movie Review",
+        "url": "https://www.rogerebert.com/reviews/spider-man-brand-new-day-2026-movie-review",
+        "author": "Roger Ebert",
+        "date": "July 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Spider-Man: Brand New Day review — Tom Holland and Peter Parker have come of age",
+        "url": "https://www.telegraphindia.com/entertainment/spider-man-brand-new-day-review-tom-holland-and-peter-parker-have-come-of-age/cid/2172478",
+        "author": "The Telegraph India",
+        "date": "July 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Spider-Man: Brand New Day review — Zendaya saves Tom Holland's semi-Cronenberg-style superhero",
+        "url": "https://www.theguardian.com/film/2026/jul/28/spider-man-brand-new-day-review-zendaya-saves-tom-hollands-semi-cronenberg-style-superhero",
+        "author": "The Guardian",
+        "date": "July 28, 2026",
+        "section": "Reviews"
+      }
+    ],
+    "similar": [
+      {
+        "title": "Spider-Man: No Way Home",
+        "link": "SpiderManNoWayHome.html",
+        "poster": "pics/Films/SpiderManNoWayHome/1.jpg"
+      },
+      {
+        "title": "Spider-Man: Far From Home",
+        "link": "SpiderManFarFromHome.html",
+        "poster": "pics/Films/SpiderManFarFromHome/2.jpg"
+      },
+      {
+        "title": "Spider-Man: Homecoming",
+        "link": "SpiderManHomecoming.html",
+        "poster": "pics/Films/Spider-Man%20Homecoming/1.jpg"
+      },
+      {
+        "title": "Avengers: Doomsday",
+        "link": "AvengersDoomsday.html",
+        "poster": "pics/Films/AvengersDoomsday/1.jpg"
+      }
+    ],
+    "filePath": "SpideManBrandNewDay.html"
+  },
+  {
     "id": "TheOdyssey",
     "slug": "TheOdyssey",
     "type": "movie",
@@ -987,6 +1383,11 @@
       }
     ],
     "similar": [
+      {
+        "title": "Spider-Man: Brand New Day",
+        "link": "SpideManBrandNewDay.html",
+        "poster": "pics/Films/SpideManBrandNewDay/1.jpg"
+      },
       {
         "title": "Spider-Man: Far From Home",
         "link": "SpiderManFarFromHome.html",

@@ -1,5 +1,24 @@
 [
   {
+    "id": "SpideManBrandNewDay",
+    "title": "Spider-Man: Brand New Day",
+    "type": "movie",
+    "category": "Hollywood",
+    "genre": "Action, Adventure, Sci-Fi, Superhero",
+    "language": "English",
+    "year": "2026",
+    "poster": "pics/Films/SpideManBrandNewDay/1.jpg",
+    "filename": "SpideManBrandNewDay.html",
+    "aliases": [
+      "Spider-Man: Brand New Day",
+      "SpiderManBrandNewDay",
+      "Spider-Man Brand New Day",
+      "Spiderman Brand New Day",
+      "Spider-Man 4",
+      "Brand New Day"
+    ]
+  },
+  {
     "id": "TheOdyssey",
     "title": "The Odyssey",
     "type": "movie",
