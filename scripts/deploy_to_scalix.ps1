@@ -1,4 +1,4 @@
-param(
+﻿param(
     [string]$Target = ""
 )
 
@@ -96,7 +96,7 @@ else {
         "MatchboxTheMovie.html",
         "HollywoodReleases2026October.html", "Releases2026October.html",
         "Hope2026.html", "StreetFighter2026.html", "TheSocialReckoning.html", "Whalefall.html", "Animals2026.html", "TitansMalayalamMovie.html", "UdtaTeer.html", "Clayface2026.html", "LoveofYourLife.html",
-        "GodzillaMinusOne.html", "GodzillaMinusZero.html", "Scene2026TamilMovie.html", "BachelorPartyDEux.html", "OMOperationMole.html", "HailMaryMalayalam.html", "MaatrubhumiMayWarRestinPeace.html", "Eetha.html", "MayanChapter1BeyondtheShadows.html", "Train2026Movie.html", "TheManwiththeBag.html", "MakkalKaavalan.html", "King2026Film.html", "Bouma.html", "Aaram2026Film.html", "DunePartOne.html", "DunePartTwo.html", "DunePartThree.html", "AvengersDoomsday.html", "Aadu3.html", "Aadu.html", "Athimanoharam.html", "King100.html", "Maanaadu.html", "Awarapan.html", "Awarapan2.html", "F1TheMovie.html", "RayGunn.html", "EbenezerAChristmasCarol.html", "TheStoryoftheKellyGang.html", "ATriptotheMoon.html", "ShreePundalik.html", "RajaHarishchandra.html"
+        "GodzillaMinusOne.html", "GodzillaMinusZero.html", "Scene2026TamilMovie.html", "BachelorPartyDEux.html", "OMOperationMole.html", "HailMaryMalayalam.html", "MaatrubhumiMayWarRestinPeace.html", "Eetha.html", "MayanChapter1BeyondtheShadows.html", "Train2026Movie.html", "TheManwiththeBag.html", "MakkalKaavalan.html", "King2026Film.html", "Bouma.html", "Aaram2026Film.html", "DunePartOne.html", "DunePartTwo.html", "DunePartThree.html", "AvengersDoomsday.html", "Aadu3.html", "Aadu.html", "Athimanoharam.html", "King100.html", "Maanaadu.html", "Awarapan.html", "Awarapan2.html", "F1TheMovie.html", "RayGunn.html", "EbenezerAChristmasCarol.html", "TheStoryoftheKellyGang.html", "ATriptotheMoon.html", "ShreePundalik.html", "RajaHarishchandra.html", "SpiderManNoWayHome.html", "TheOdyssey.html"
     )
     foreach ($rf in $rootHtmls) {
         if (Test-Path "$srcDir\dist\$rf") {
@@ -236,7 +236,9 @@ else {
         @{ Src = "$srcDir\pics\Films\TheStoryoftheKellyGang"; Dest = "$workDir\dist\pics\Films\TheStoryoftheKellyGang" },
         @{ Src = "$srcDir\pics\Films\ATriptotheMoon"; Dest = "$workDir\dist\pics\Films\ATriptotheMoon" },
         @{ Src = "$srcDir\pics\Films\ShreePundalik"; Dest = "$workDir\dist\pics\Films\ShreePundalik" },
-        @{ Src = "$srcDir\pics\Films\RajaHarishchandra"; Dest = "$workDir\dist\pics\Films\RajaHarishchandra" }
+        @{ Src = "$srcDir\pics\Films\RajaHarishchandra"; Dest = "$workDir\dist\pics\Films\RajaHarishchandra" },
+        @{ Src = "$srcDir\pics\Films\SpiderManNoWayHome"; Dest = "$workDir\dist\pics\Films\SpiderManNoWayHome" },
+        @{ Src = "$srcDir\pics\Films\TheOdyssey"; Dest = "$workDir\dist\pics\Films\TheOdyssey" }
     )
 
     foreach ($m in $mediaDirs) {

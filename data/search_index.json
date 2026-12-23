@@ -1,5 +1,39 @@
 [
   {
+    "id": "TheOdyssey",
+    "title": "The Odyssey",
+    "type": "movie",
+    "category": "Hollywood",
+    "genre": "Action, Adventure, Epic, Fantasy, Drama",
+    "language": "English",
+    "year": "2026",
+    "poster": "pics/Films/TheOdyssey/1.jpg",
+    "filename": "TheOdyssey.html",
+    "aliases": [
+      "The Odyssey",
+      "The Odyssey 2026",
+      "Christopher Nolan The Odyssey",
+      "Odyssey"
+    ]
+  },
+  {
+    "id": "SpiderManNoWayHome",
+    "title": "Spider-Man: No Way Home",
+    "type": "movie",
+    "category": "Hollywood",
+    "genre": "Action, Adventure, Sci-Fi, Superhero",
+    "language": "English",
+    "year": "2021",
+    "poster": "pics/Films/SpiderManNoWayHome/1.jpg",
+    "filename": "SpiderManNoWayHome.html",
+    "aliases": [
+      "Spider-Man No Way Home",
+      "Spiderman No Way Home",
+      "Spider-Man 3",
+      "No Way Home"
+    ]
+  },
+  {
     "id": "RajaHarishchandra",
     "title": "Raja Harishchandra",
     "type": "movie",

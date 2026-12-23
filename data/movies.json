@@ -1,5 +1,1016 @@
 [
   {
+    "id": "TheOdyssey",
+    "slug": "TheOdyssey",
+    "type": "movie",
+    "category": "Hollywood",
+    "score": 8.5,
+    "filename": "TheOdyssey.html",
+    "fileName": "TheOdyssey.html",
+    "aliases": [
+      "The Odyssey",
+      "The Odyssey 2026",
+      "Christopher Nolan The Odyssey",
+      "Odyssey"
+    ],
+    "title": "The Odyssey",
+    "metaTitle": "The Odyssey (2026) All Ratings, Reviews, Cast, Trailers, Watch Online, Awards and Box Office — OakShow",
+    "description": "The Odyssey is a 2026 epic mythic action-adventure film written, produced, and directed by Christopher Nolan, adapted from Homer's ancient Greek poem. Shot on IMAX film and starring Matt Damon as Odysseus alongside an ensemble cast, it chronicles the perilous ten-year voyage of the Greek king of Ithaca homeward after the Trojan War.",
+    "plot": "Following the fall of Troy, the cunning Greek king Odysseus (Matt Damon) sets sail across treacherous, god-haunted seas in a desperate bid to return to his island kingdom of Ithaca. Across a grueling ten-year odyssey, Odysseus and his crew confront mythic perils, wrathful deities, and the seductive sorceress Circe (Samantha Morton), aided along the way by the goddess Athena (Zendaya). Back in Ithaca, Odysseus's devoted wife Penelope (Anne Hathaway) fends off relentless suitors vying for the throne while their son Telemachus (Tom Holland) comes of age searching for word of his father—leading to a brutal, fateful reckoning upon Odysseus's homecoming.",
+    "language": "English",
+    "releaseDate": "July 17, 2026",
+    "year": "2026",
+    "status": "released",
+    "genre": "Action, Adventure, Epic, Fantasy, Drama",
+    "duration": "2hr 53min",
+    "director": "Christopher Nolan",
+    "basedOn": "The Odyssey by Homer",
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Odyssey_(2026_film)",
+    "imdb": "https://www.imdb.com/title/tt33764258/",
+    "poster": "pics/Films/TheOdyssey/1.jpg",
+    "banner": "pics/Films/TheOdyssey/2.jpg",
+    "gallery": [
+      {
+        "src": "pics/Films/TheOdyssey/1.jpg",
+        "alt": "The Odyssey (2026) Official Poster"
+      },
+      {
+        "src": "pics/Films/TheOdyssey/2.jpg",
+        "alt": "The Odyssey (2026) IMAX Wide Banner"
+      }
+    ],
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "8.5/10",
+        "url": "https://oakshow.in/TheOdyssey.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "8.3/10",
+        "url": "https://www.imdb.com/title/tt33764258/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Rotten Tomatoes",
+        "score": "94%",
+        "url": "https://www.rottentomatoes.com/m/the_odyssey_2026",
+        "icon": "pics/RatingSiteLogos/rotten-tomatoes-certified-fresh.png"
+      },
+      {
+        "source": "Metacritic",
+        "score": "88/100",
+        "url": "https://www.metacritic.com/movie/the-odyssey-2026/",
+        "icon": "pics/RatingSiteLogos/metacritic-must-see.png"
+      },
+      {
+        "source": "Common Sense Media",
+        "score": "5/5",
+        "url": "https://www.commonsensemedia.org/movie-reviews/the-odyssey",
+        "icon": "pics/RatingSiteLogos/common-sense-media.png"
+      },
+      {
+        "source": "Roger Ebert",
+        "score": "4/4",
+        "url": "https://www.rogerebert.com/reviews/the-odyssey-christopher-nolan-matt-damon-film-review-2026",
+        "icon": "pics/RatingSiteLogos/rogerebert.ico"
+      },
+      {
+        "source": "Hindustan Times",
+        "score": "5/5",
+        "url": "https://www.hindustantimes.com/entertainment/hollywood/the-odyssey-movie-review-christopher-nolan-magnum-opus-robert-pattinson-matt-damon-tom-holland-zendaya-anne-hathaway-101784127633802.html",
+        "icon": "pics/RatingSiteLogos/hindustan-times.png"
+      },
+      {
+        "source": "The Independent",
+        "score": "5/5",
+        "url": "https://www.independent.co.uk/arts-entertainment/films/reviews/the-odyssey-review-christopher-nolan-matt-damon-b3016604.html",
+        "icon": "pics/RatingSiteLogos/independent.ico"
+      },
+      {
+        "source": "The Guardian",
+        "score": "5/5",
+        "url": "https://www.theguardian.com/film/2026/jul/15/the-odyssey-review-christopher-nolan-matt-damon",
+        "icon": "pics/RatingSiteLogos/the-guardian.png"
+      },
+      {
+        "source": "The Telegraph",
+        "score": "5/5",
+        "url": "https://www.telegraph.co.uk/films/2026/07/17/the-odyssey-review-astonishing-reimagining-homer/",
+        "icon": "pics/RatingSiteLogos/telegraph.png"
+      },
+      {
+        "source": "India Today",
+        "score": "4.5/5",
+        "url": "https://www.indiatoday.in/movies/reviews/story/the-odyssey-review-christopher-nolan-matt-damon-tom-holland-mythic-imax-epic-2948718-2026-07-15",
+        "icon": "pics/RatingSiteLogos/india-today.ico"
+      },
+      {
+        "source": "Times of India",
+        "score": "4.5/5",
+        "url": "https://timesofindia.indiatimes.com/entertainment/english/the-odyssey/movie-review/132418452.cms",
+        "icon": "pics/RatingSiteLogos/timesofindia.ico"
+      },
+      {
+        "source": "Den of Geek",
+        "score": "4.5/5",
+        "url": "https://www.denofgeek.com/movies/the-odyssey-review-christopher-nolan/",
+        "icon": "pics/RatingSiteLogos/denofgeek.ico"
+      },
+      {
+        "source": "IGN",
+        "score": "8/10",
+        "url": "https://www.ign.com/movies/the-odyssey-2026",
+        "icon": "pics/RatingSiteLogos/ign.png"
+      },
+      {
+        "source": "The Indian Express",
+        "score": "4/5",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/the-odyssey-movie-review-christopher-nolan-boundless-ambition-flawed-hero-homecoming-10787810/",
+        "icon": "pics/RatingSiteLogos/indian-express.png"
+      },
+      {
+        "source": "NDTV",
+        "score": "4/5",
+        "url": "https://www.ndtv.com/entertainment/the-odyssey-review-christopher-nolan-turns-a-timeless-myth-into-pure-cinema-4-stars-11776859",
+        "icon": "pics/RatingSiteLogos/ndtv.ico"
+      }
+    ],
+    "cast": [
+      {
+        "actor": "Matt Damon",
+        "role": "Odysseus",
+        "description": ""
+      },
+      {
+        "actor": "Tom Holland",
+        "role": "Telemachus",
+        "description": ""
+      },
+      {
+        "actor": "Anne Hathaway",
+        "role": "Penelope",
+        "description": ""
+      },
+      {
+        "actor": "Zendaya",
+        "role": "Athena",
+        "description": ""
+      },
+      {
+        "actor": "Robert Pattinson",
+        "role": "Principal Cast",
+        "description": ""
+      },
+      {
+        "actor": "Charlize Theron",
+        "role": "Principal Cast",
+        "description": ""
+      },
+      {
+        "actor": "Lupita Nyong'o",
+        "role": "Helen of Troy",
+        "description": ""
+      },
+      {
+        "actor": "Samantha Morton",
+        "role": "Circe",
+        "description": ""
+      },
+      {
+        "actor": "John Leguizamo",
+        "role": "Principal Cast",
+        "description": ""
+      },
+      {
+        "actor": "Jon Bernthal",
+        "role": "Principal Cast",
+        "description": ""
+      },
+      {
+        "actor": "Benny Safdie",
+        "role": "Principal Cast",
+        "description": ""
+      },
+      {
+        "actor": "Elliot Page",
+        "role": "Principal Cast",
+        "description": ""
+      }
+    ],
+    "bookings": [
+      {
+        "provider": "BookMyShow",
+        "url": "https://in.bookmyshow.com/movies/the-odyssey/ET00452034",
+        "icon": "pics/BookngWebSiteLogos/book-my-show.png",
+        "label": "View on BookMyShow",
+        "rank": 1
+      },
+      {
+        "provider": "District",
+        "url": "https://www.district.in/movies/the-odyssey-movie-tickets-MV187151?srsltid=AY6E963z233_pR9Qk7vG7h8OnDcBki-WQdNliTItjMeIf-J4tnA5LavN",
+        "icon": "pics/BookngWebSiteLogos/district.png",
+        "label": "View on District",
+        "rank": 2
+      },
+      {
+        "provider": "Fandango",
+        "url": "https://www.fandango.com/the-odyssey-2026-241283/movie-overview",
+        "icon": "pics/BookngWebSiteLogos/fandango.png",
+        "label": "View on Fandango",
+        "rank": 3
+      },
+      {
+        "provider": "Cineworld",
+        "url": "https://www.cineworld.co.uk/films/1000013045-4dx-rewind-the-odyssey/",
+        "icon": "pics/BookngWebSiteLogos/cineworld.png",
+        "label": "View on Cineworld",
+        "rank": 4
+      }
+    ],
+    "watchOnline": [
+      {
+        "provider": "Apple TV",
+        "platform": "Apple TV",
+        "url": "https://tv.apple.com/in/movie/the-odyssey-2026/umc.cmc.6eajl34lcx7px4ru72dciw40r",
+        "icon": "pics/WatchOnline/apple.png",
+        "lang": "English",
+        "label": "Watch The Odyssey on Apple TV"
+      },
+      {
+        "provider": "Amazon Prime Video",
+        "platform": "Amazon Prime Video",
+        "url": "https://www.primevideo.com/dp/amzn1.dv.gti.1770a3e3-7faf-4241-9230-69dc7b27f734?autoplay=0&ref_=atv_cf_strg_wb",
+        "icon": "pics/WatchOnline/amazon-prime.png",
+        "lang": "English",
+        "label": "Watch The Odyssey on Prime Video"
+      },
+      {
+        "provider": "ZEE5",
+        "platform": "ZEE5",
+        "url": "https://www.zee5.com/movies/details/the-odyssey/0-0-1z51111419",
+        "icon": "pics/WatchOnline/zee5.png",
+        "lang": "English, Hindi",
+        "label": "Watch The Odyssey on ZEE5"
+      },
+      {
+        "provider": "YouTube",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=R9FHiBxr0Gs",
+        "icon": "pics/WatchOnline/youtube.png",
+        "lang": "English",
+        "label": "Watch The Odyssey on YouTube Movies"
+      }
+    ],
+    "music": [
+      {
+        "provider": "Spotify",
+        "url": "https://open.spotify.com/album/22A9rMK5gv0rQyW1yrhXZR",
+        "icon": "pics/MusicWebsiteLogos/spotify.png",
+        "label": "Listen to The Odyssey Soundtrack on Spotify"
+      },
+      {
+        "provider": "Apple Music",
+        "url": "https://music.apple.com/us/album/the-odyssey-original-motion-picture-soundtrack/6789293451",
+        "icon": "pics/MusicWebsiteLogos/itunes.png",
+        "label": "Listen to The Odyssey Soundtrack on Apple Music"
+      },
+      {
+        "provider": "JioSaavn",
+        "url": "https://www.jiosaavn.com/shows/the-odyssey/uTonCd4hGeM_",
+        "icon": "pics/MusicWebsiteLogos/saavn.png",
+        "label": "Listen to The Odyssey on JioSaavn"
+      }
+    ],
+    "officialWebsite": "https://www.odysseymovie.com/",
+    "socials": [
+      {
+        "platform": "Instagram",
+        "url": "https://www.instagram.com/theodysseymovie/",
+        "icon": "pics/SocialWebsiteLogos/instagram.png"
+      },
+      {
+        "platform": "Facebook",
+        "url": "https://www.facebook.com/OdysseyMovie/",
+        "icon": "pics/SocialWebsiteLogos/facebook.png"
+      },
+      {
+        "platform": "X",
+        "url": "https://x.com/odysseymovie",
+        "icon": "pics/SocialWebsiteLogos/x.png"
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=Mzw2ttJD2qQ",
+        "youtubeId": "Mzw2ttJD2qQ",
+        "title": "The Odyssey — Official Main Trailer"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=f_bKjZeJBBI",
+        "youtubeId": "f_bKjZeJBBI",
+        "title": "The Odyssey — Official Teaser / Trailer 2"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=AyIZ9tiiN8I",
+        "youtubeId": "AyIZ9tiiN8I",
+        "title": "The Odyssey — Official Countdown Trailer"
+      }
+    ],
+    "boxOffice": {
+      "budget": "$250 million",
+      "worldwideGross": "$1.812 billion",
+      "verdict": "Commercial Success / All-Time Blockbuster (Christopher Nolan's Highest-Grossing Film & Highest-Grossing R-Rated Film of All Time)",
+      "lastUpdated": "December 23, 2026",
+      "source": "Wikipedia / Box Office Mojo"
+    },
+    "awards": [
+      {
+        "organization": "Critics' Choice Awards (32nd)",
+        "year": "2027",
+        "wins": [],
+        "nominations": [
+          {
+            "category": "All-Time Record — 19 Total Nominations (incl. Best Picture)",
+            "recipient": "The Odyssey"
+          },
+          {
+            "category": "Best Director",
+            "recipient": "Christopher Nolan"
+          },
+          {
+            "category": "Best Actor",
+            "recipient": "Matt Damon"
+          },
+          {
+            "category": "Best Score",
+            "recipient": "Ludwig Göransson"
+          }
+        ]
+      },
+      {
+        "organization": "Golden Globe Awards (84th)",
+        "year": "2027",
+        "wins": [],
+        "nominations": [
+          {
+            "category": "Best Motion Picture – Drama (9 Total Nominations)",
+            "recipient": "The Odyssey"
+          },
+          {
+            "category": "Best Director",
+            "recipient": "Christopher Nolan"
+          },
+          {
+            "category": "Best Actor in a Motion Picture – Drama",
+            "recipient": "Matt Damon"
+          },
+          {
+            "category": "Best Supporting Actress",
+            "recipient": "Anne Hathaway"
+          },
+          {
+            "category": "Best Supporting Actress",
+            "recipient": "Samantha Morton"
+          },
+          {
+            "category": "Best Supporting Actor",
+            "recipient": "John Leguizamo"
+          },
+          {
+            "category": "Best Original Score",
+            "recipient": "Ludwig Göransson"
+          }
+        ]
+      }
+    ],
+    "articles": [
+      {
+        "headline": "The Odyssey movie review — Christopher Nolan magnum opus with Matt Damon, Tom Holland, Zendaya & Anne Hathaway",
+        "url": "https://www.hindustantimes.com/entertainment/hollywood/the-odyssey-movie-review-christopher-nolan-magnum-opus-robert-pattinson-matt-damon-tom-holland-zendaya-anne-hathaway-101784127633802.html",
+        "author": "Hindustan Times",
+        "date": "July 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "The Odyssey Review — Christopher Nolan",
+        "url": "https://www.denofgeek.com/movies/the-odyssey-review-christopher-nolan/",
+        "author": "Den of Geek",
+        "date": "July 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "The Odyssey review — Christopher Nolan & Matt Damon",
+        "url": "https://www.independent.co.uk/arts-entertainment/films/reviews/the-odyssey-review-christopher-nolan-matt-damon-b3016604.html",
+        "author": "The Independent",
+        "date": "July 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "The Odyssey movie review — Christopher Nolan delivers boundless ambition and a flawed hero homecoming",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/the-odyssey-movie-review-christopher-nolan-boundless-ambition-flawed-hero-homecoming-10787810/",
+        "author": "The Indian Express",
+        "date": "July 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "The Odyssey review — Christopher Nolan, Matt Damon & Tom Holland deliver a mythic IMAX epic",
+        "url": "https://www.indiatoday.in/movies/reviews/story/the-odyssey-review-christopher-nolan-matt-damon-tom-holland-mythic-imax-epic-2948718-2026-07-15",
+        "author": "India Today",
+        "date": "July 15, 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "The Odyssey review — Christopher Nolan turns a timeless myth into pure cinema",
+        "url": "https://www.ndtv.com/entertainment/the-odyssey-review-christopher-nolan-turns-a-timeless-myth-into-pure-cinema-4-stars-11776859",
+        "author": "NDTV",
+        "date": "July 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "The Odyssey — Christopher Nolan & Matt Damon Film Review (2026)",
+        "url": "https://www.rogerebert.com/reviews/the-odyssey-christopher-nolan-matt-damon-film-review-2026",
+        "author": "Roger Ebert",
+        "date": "July 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "The Odyssey review — An astonishing reimagining of Homer",
+        "url": "https://www.telegraph.co.uk/films/2026/07/17/the-odyssey-review-astonishing-reimagining-homer/",
+        "author": "The Telegraph",
+        "date": "July 17, 2026",
+        "section": "Reviews"
+      },
+      {
+        "headline": "The Odyssey review — Christopher Nolan & Matt Damon",
+        "url": "https://www.theguardian.com/film/2026/jul/15/the-odyssey-review-christopher-nolan-matt-damon",
+        "author": "The Guardian",
+        "date": "July 15, 2026",
+        "section": "Reviews"
+      }
+    ],
+    "similar": [
+      {
+        "title": "Dunkirk",
+        "link": "Dunkirk.html",
+        "poster": "pics/Films/Dunkirk/1.jpg"
+      },
+      {
+        "title": "Tenet",
+        "link": "Tenet.html",
+        "poster": "pics/Films/Tenet/2.jpg"
+      },
+      {
+        "title": "Dune: Part Two",
+        "link": "DunePartTwo.html",
+        "poster": "pics/Films/DunePartTwo/1.jpg"
+      },
+      {
+        "title": "Dune: Part Three",
+        "link": "DunePartThree.html",
+        "poster": "pics/Films/DunePartThree/1.jpg"
+      }
+    ],
+    "filePath": "TheOdyssey.html"
+  },
+  {
+    "id": "SpiderManNoWayHome",
+    "slug": "SpiderManNoWayHome",
+    "type": "movie",
+    "category": "Hollywood",
+    "universe": "marvel",
+    "score": 8,
+    "filename": "SpiderManNoWayHome.html",
+    "fileName": "SpiderManNoWayHome.html",
+    "aliases": [
+      "Spider-Man No Way Home",
+      "Spiderman No Way Home",
+      "Spider-Man 3",
+      "No Way Home"
+    ],
+    "title": "Spider-Man: No Way Home",
+    "metaTitle": "Spider-Man: No Way Home (2021) All Ratings, Reviews, Cast, Trailers, Watch Online, Awards and Box Office — OakShow",
+    "description": "Spider-Man: No Way Home is a 2021 Marvel Cinematic Universe superhero film directed by Jon Watts and starring Tom Holland. After Peter Parker's secret identity is exposed to the world, he turns to Doctor Strange for a spell to restore his anonymity—accidentally fracturing the multiverse and unleashing iconic villains from across alternate realities.",
+    "plot": "Picking up immediately after Mysterio exposes Peter Parker (Tom Holland) as Spider-Man and frames him for murder, Peter's life—and the futures of MJ (Zendaya) and Ned Leeds (Jacob Batalon)—are thrown into chaos. Desperate to give his loved ones a normal life, Peter asks Doctor Strange (Benedict Cumberbatch) to cast a memory-erasing spell. When Peter repeatedly tampers with the incantation, the spell goes catastrophically wrong, ripping open the multiverse and pulling in formidable adversaries who know Spider-Man's identity from other universes—including Green Goblin (Willem Dafoe), Doc Ock (Alfred Molina), Electro (Jamie Foxx), Sandman, and the Lizard. Determined to cure the displaced villains rather than send them back to their fates, Peter suffers a devastating personal loss before uniting with two alternate-universe Peter Parkers (Tobey Maguire and Andrew Garfield) in a climactic showdown at the Statue of Liberty to save the multiverse.",
+    "language": "English",
+    "releaseDate": "December 17, 2021",
+    "year": "2021",
+    "status": "released",
+    "genre": "Action, Adventure, Sci-Fi, Superhero",
+    "duration": "2hr 28min",
+    "director": "Jon Watts",
+    "basedOn": "Spider-Man by Stan Lee and Steve Ditko (Marvel Comics)",
+    "wikipedia": "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home",
+    "imdb": "https://www.imdb.com/title/tt10872600/",
+    "poster": "pics/Films/SpiderManNoWayHome/1.jpg",
+    "banner": "pics/Films/SpiderManNoWayHome/2.jpg",
+    "gallery": [
+      {
+        "src": "pics/Films/SpiderManNoWayHome/1.jpg",
+        "alt": "Spider-Man: No Way Home (2021) Official Poster"
+      },
+      {
+        "src": "pics/Films/SpiderManNoWayHome/2.jpg",
+        "alt": "Spider-Man: No Way Home (2021) 4K Wide Banner"
+      }
+    ],
+    "ratings": [
+      {
+        "source": "OakShow",
+        "score": "8/10",
+        "url": "https://oakshow.in/SpiderManNoWayHome.html",
+        "icon": "pics/RatingSiteLogos/OakShowCertificates/oakshow-says-it-is-a-must-watch.png"
+      },
+      {
+        "source": "IMDb",
+        "score": "8.1/10",
+        "url": "https://www.imdb.com/title/tt10872600/",
+        "icon": "pics/RatingSiteLogos/imdb.png"
+      },
+      {
+        "source": "Rotten Tomatoes",
+        "score": "93%",
+        "url": "https://www.rottentomatoes.com/m/spider_man_no_way_home",
+        "icon": "pics/RatingSiteLogos/rotten-tomatoes-certified-fresh.png"
+      },
+      {
+        "source": "Metacritic",
+        "score": "71/100",
+        "url": "https://www.metacritic.com/movie/spider-man-no-way-home/",
+        "icon": "pics/RatingSiteLogos/metacritic.png"
+      },
+      {
+        "source": "India Today",
+        "score": "5/5",
+        "url": "https://www.indiatoday.in/movies/hollywood/story/spider-man-no-way-home-movie-review-tom-holland-film-is-the-strongest-testament-of-stan-lee-s-dream-1888173-2021-12-15",
+        "icon": "pics/RatingSiteLogos/india-today.ico"
+      },
+      {
+        "source": "Times of India",
+        "score": "4.5/5",
+        "url": "https://timesofindia.indiatimes.com/entertainment/english/movie-reviews/spider-man-no-way-home/movie-review/88290625.cms",
+        "icon": "pics/RatingSiteLogos/timesofindia.ico"
+      },
+      {
+        "source": "Common Sense Media",
+        "score": "4/5",
+        "url": "https://www.commonsensemedia.org/movie-reviews/spider-man-no-way-home",
+        "icon": "pics/RatingSiteLogos/common-sense-media.png"
+      },
+      {
+        "source": "Den of Geek",
+        "score": "4/5",
+        "url": "https://www.denofgeek.com/movies/spider-man-no-way-home-review/",
+        "icon": "pics/RatingSiteLogos/denofgeek.ico"
+      },
+      {
+        "source": "IGN",
+        "score": "8/10",
+        "url": "https://www.ign.com/articles/spider-man-no-way-home-review",
+        "icon": "pics/RatingSiteLogos/ign.png"
+      },
+      {
+        "source": "Roger Ebert",
+        "score": "3/4",
+        "url": "https://www.rogerebert.com/reviews/spider-man-no-way-home-movie-review-2021",
+        "icon": "pics/RatingSiteLogos/rogerebert.ico"
+      },
+      {
+        "source": "The Indian Express",
+        "score": "3.5/5",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/spider-man-no-way-home-review-tom-holland-mcu-film-7675964/",
+        "icon": "pics/RatingSiteLogos/indian-express.png"
+      },
+      {
+        "source": "The Independent",
+        "score": "3/5",
+        "url": "https://www.independent.co.uk/arts-entertainment/films/reviews/spider-man-no-way-home-review-b1976419.html",
+        "icon": "pics/RatingSiteLogos/independent.ico"
+      },
+      {
+        "source": "The Telegraph",
+        "score": "3/5",
+        "url": "https://www.telegraph.co.uk/films/0/spider-man-no-way-home-review-superhero-universes-collide-pixelated/",
+        "icon": "pics/RatingSiteLogos/telegraph.png"
+      },
+      {
+        "source": "The Guardian",
+        "score": "3/5",
+        "url": "https://www.theguardian.com/film/2021/dec/14/spider-man-no-way-home-review-scattered-fun-in-ambitious-sequel",
+        "icon": "pics/RatingSiteLogos/the-guardian.png"
+      }
+    ],
+    "cast": [
+      {
+        "actor": "Tom Holland",
+        "role": "Peter Parker / Spider-Man",
+        "description": ""
+      },
+      {
+        "actor": "Zendaya",
+        "role": "Michelle \"MJ\" Jones-Watson",
+        "description": ""
+      },
+      {
+        "actor": "Benedict Cumberbatch",
+        "role": "Dr. Stephen Strange",
+        "description": ""
+      },
+      {
+        "actor": "Jacob Batalon",
+        "role": "Ned Leeds",
+        "description": ""
+      },
+      {
+        "actor": "Jon Favreau",
+        "role": "Harold \"Happy\" Hogan",
+        "description": ""
+      },
+      {
+        "actor": "Jamie Foxx",
+        "role": "Max Dillon / Electro",
+        "description": ""
+      },
+      {
+        "actor": "Willem Dafoe",
+        "role": "Norman Osborn / Green Goblin",
+        "description": ""
+      },
+      {
+        "actor": "Alfred Molina",
+        "role": "Dr. Otto Octavius / Doc Ock",
+        "description": ""
+      },
+      {
+        "actor": "Benedict Wong",
+        "role": "Wong",
+        "description": ""
+      },
+      {
+        "actor": "Tony Revolori",
+        "role": "Eugene \"Flash\" Thompson",
+        "description": ""
+      },
+      {
+        "actor": "Marisa Tomei",
+        "role": "May Parker",
+        "description": ""
+      },
+      {
+        "actor": "Andrew Garfield",
+        "role": "Peter Parker / Spider-Man (Peter-Three)",
+        "description": ""
+      },
+      {
+        "actor": "Tobey Maguire",
+        "role": "Peter Parker / Spider-Man (Peter-Two)",
+        "description": ""
+      },
+      {
+        "actor": "Charlie Cox",
+        "role": "Matt Murdock",
+        "description": ""
+      }
+    ],
+    "bookings": [
+      {
+        "provider": "BookMyShow",
+        "url": "https://in.bookmyshow.com/movies/kochi/spider-man-no-way-home/ET00310790",
+        "icon": "pics/BookngWebSiteLogos/book-my-show.png",
+        "label": "View on BookMyShow",
+        "rank": 1
+      },
+      {
+        "provider": "District",
+        "url": "https://www.district.in/movies/spider-man-no-way-home-2021-movie-tickets-MV142848?srsltid=AY6E963Kscm3JTTngvcoibMjOxPyf5W6xJxSfagi0pNtzvNBPsSAODCA",
+        "icon": "pics/BookngWebSiteLogos/district.png",
+        "label": "View on District",
+        "rank": 2
+      },
+      {
+        "provider": "Fandango",
+        "url": "https://www.fandango.com/spider-man-no-way-home-2021-225415/movie-overview",
+        "icon": "pics/BookngWebSiteLogos/fandango.png",
+        "label": "View on Fandango",
+        "rank": 3
+      }
+    ],
+    "watchOnline": [
+      {
+        "provider": "Netflix",
+        "platform": "Netflix",
+        "url": "https://www.netflix.com/in/title/81465707",
+        "icon": "pics/WatchOnline/netflix.png",
+        "lang": "English, Hindi, Tamil, Telugu",
+        "label": "Watch Spider-Man: No Way Home on Netflix"
+      },
+      {
+        "provider": "SonyLIV",
+        "platform": "SonyLIV",
+        "url": "https://www.sonyliv.com/movies/spiderman-no-way-home-1000224331",
+        "icon": "pics/WatchOnline/sony-liv.png",
+        "lang": "English, Hindi, Tamil, Telugu",
+        "label": "Watch Spider-Man: No Way Home on SonyLIV"
+      },
+      {
+        "provider": "Amazon Prime Video",
+        "platform": "Amazon Prime Video",
+        "url": "https://www.primevideo.com/dp/amzn1.dv.gti.53065791-4335-46ce-bc1b-5c5ebbb21073?autoplay=0&ref_=atv_cf_strg_wb",
+        "icon": "pics/WatchOnline/amazon-prime.png",
+        "lang": "English",
+        "label": "Watch Spider-Man: No Way Home on Prime Video"
+      },
+      {
+        "provider": "Apple TV",
+        "platform": "Apple TV",
+        "url": "https://tv.apple.com/in/movie/spider-man-no-way-home/umc.cmc.2qf7xc5hds0m5jgx4roago580",
+        "icon": "pics/WatchOnline/apple.png",
+        "lang": "English",
+        "label": "Watch Spider-Man: No Way Home on Apple TV"
+      },
+      {
+        "provider": "YouTube",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=xqMGb8SYzuA",
+        "icon": "pics/WatchOnline/youtube.png",
+        "lang": "English",
+        "label": "Watch Spider-Man: No Way Home on YouTube Movies"
+      }
+    ],
+    "music": [
+      {
+        "provider": "Spotify",
+        "url": "https://open.spotify.com/album/1vfxAPvnlWNr5lY9WojHQL",
+        "icon": "pics/MusicWebsiteLogos/spotify.png",
+        "label": "Listen to Spider-Man: No Way Home Soundtrack on Spotify"
+      },
+      {
+        "provider": "Apple Music",
+        "url": "https://music.apple.com/ro/album/spider-man-no-way-home-original-motion-picture-soundtrack/1598577144",
+        "icon": "pics/MusicWebsiteLogos/itunes.png",
+        "label": "Listen to Spider-Man: No Way Home Soundtrack on Apple Music"
+      },
+      {
+        "provider": "JioSaavn",
+        "url": "https://www.jiosaavn.com/album/spider-man-no-way-home/79Y4EjzEcPI_",
+        "icon": "pics/MusicWebsiteLogos/saavn.png",
+        "label": "Listen to Spider-Man: No Way Home Soundtrack on JioSaavn"
+      }
+    ],
+    "officialWebsite": "",
+    "socials": [
+      {
+        "platform": "Instagram",
+        "url": "https://www.instagram.com/spidermanmovie/",
+        "icon": "pics/SocialWebsiteLogos/instagram.png"
+      },
+      {
+        "platform": "Facebook",
+        "url": "https://www.facebook.com/SpiderManMovie",
+        "icon": "pics/SocialWebsiteLogos/facebook.png"
+      },
+      {
+        "platform": "X",
+        "url": "https://x.com/SpiderManMovie",
+        "icon": "pics/SocialWebsiteLogos/x.png"
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=JfVOs4VSpmA",
+        "youtubeId": "JfVOs4VSpmA",
+        "title": "Spider-Man: No Way Home — Official Trailer"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=rt-2cxAiPJk&t=54s",
+        "youtubeId": "rt-2cxAiPJk",
+        "title": "Spider-Man: No Way Home — Official Teaser Trailer"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=iaD2f2O9wGk",
+        "youtubeId": "iaD2f2O9wGk",
+        "title": "Spider-Man: No Way Home — Official Trailer 2"
+      }
+    ],
+    "boxOffice": {
+      "budget": "$200 million",
+      "worldwideGross": "$1.922 billion ($1.953 billion with re-release)",
+      "verdict": "Commercial Success / All-Time Blockbuster (Highest-Grossing Film of 2021)",
+      "lastUpdated": "December 23, 2026",
+      "source": "Wikipedia / Box Office Mojo"
+    },
+    "awards": [
+      {
+        "organization": "Academy Awards (94th Oscars)",
+        "year": "2022",
+        "wins": [],
+        "nominations": [
+          {
+            "category": "Best Visual Effects",
+            "recipient": "Kelly Port, Chris Waegner, Scott Edelstein & Dan Sudick"
+          }
+        ]
+      },
+      {
+        "organization": "Critics' Choice Super Awards",
+        "year": "2022",
+        "wins": [
+          {
+            "category": "Best Superhero Movie",
+            "recipient": "Spider-Man: No Way Home"
+          },
+          {
+            "category": "Best Actor in a Superhero Movie",
+            "recipient": "Tom Holland"
+          },
+          {
+            "category": "Best Actress in a Superhero Movie",
+            "recipient": "Zendaya"
+          }
+        ],
+        "nominations": [
+          {
+            "category": "Best Villain in a Movie",
+            "recipient": "Willem Dafoe"
+          },
+          {
+            "category": "Best Villain in a Movie",
+            "recipient": "Alfred Molina"
+          }
+        ]
+      },
+      {
+        "organization": "Saturn Awards (47th)",
+        "year": "2022",
+        "wins": [
+          {
+            "category": "Best Superhero Film",
+            "recipient": "Spider-Man: No Way Home"
+          }
+        ],
+        "nominations": [
+          {
+            "category": "Best Actor",
+            "recipient": "Tom Holland"
+          },
+          {
+            "category": "Best Actress",
+            "recipient": "Zendaya"
+          },
+          {
+            "category": "Best Supporting Actor",
+            "recipient": "Alfred Molina"
+          },
+          {
+            "category": "Best Supporting Actress",
+            "recipient": "Marisa Tomei"
+          },
+          {
+            "category": "Best Film Direction",
+            "recipient": "Jon Watts"
+          },
+          {
+            "category": "Best Film Writing",
+            "recipient": "Chris McKenna & Erik Sommers"
+          },
+          {
+            "category": "Best Film Editing",
+            "recipient": "Jeffrey Ford & Leigh Folsom Boyd"
+          },
+          {
+            "category": "Best Film Special / Visual Effects",
+            "recipient": "Kelly Port, Chris Waegner, Scott Edelstein & Dan Sudick"
+          }
+        ]
+      },
+      {
+        "organization": "MTV Movie & TV Awards",
+        "year": "2022",
+        "wins": [
+          {
+            "category": "Best Movie",
+            "recipient": "Spider-Man: No Way Home"
+          },
+          {
+            "category": "Best Performance in a Movie",
+            "recipient": "Tom Holland"
+          }
+        ],
+        "nominations": [
+          {
+            "category": "Best Hero",
+            "recipient": "Tom Holland"
+          },
+          {
+            "category": "Best Villain",
+            "recipient": "Willem Dafoe"
+          },
+          {
+            "category": "Best Team",
+            "recipient": "Tom Holland, Andrew Garfield & Tobey Maguire"
+          },
+          {
+            "category": "Best Kiss",
+            "recipient": "Tom Holland & Zendaya"
+          },
+          {
+            "category": "Best Fight",
+            "recipient": "Spider-Men Final Battle"
+          }
+        ]
+      }
+    ],
+    "articles": [
+      {
+        "headline": "Spider-Man: No Way Home Review",
+        "url": "https://www.denofgeek.com/movies/spider-man-no-way-home-review/",
+        "author": "Den of Geek",
+        "date": "December 2021",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Spider-Man: No Way Home review — Tom Holland's Spidey spectacle offers never a dull moment, but rarely a great one",
+        "url": "https://www.hindustantimes.com/entertainment/hollywood/spiderman-no-way-home-review-marvel-tom-holland-s-spidey-spectacle-offers-never-a-dull-moment-but-rarely-a-great-one-101639624080424.html",
+        "author": "Hindustan Times",
+        "date": "December 16, 2021",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Spider-Man: No Way Home Review — IGN",
+        "url": "https://www.ign.com/articles/spider-man-no-way-home-review",
+        "author": "IGN",
+        "date": "December 14, 2021",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Spider-Man: No Way Home Review — The Independent",
+        "url": "https://www.independent.co.uk/arts-entertainment/films/reviews/spider-man-no-way-home-review-b1976419.html",
+        "author": "The Independent",
+        "date": "December 2021",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Spider-Man: No Way Home movie review — Tom Holland MCU film",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/spider-man-no-way-home-review-tom-holland-mcu-film-7675964/",
+        "author": "The Indian Express",
+        "date": "December 16, 2021",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Spider-Man: No Way Home movie review — Tom Holland film is the strongest testament of Stan Lee's dream",
+        "url": "https://www.indiatoday.in/movies/hollywood/story/spider-man-no-way-home-movie-review-tom-holland-film-is-the-strongest-testament-of-stan-lee-s-dream-1888173-2021-12-15",
+        "author": "India Today",
+        "date": "December 15, 2021",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Spider-Man: No Way Home Movie Review (2021)",
+        "url": "https://www.rogerebert.com/reviews/spider-man-no-way-home-movie-review-2021",
+        "author": "Roger Ebert",
+        "date": "December 2021",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Spider-Man: No Way Home review — Superhero universes collide",
+        "url": "https://www.telegraph.co.uk/films/0/spider-man-no-way-home-review-superhero-universes-collide-pixelated/",
+        "author": "The Telegraph",
+        "date": "December 2021",
+        "section": "Reviews"
+      },
+      {
+        "headline": "Spider-Man: No Way Home review — Scattered fun in ambitious sequel",
+        "url": "https://www.theguardian.com/film/2021/dec/14/spider-man-no-way-home-review-scattered-fun-in-ambitious-sequel",
+        "author": "The Guardian",
+        "date": "December 14, 2021",
+        "section": "Reviews"
+      }
+    ],
+    "similar": [
+      {
+        "title": "Spider-Man: Far From Home",
+        "link": "SpiderManFarFromHome.html",
+        "poster": "pics/Films/SpiderManFarFromHome/2.jpg"
+      },
+      {
+        "title": "Spider-Man: Homecoming",
+        "link": "SpiderManHomecoming.html",
+        "poster": "pics/Films/Spider-Man%20Homecoming/1.jpg"
+      },
+      {
+        "title": "Doctor Strange",
+        "link": "DoctorStrange.html",
+        "poster": "pics/Films/Doctor Strange/4.jpg"
+      },
+      {
+        "title": "Avengers: Endgame",
+        "link": "AvengersEndgame.html",
+        "poster": "pics/Films/AvengersEndgame/2.jpg"
+      }
+    ],
+    "filePath": "SpiderManNoWayHome.html"
+  },
+  {
     "id": "EbenezerAChristmasCarol",
     "slug": "EbenezerAChristmasCarol",
     "type": "movie",
